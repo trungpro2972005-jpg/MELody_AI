@@ -17,3 +17,6 @@ database/*
 *.zip
 *.tar
 *.tar.gz
+
+# Scanned document pages are not required by the app and must not be published
+assets/pdf_pages/
