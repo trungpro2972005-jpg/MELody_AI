@@ -9,7 +9,9 @@ __pycache__/
 # Generated or downloaded runtime artifacts
 models/
 tools/
-database/
+database/*
+!database/knowledge_embeddings.npz
+!database/knowledge_embedding_metadata.json
 
 # Archives and local backups
 *.zip
