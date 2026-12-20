@@ -1,0 +1,548 @@
+
+{
+  "category_id": "trang_tri",
+  "category_name": "Trang trí âm nhạc",
+  "description": "Kiến thức về các ký hiệu trang trí trong âm nhạc, bao gồm dấu vê, dấu láy, dấu láy trên, dấu láy dưới, dấu láy vòng, nốt hoa mỹ ngắn và nốt tựa. Nội dung tập trung giải thích ý nghĩa, cách hoạt động, chuỗi nốt thực tế, sự thay đổi âm thanh khi áp dụng ký hiệu lên nốt nhạc và tác dụng của từng loại trang trí đối với giai điệu.",
+  "version": "1.0",
+  "language": "vi",
+  "knowledge_units": [
+    {
+      "id": "trang_tri_am_nhac_khai_niem",
+      "name": "Khái niệm trang trí âm nhạc",
+      "aliases": [
+        "trang trí giai điệu",
+        "ký hiệu trang trí",
+        "ornament",
+        "ornamentation"
+      ],
+      "definition": "Trang trí âm nhạc là cách bổ sung các âm phụ hoặc tạo ra những chuyển động cao độ đặc biệt xung quanh nốt nhạc chính nhằm làm phong phú giai điệu. Các ký hiệu trang trí thường được đặt trực tiếp trên, dưới hoặc trước nốt nhạc. Khi gặp những ký hiệu này, người biểu diễn không chỉ phát ra nốt chính như cách ghi thông thường mà phải thực hiện thêm các nốt phụ theo quy tắc của từng ký hiệu.",
+      "function": [
+        "Làm phong phú giai điệu bằng cách bổ sung các nốt phụ xung quanh nốt chính.",
+        "Tạo chuyển động cao độ thay vì chỉ giữ một âm thanh đơn lẻ.",
+        "Tạo điểm nhấn cho một số nốt nhạc quan trọng.",
+        "Giúp giai điệu có thêm sự mềm mại, sinh động, duyên dáng hoặc căng thẳng tùy loại trang trí.",
+        "Góp phần thể hiện phong cách và đặc điểm biểu cảm của tác phẩm."
+      ],
+      "structure": {
+        "main_note": "Nốt chính là nốt được ghi trong bản nhạc và thường là âm thanh trung tâm của ký hiệu trang trí.",
+        "auxiliary_note": "Nốt phụ là nốt được thêm vào phía trên, phía dưới hoặc trước nốt chính.",
+        "ornament_symbol": "Ký hiệu trang trí cho biết người biểu diễn cần thêm nốt phụ hoặc thực hiện một kiểu chuyển động cao độ nhất định.",
+        "sound_result": "Âm thanh thực tế là chuỗi các nốt chính và nốt phụ được thực hiện theo quy tắc của ký hiệu."
+      },
+      "rules": [
+        "Khi không có ký hiệu trang trí, nốt nhạc được thực hiện theo cao độ và trường độ thông thường.",
+        "Khi có ký hiệu trang trí, người biểu diễn phải bổ sung các nốt phụ hoặc thực hiện chuyển động âm thanh theo ký hiệu.",
+        "Nốt phụ thường được xác định dựa trên quan hệ liền bậc với nốt chính, nhưng cao độ cụ thể còn phụ thuộc hóa biểu, dấu hóa bất thường và quy ước thực hiện.",
+        "Không phải tất cả các dấu trang trí đều có cách thực hiện giống nhau.",
+        "Cách thực hiện chi tiết có thể thay đổi theo thời kỳ âm nhạc, phong cách tác phẩm và chỉ dẫn của người soạn nhạc."
+      ],
+      "examples": [
+        {
+          "without_ornament": "Đô",
+          "with_ornament": "Đô - Rê - Đô",
+          "explanation": "Nếu không có dấu trang trí, người chơi chỉ phát âm Đô. Nếu có dấu láy trên, âm thanh có thể chuyển từ Đô lên Rê rồi trở về Đô."
+        },
+        {
+          "without_ornament": "Đô",
+          "with_ornament": "Đô - Si - Đô",
+          "explanation": "Nếu có dấu láy dưới, âm thanh chuyển từ Đô xuống Si rồi trở về Đô."
+        }
+      ],
+      "application": [
+        "Nhận biết những nốt nhạc có ký hiệu trang trí trong bản nhạc.",
+        "Hiểu vì sao âm thanh thực tế khác với việc chỉ phát nốt chính.",
+        "Phân biệt các loại dấu trang trí dựa trên chuỗi nốt được tạo ra."
+      ],
+      "common_mistakes": [
+        "Cho rằng dấu trang trí chỉ làm thay đổi cách viết mà không làm thay đổi âm thanh.",
+        "Nhầm nốt phụ với nốt chính.",
+        "Cho rằng tất cả dấu trang trí đều có cách thực hiện giống nhau.",
+        "Tự ý chọn nốt phụ mà không xét vị trí cao độ và hóa biểu."
+      ],
+      "related_terms": [
+        "dau_ve",
+        "dau_lay",
+        "dau_lay_tren_va_lay_duoi",
+        "dau_luon",
+        "acciaccatura",
+        "appoggiatura"
+      ]
+    },
+    {
+      "id": "dau_ve",
+      "name": "Dấu vê (Trill)",
+      "aliases": [
+        "trill",
+        "dấu rung",
+        "dấu vê",
+        "ký hiệu tr",
+        "tr"
+      ],
+      "definition": "Dấu vê là ký hiệu trang trí yêu cầu người biểu diễn luân phiên nhanh và liên tục giữa nốt chính với nốt liền bậc phía trên nó. Ký hiệu thường được viết bằng chữ tr phía trên nốt nhạc. Âm thanh không chỉ gồm một nốt chính mà tạo thành chuỗi nhiều nốt thay đổi qua lại giữa hai cao độ gần nhau.",
+      "function": [
+        "Tạo chuyển động rung động liên tục quanh nốt chính.",
+        "Làm âm thanh trở nên sinh động và nổi bật hơn so với việc giữ nguyên một nốt.",
+        "Tạo cảm giác ngân rung, hồi hộp hoặc tăng sức biểu cảm cho giai điệu.",
+        "Làm phong phú cách thể hiện một nốt có trường độ tương đối dài."
+      ],
+      "structure": {
+        "symbol": "tr",
+        "main_note": "Nốt được ghi trong bản nhạc.",
+        "auxiliary_note": "Thông thường là nốt liền bậc phía trên nốt chính.",
+        "operation": "Luân phiên nhanh giữa nốt chính và nốt phụ phía trên.",
+        "sound_effect": "Tạo cảm giác âm thanh rung liên tục thay vì chỉ ngân một cao độ."
+      },
+      "rules": [
+        "Dấu tr thường được đặt phía trên nốt chính cần thực hiện dấu vê.",
+        "Nốt phụ thường là nốt liền bậc phía trên nốt chính.",
+        "Việc chọn nốt phụ phải xét đến hóa biểu và dấu hóa bất thường.",
+        "Dấu vê thường được thực hiện nhiều lần luân phiên trong khoảng thời gian của nốt chính.",
+        "Tốc độ và cách bắt đầu dấu vê có thể thay đổi theo phong cách âm nhạc và chỉ dẫn của tác phẩm.",
+        "Một số bản nhạc có dấu hóa đặt cạnh dấu tr để chỉ định sự thay đổi cao độ của nốt phụ."
+      ],
+      "examples": [
+        {
+          "main_note": "Đô",
+          "auxiliary_note": "Rê",
+          "sound_sequence": "Đô - Rê - Đô - Rê - Đô - Rê...",
+          "explanation": "Khi nốt Đô có dấu tr, người chơi luân phiên nhanh giữa Đô và Rê. Người nghe sẽ cảm nhận được âm thanh rung liên tục quanh nốt Đô thay vì chỉ nghe một âm Đô kéo dài."
+        },
+        {
+          "main_note": "Mi",
+          "auxiliary_note": "Fa",
+          "sound_sequence": "Mi - Fa - Mi - Fa - Mi - Fa...",
+          "explanation": "Nốt Mi là nốt chính, Fa là nốt phụ phía trên. Hai nốt được luân phiên nhanh để tạo hiệu ứng vê."
+        }
+      ],
+      "application": [
+        "Nhận biết dấu tr khi đọc bản nhạc.",
+        "Hiểu sự khác biệt giữa ngân một nốt và thực hiện dấu vê.",
+        "Xác định nốt chính và nốt phụ phía trên.",
+        "Giải thích chuỗi cao độ được tạo ra khi áp dụng dấu vê."
+      ],
+      "common_mistakes": [
+        "Chỉ phát nốt chính mà không thêm nốt phụ.",
+        "Nhầm dấu vê với dấu láy đơn.",
+        "Chọn nốt phụ cách nốt chính quá xa thay vì nốt liền bậc.",
+        "Cho rằng mọi dấu vê đều phải có tốc độ và cách bắt đầu giống nhau."
+      ],
+      "related_terms": [
+        "trang_tri_am_nhac_khai_niem",
+        "dau_lay",
+        "dau_lay_tren_va_lay_duoi"
+      ]
+    },
+    {
+      "id": "dau_lay",
+      "name": "Dấu láy (Mordent)",
+      "aliases": [
+        "mordent",
+        "mordent ornament",
+        "dấu láy đơn",
+        "ký hiệu mordent"
+      ],
+      "definition": "Dấu láy là một dạng trang trí âm nhạc tạo ra chuyển động nhanh giữa nốt chính, một nốt phụ liền bậc và sự trở lại nốt chính. Khác với dấu vê thường luân phiên nhiều lần, dấu láy thường tạo một chuyển động ngắn gồm ba âm: nốt chính, nốt phụ và nốt chính.",
+      "function": [
+        "Tạo điểm nhấn ngắn cho nốt chính.",
+        "Làm giai điệu có thêm chuyển động cao độ trong một khoảng thời gian ngắn.",
+        "Tạo cảm giác linh hoạt và sinh động hơn so với việc chỉ phát nốt chính.",
+        "Giúp người nghe nhận thấy sự thay đổi nhanh giữa âm chính và âm phụ."
+      ],
+      "structure": {
+        "main_note": "Nốt chính là nốt được ghi trong bản nhạc.",
+        "auxiliary_note": "Nốt phụ là nốt liền bậc phía trên hoặc phía dưới nốt chính.",
+        "operation": "Phát nốt chính, chuyển nhanh sang nốt phụ rồi trở về nốt chính.",
+        "sound_effect": "Âm thanh tạo thành một chuyển động ngắn quanh nốt chính."
+      },
+      "rules": [
+        "Dấu láy thường được thực hiện nhanh trong thời lượng của nốt chính.",
+        "Có hai hướng chuyển động cơ bản: láy lên nốt liền bậc phía trên và láy xuống nốt liền bậc phía dưới.",
+        "Hướng chuyển động được xác định theo hình dạng ký hiệu láy.",
+        "Cần xét hóa biểu và dấu hóa bất thường khi xác định cao độ nốt phụ.",
+        "Số lần chuyển động và cách bắt đầu có thể phụ thuộc quy ước ký âm và phong cách tác phẩm."
+      ],
+      "examples": [
+        {
+          "main_note": "Đô",
+          "ornament_type": "Láy lên",
+          "sound_sequence": "Đô - Rê - Đô",
+          "explanation": "Người chơi phát Đô, chuyển nhanh lên Rê rồi trở về Đô. Âm thanh có thêm một điểm nhấn ngắn ở phía trên nốt chính."
+        },
+        {
+          "main_note": "Đô",
+          "ornament_type": "Láy xuống",
+          "sound_sequence": "Đô - Si - Đô",
+          "explanation": "Người chơi phát Đô, chuyển nhanh xuống Si rồi trở về Đô. Âm thanh có thêm một điểm nhấn ngắn ở phía dưới nốt chính."
+        }
+      ],
+      "application": [
+        "Giải thích cách dấu láy làm thay đổi âm thanh của nốt chính.",
+        "Phân biệt chuyển động ngắn của dấu láy với chuyển động lặp lại nhiều lần của dấu vê.",
+        "Xác định nốt phụ dựa trên hướng láy."
+      ],
+      "common_mistakes": [
+        "Nhầm dấu láy với dấu vê.",
+        "Cho rằng dấu láy chỉ làm âm thanh ngân dài hơn.",
+        "Không phân biệt nốt phụ phía trên và phía dưới.",
+        "Không xét hóa biểu khi xác định cao độ nốt phụ."
+      ],
+      "related_terms": [
+        "dau_ve",
+        "dau_lay_tren_va_lay_duoi",
+        "dau_luon"
+      ]
+    },
+    {
+      "id": "dau_lay_tren_va_lay_duoi",
+      "name": "Dấu láy trên và dấu láy dưới",
+      "aliases": [
+        "upper mordent",
+        "lower mordent",
+        "dấu láy lên",
+        "dấu láy xuống",
+        "láy trên",
+        "láy dưới"
+      ],
+      "definition": "Dấu láy trên và dấu láy dưới là hai dạng của mordent, được phân biệt theo hướng chuyển động của nốt phụ so với nốt chính. Dấu láy trên đưa âm thanh từ nốt chính lên nốt liền bậc phía trên rồi trở về nốt chính. Dấu láy dưới đưa âm thanh từ nốt chính xuống nốt liền bậc phía dưới rồi trở về nốt chính.",
+      "function": [
+        "Tạo chuyển động cao độ theo hai hướng khác nhau quanh nốt chính.",
+        "Làm nổi bật nốt chính bằng một chuyển động trang trí ngắn.",
+        "Tạo sự khác biệt về sắc thái và hướng chuyển động của giai điệu."
+      ],
+      "structure": {
+        "upper_mordent": {
+          "meaning": "Dấu láy trên.",
+          "operation": "Nốt chính - nốt liền bậc phía trên - nốt chính.",
+          "symbol_description": "Thường có dạng ký hiệu láy với nét hoặc biến thể thể hiện hướng lên; hình dạng cụ thể cần đối chiếu bản ký âm."
+        },
+        "lower_mordent": {
+          "meaning": "Dấu láy dưới.",
+          "operation": "Nốt chính - nốt liền bậc phía dưới - nốt chính.",
+          "symbol_description": "Thường có biến thể ký hiệu thể hiện hướng xuống; hình dạng cụ thể cần đối chiếu bản ký âm."
+        }
+      },
+      "rules": [
+        "Cần xác định nốt chính trước khi xác định nốt phụ.",
+        "Nốt phụ thường cách nốt chính một bậc liền kề về tên nốt.",
+        "Cao độ thực tế của nốt phụ phụ thuộc hóa biểu và dấu hóa đang có hiệu lực.",
+        "Không nên xác định nốt phụ chỉ bằng cách nhìn khoảng cách phím đàn mà bỏ qua tên nốt và cách viết nhạc.",
+        "Trong một số tài liệu, tên gọi và hình dạng ký hiệu có thể được trình bày khác nhau; cần căn cứ vào ký hiệu thực tế và quy ước của tài liệu."
+      ],
+      "examples": [
+        {
+          "main_note": "Đô",
+          "ornament_type": "Dấu láy trên",
+          "sound_sequence": "Đô - Rê - Đô",
+          "explanation": "Từ Đô đi lên Rê rồi quay trở lại Đô. Người nghe nghe thấy một âm phụ cao hơn chen nhanh vào nốt chính."
+        },
+        {
+          "main_note": "Đô",
+          "ornament_type": "Dấu láy dưới",
+          "sound_sequence": "Đô - Si - Đô",
+          "explanation": "Từ Đô đi xuống Si rồi quay trở lại Đô. Người nghe nghe thấy một âm phụ thấp hơn chen nhanh vào nốt chính."
+        },
+        {
+          "main_note": "Mi",
+          "ornament_type": "Dấu láy trên",
+          "sound_sequence": "Mi - Fa - Mi",
+          "explanation": "Nốt phụ là Fa, liền bậc phía trên Mi. Nếu hóa biểu hoặc dấu hóa làm thay đổi Fa thì cao độ thực tế của nốt phụ cũng thay đổi."
+        }
+      ],
+      "application": [
+        "So sánh hai hướng chuyển động của dấu láy.",
+        "Xác định chuỗi nốt khi áp dụng dấu láy trên hoặc dấu láy dưới.",
+        "Giải thích sự khác biệt về âm thanh giữa hai dạng trang trí."
+      ],
+      "common_mistakes": [
+        "Đảo ngược hướng chuyển động của dấu láy trên và dấu láy dưới.",
+        "Nhầm dấu láy trên với dấu vê.",
+        "Cho rằng nốt phụ luôn cách nốt chính đúng một cung.",
+        "Bỏ qua tác dụng của hóa biểu và dấu hóa bất thường."
+      ],
+      "related_terms": [
+        "dau_lay",
+        "dau_ve",
+        "trang_tri_am_nhac_khai_niem"
+      ]
+    },
+    {
+      "id": "dau_luon",
+      "name": "Dấu láy vòng (Turn/Groupetto)",
+      "aliases": [
+        "turn",
+        "groupetto",
+        "dấu láy vòng",
+        "dấu lượn",
+        "ký hiệu turn"
+      ],
+      "definition": "Dấu láy vòng là ký hiệu trang trí tạo ra một chuỗi âm thanh gồm nốt chính, nốt liền bậc phía trên, trở lại nốt chính và nốt liền bậc phía dưới. Đây là một dạng trang trí bao quanh nốt chính bằng các âm ở cả phía trên và phía dưới.",
+      "function": [
+        "Tạo chuyển động giai điệu bao quanh nốt chính.",
+        "Làm cho giai điệu trở nên mềm mại, uyển chuyển và phong phú hơn.",
+        "Tạo một nét trang trí rõ ràng hơn so với dấu láy đơn.",
+        "Kết nối nốt chính với các nốt liền bậc ở hai phía."
+      ],
+      "structure": {
+        "main_note": "Nốt chính là trung tâm của chuỗi trang trí.",
+        "upper_auxiliary_note": "Nốt liền bậc phía trên nốt chính.",
+        "lower_auxiliary_note": "Nốt liền bậc phía dưới nốt chính.",
+        "operation": "Một dạng láy vòng thông thường có chuỗi nốt chính - nốt trên - nốt chính - nốt dưới - nốt chính.",
+        "sound_effect": "Âm thanh chuyển động lên rồi xuống quanh nốt chính, tạo cảm giác lượn vòng."
+      },
+      "rules": [
+        "Dấu láy vòng thường được đặt phía trên nốt chính.",
+        "Cần xác định nốt chính và hai nốt liền bậc ở hai phía.",
+        "Cao độ các nốt phụ chịu ảnh hưởng của hóa biểu và dấu hóa.",
+        "Thứ tự và thời điểm bắt đầu có thể khác nhau tùy vị trí ký hiệu và quy ước thực hiện.",
+        "Dấu láy vòng đặt giữa hai nốt có thể có cách thực hiện khác với dấu đặt trực tiếp trên một nốt."
+      ],
+      "examples": [
+        {
+          "main_note": "Đô",
+          "upper_auxiliary_note": "Rê",
+          "lower_auxiliary_note": "Si",
+          "sound_sequence": "Đô - Rê - Đô - Si - Đô",
+          "explanation": "Người chơi bắt đầu từ Đô, đi lên Rê, trở về Đô, đi xuống Si rồi trở lại Đô. Người nghe cảm nhận được một vòng chuyển động bao quanh nốt Đô."
+        },
+        {
+          "main_note": "Sol",
+          "upper_auxiliary_note": "La",
+          "lower_auxiliary_note": "Fa",
+          "sound_sequence": "Sol - La - Sol - Fa - Sol",
+          "explanation": "Âm thanh đi lên La, trở về Sol, đi xuống Fa rồi kết thúc ở Sol."
+        }
+      ],
+      "application": [
+        "Nhận biết ký hiệu láy vòng.",
+        "Xác định hai nốt phụ ở hai phía của nốt chính.",
+        "Phân biệt láy vòng với dấu vê và dấu láy đơn."
+      ],
+      "common_mistakes": [
+        "Chỉ thêm nốt phụ phía trên mà quên nốt phụ phía dưới.",
+        "Nhầm dấu láy vòng với dấu vê.",
+        "Không xác định đúng nốt chính ở giữa chuỗi.",
+        "Cho rằng mọi dấu láy vòng đều bắt đầu và kết thúc theo cùng một cách bất kể vị trí ký hiệu."
+      ],
+      "related_terms": [
+        "dau_lay",
+        "dau_ve",
+        "acciaccatura",
+        "appoggiatura"
+      ]
+    },
+    {
+      "id": "acciaccatura",
+      "name": "Nốt hoa mỹ ngắn (Acciaccatura)",
+      "aliases": [
+        "acciaccatura",
+        "nốt hoa mỹ",
+        "nốt trang sức ngắn",
+        "grace note có gạch chéo"
+      ],
+      "definition": "Acciaccatura là một nốt trang trí có kích thước nhỏ, thường có gạch chéo trên thân nốt và được đặt trước nốt chính. Nốt này được thực hiện rất nhanh, tạo cảm giác một âm thanh ngắn lướt vào nốt chính. Trong cách thực hiện thông dụng, nốt phụ chiếm rất ít thời gian và không làm mất đi vai trò trường độ chính của nốt được ghi."
+      ,
+      "function": [
+        "Tạo cảm giác lướt nhanh vào nốt chính.",
+        "Làm nốt chính có điểm nhấn và cách mở đầu đặc biệt.",
+        "Tạo sự linh hoạt và sinh động cho giai điệu.",
+        "Bổ sung một âm thanh ngắn trước nốt chính mà không biến nốt phụ thành trọng tâm của giai điệu."
+      ],
+      "structure": {
+        "symbol": "Nốt nhỏ đặt trước nốt chính, thường có gạch chéo.",
+        "ornament_note": "Nốt phụ được phát trước nốt chính.",
+        "main_note": "Nốt chính được ghi với kích thước thông thường.",
+        "operation": "Phát nốt phụ rất ngắn rồi chuyển ngay sang nốt chính.",
+        "sound_effect": "Tạo cảm giác âm thanh lướt nhanh hoặc chạm nhẹ vào nốt chính."
+      },
+      "rules": [
+        "Acciaccatura thường được viết bằng nốt nhỏ có gạch chéo trước nốt chính.",
+        "Nốt phụ được thực hiện trước nốt chính.",
+        "Nốt phụ thường rất ngắn và nốt chính vẫn giữ vai trò trọng tâm.",
+        "Cao độ nốt phụ được xác định theo vị trí trên khuông nhạc và các dấu hóa có liên quan.",
+        "Thời điểm và thời lượng chính xác có thể thay đổi theo phong cách và chỉ dẫn của tác phẩm."
+      ],
+      "examples": [
+        {
+          "main_note": "Đô",
+          "ornament_note": "Rê",
+          "sound_sequence": "Rê rất ngắn - Đô",
+          "explanation": "Nếu chỉ có nốt Đô, người chơi phát Đô trực tiếp. Khi có acciaccatura là Rê, người chơi chạm nhanh vào Rê rồi chuyển ngay xuống Đô. Người nghe cảm nhận một âm Rê ngắn trước khi âm Đô chính vang lên."
+        },
+        {
+          "main_note": "Mi",
+          "ornament_note": "Rê",
+          "sound_sequence": "Rê rất ngắn - Mi",
+          "explanation": "Nốt Rê được phát nhanh trước nốt Mi, tạo cảm giác lướt lên nốt chính."
+        }
+      ],
+      "application": [
+        "Nhận biết nốt nhỏ có gạch chéo trước nốt chính.",
+        "Giải thích vì sao có một âm thanh ngắn xuất hiện trước nốt chính.",
+        "Phân biệt acciaccatura với nốt nhạc thông thường và appoggiatura."
+      ],
+      "common_mistakes": [
+        "Nhầm acciaccatura với appoggiatura.",
+        "Phát nốt phụ với trường độ quá dài khiến nốt phụ trở thành trọng tâm.",
+        "Bỏ qua nốt phụ và chỉ phát nốt chính.",
+        "Cho rằng nốt nhỏ luôn có một thời lượng cố định trong mọi tác phẩm."
+      ],
+      "related_terms": [
+        "appoggiatura",
+        "trang_tri_am_nhac_khai_niem",
+        "dau_luon"
+      ]
+    },
+    {
+      "id": "appoggiatura",
+      "name": "Nốt tựa (Appoggiatura)",
+      "aliases": [
+        "appoggiatura",
+        "nốt tựa",
+        "nốt hoa mỹ dài",
+        "grace note không gạch chéo"
+      ],
+      "definition": "Appoggiatura là một nốt trang trí được viết bằng ký hiệu nốt nhỏ trước nốt chính. Nốt này có tính chất nhấn và thường chiếm một phần trường độ của nốt chính, sau đó giải quyết về nốt chính. Vì vậy, khi thực hiện appoggiatura, người nghe sẽ nghe một âm phụ được nhấn trước rồi mới đến âm chính.",
+      "function": [
+        "Tạo điểm nhấn biểu cảm trước khi chuyển về nốt chính.",
+        "Tạo cảm giác căng thẳng nhẹ rồi được giải quyết khi chuyển sang nốt chính.",
+        "Làm giai điệu có thêm sự mềm mại và biểu cảm.",
+        "Tạo sự khác biệt giữa âm trang trí được nhấn và âm chính được giải quyết sau đó."
+      ],
+      "structure": {
+        "symbol": "Nốt nhỏ đặt trước nốt chính, thường không có gạch chéo trong cách ký âm thông dụng.",
+        "ornament_note": "Nốt phụ được nhấn và có trường độ đáng kể hơn acciaccatura.",
+        "main_note": "Nốt chính xuất hiện sau nốt tựa.",
+        "operation": "Phát nốt phụ trước, giữ một phần thời gian rồi chuyển về nốt chính.",
+        "sound_effect": "Tạo cảm giác nhấn vào âm phụ rồi giải quyết về âm chính."
+      },
+      "rules": [
+        "Appoggiatura thường được ghi bằng nốt nhỏ trước nốt chính và thường không có gạch chéo.",
+        "Nốt tựa được phát trước nốt chính.",
+        "Nốt tựa thường chiếm một phần trường độ của nốt chính.",
+        "Không có một tỷ lệ trường độ duy nhất áp dụng cho mọi appoggiatura.",
+        "Cách thực hiện phụ thuộc thời kỳ âm nhạc, nhịp điệu, trường độ nốt chính và phong cách tác phẩm.",
+        "Cần xét hóa biểu và dấu hóa khi xác định cao độ nốt tựa."
+      ],
+      "examples": [
+        {
+          "main_note": "Đô",
+          "ornament_note": "Rê",
+          "sound_sequence": "Rê được nhấn và giữ một phần thời gian - Đô",
+          "explanation": "Nếu không có appoggiatura, người chơi phát Đô trực tiếp. Khi có nốt tựa Rê, người chơi phát Rê trước, nhấn và giữ nó trong một khoảng thời gian rồi chuyển xuống Đô. Người nghe cảm nhận được sự nhấn vào Rê và sự giải quyết về Đô."
+        },
+        {
+          "main_note": "Mi",
+          "ornament_note": "Fa",
+          "sound_sequence": "Fa được nhấn - Mi",
+          "explanation": "Nốt Fa vang lên trước và được nhấn, sau đó chuyển về Mi. Âm thanh có cảm giác căng nhẹ trước khi trở về nốt chính."
+        }
+      ],
+      "application": [
+        "Nhận biết nốt nhỏ đặt trước nốt chính.",
+        "Hiểu sự khác biệt về thời lượng và cách nhấn giữa appoggiatura và acciaccatura.",
+        "Giải thích chuỗi âm thanh từ nốt tựa đến nốt chính.",
+        "Nhận biết hiệu quả biểu cảm của việc nhấn âm phụ rồi giải quyết về âm chính."
+      ],
+      "common_mistakes": [
+        "Nhầm appoggiatura với acciaccatura.",
+        "Cho rằng appoggiatura luôn được thực hiện cực nhanh.",
+        "Cho rằng nốt tựa luôn chiếm một tỷ lệ trường độ cố định.",
+        "Không nhận ra nốt tựa là âm trang trí được nhấn trước nốt chính."
+      ],
+      "related_terms": [
+        "acciaccatura",
+        "trang_tri_am_nhac_khai_niem",
+        "dau_lay"
+      ]
+    },
+    {
+      "id": "cach_doc_va_thuc_hien_ky_hieu_trang_tri",
+      "name": "Cách đọc và thực hiện ký hiệu trang trí",
+      "aliases": [
+        "cách đọc dấu trang trí",
+        "cách thực hiện dấu láy",
+        "nhận biết ký hiệu trang trí",
+        "đọc nốt hoa mỹ",
+        "phân tích âm thanh trang trí"
+      ],
+      "definition": "Đọc và thực hiện ký hiệu trang trí là quá trình xác định nốt chính, nhận biết loại ký hiệu, tìm các nốt phụ liên quan và xác định chuỗi âm thanh cần phát ra. Người học cần phân biệt phần ký hiệu trên bản nhạc với âm thanh thực tế được tạo ra khi biểu diễn.",
+      "function": [
+        "Giúp người học chuyển từ việc nhận diện ký hiệu sang hiểu cách tạo ra âm thanh.",
+        "Xác định chính xác nốt chính và các nốt phụ.",
+        "Phân biệt các loại trang trí có hình thức và cách thực hiện gần giống nhau.",
+        "Giúp giải thích sự thay đổi của giai điệu khi xuất hiện dấu trang trí."
+      ],
+      "structure": {
+        "step_1": "Xác định nốt chính được gắn ký hiệu trang trí.",
+        "step_2": "Nhận diện tên và hình dạng ký hiệu.",
+        "step_3": "Xác định nốt phụ phía trên, phía dưới hoặc phía trước nốt chính.",
+        "step_4": "Kiểm tra hóa biểu và dấu hóa bất thường để xác định cao độ thực tế.",
+        "step_5": "Viết chuỗi nốt theo thứ tự phát ra âm thanh.",
+        "step_6": "So sánh chuỗi nốt trang trí với nốt chính ban đầu để hiểu hiệu quả âm thanh."
+      },
+      "rules": [
+        "Không được bỏ qua nốt chính khi phân tích dấu trang trí.",
+        "Phải phân biệt nốt phụ phía trên và nốt phụ phía dưới.",
+        "Phải xét hóa biểu và dấu hóa bất thường khi xác định cao độ.",
+        "Dấu vê tạo sự luân phiên nhiều lần, còn dấu láy thường tạo chuyển động ngắn.",
+        "Dấu láy vòng sử dụng các nốt phụ ở cả hai phía của nốt chính.",
+        "Acciaccatura thường là nốt phụ rất ngắn trước nốt chính.",
+        "Appoggiatura thường là nốt phụ được nhấn và chiếm một phần trường độ của nốt chính.",
+        "Chuỗi nốt minh họa cần được hiểu là cách thực hiện cơ bản; cách thực hiện thực tế có thể thay đổi theo tác phẩm và phong cách âm nhạc."
+      ],
+      "examples": [
+        {
+          "question": "Nếu nốt Đô có dấu láy trên thì âm thanh thay đổi thế nào?",
+          "original_note": "Đô",
+          "ornament": "Dấu láy trên",
+          "sound_sequence": "Đô - Rê - Đô",
+          "explanation": "Âm thanh ban đầu chỉ có Đô. Khi thêm dấu láy trên, người chơi phát Đô, chuyển nhanh lên Rê rồi trở về Đô."
+        },
+        {
+          "question": "Nếu nốt Đô có dấu vê thì âm thanh thay đổi thế nào?",
+          "original_note": "Đô",
+          "ornament": "Dấu vê",
+          "sound_sequence": "Đô - Rê - Đô - Rê - Đô - Rê...",
+          "explanation": "Thay vì chỉ ngân Đô, người chơi luân phiên nhanh giữa Đô và Rê nhiều lần."
+        },
+        {
+          "question": "Nếu trước nốt Đô có acciaccatura là Rê thì âm thanh thế nào?",
+          "original_note": "Đô",
+          "ornament": "Acciaccatura Rê",
+          "sound_sequence": "Rê rất ngắn - Đô",
+          "explanation": "Nốt Rê được phát rất nhanh trước khi chuyển sang Đô."
+        },
+        {
+          "question": "Nếu trước nốt Đô có appoggiatura là Rê thì âm thanh thế nào?",
+          "original_note": "Đô",
+          "ornament": "Appoggiatura Rê",
+          "sound_sequence": "Rê được nhấn và giữ một phần thời gian - Đô",
+          "explanation": "Nốt Rê được nhấn trước, chiếm một phần trường độ rồi chuyển về Đô."
+        }
+      ],
+      "application": [
+        "Phân tích các dấu trang trí trong một bản nhạc.",
+        "Mô tả chuỗi nốt thực tế khi áp dụng ký hiệu lên một nốt cụ thể.",
+        "So sánh âm thanh trước và sau khi thêm dấu trang trí.",
+        "Trả lời các câu hỏi về cách đọc, cao độ nốt phụ và tác dụng của dấu trang trí."
+      ],
+      "common_mistakes": [
+        "Chỉ đọc tên ký hiệu mà không giải thích âm thanh được tạo ra.",
+        "Không xác định nốt chính trước khi phân tích.",
+        "Nhầm dấu vê với dấu láy.",
+        "Nhầm acciaccatura với appoggiatura.",
+        "Không xét hóa biểu và dấu hóa bất thường.",
+        "Cho rằng mọi chuỗi nốt minh họa đều có trường độ và tốc độ thực hiện cố định."
+      ],
+      "related_terms": [
+        "trang_tri_am_nhac_khai_niem",
+        "dau_ve",
+        "dau_lay",
+        "dau_lay_tren_va_lay_duoi",
+        "dau_luon",
+        "acciaccatura",
+        "appoggiatura"
+      ]
+    }
+  ]
+}

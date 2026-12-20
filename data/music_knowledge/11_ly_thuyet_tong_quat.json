@@ -1,0 +1,343 @@
+
+{
+  "category_id": "ly_thuyet_tong_quat",
+  "category_name": "Lý thuyết âm nhạc tổng quát",
+  "description": "Các kiến thức tổng quan cơ bản về âm nhạc, giai điệu, hòa âm, các nhóm nhạc cụ và âm sắc. Nhóm kiến thức này giúp người học hiểu những khái niệm chung và vai trò của các yếu tố âm nhạc.",
+  "version": "1.0",
+  "language": "vi",
+  "knowledge_units": [
+    {
+      "id": "am_nhac_khai_niem",
+      "name": "Khái niệm âm nhạc",
+      "aliases": [
+        "âm nhạc là gì",
+        "khái niệm âm nhạc",
+        "các yếu tố của âm nhạc"
+      ],
+      "definition": "Âm nhạc là một loại hình nghệ thuật sử dụng âm thanh được tổ chức theo những cách nhất định để biểu đạt cảm xúc, tư tưởng và truyền tải nội dung đến người nghe. Âm nhạc được hình thành từ sự kết hợp của nhiều yếu tố như cao độ, trường độ, cường độ và âm sắc.",
+      "function": [
+        "Biểu đạt cảm xúc, tâm trạng và suy nghĩ của con người.",
+        "Truyền tải thông điệp và nội dung thông qua âm thanh.",
+        "Góp phần tạo nên các hoạt động văn hóa, nghệ thuật và đời sống tinh thần."
+      ],
+      "structure": {
+        "basic_elements": [
+          {
+            "name": "Cao độ",
+            "description": "Đặc điểm cho biết âm thanh cao hay thấp."
+          },
+          {
+            "name": "Trường độ",
+            "description": "Độ dài ngắn của âm thanh."
+          },
+          {
+            "name": "Cường độ",
+            "description": "Mức độ mạnh hoặc nhẹ của âm thanh."
+          },
+          {
+            "name": "Âm sắc",
+            "description": "Đặc điểm riêng giúp phân biệt âm thanh của các nguồn phát âm khác nhau."
+          }
+        ]
+      },
+      "rules": [
+        "Một tác phẩm âm nhạc thường được hình thành từ sự kết hợp của nhiều yếu tố âm thanh.",
+        "Các yếu tố âm nhạc có thể thay đổi và kết hợp khác nhau để tạo nên đặc điểm riêng của từng tác phẩm."
+      ],
+      "examples": [
+        "Một bài hát có giai điệu được tạo thành từ các nốt nhạc, có trường độ dài ngắn khác nhau và được thể hiện với cường độ mạnh nhẹ.",
+        "Một bản nhạc piano và một bản nhạc violin có thể cùng thể hiện một giai điệu nhưng tạo ra màu sắc âm thanh khác nhau."
+      ],
+      "application": [
+        "Giúp người học hiểu những yếu tố cơ bản tạo nên một tác phẩm âm nhạc.",
+        "Làm cơ sở để tìm hiểu các nội dung nhạc lý cụ thể như giai điệu, hòa âm và nhạc cụ."
+      ],
+      "common_mistakes": [
+        "Cho rằng âm nhạc chỉ bao gồm giai điệu mà không có các yếu tố khác.",
+        "Nhầm lẫn cao độ với cường độ: cao độ biểu thị âm thanh cao hay thấp, còn cường độ biểu thị âm thanh mạnh hay nhẹ.",
+        "Nhầm lẫn trường độ với tốc độ: trường độ là độ dài của một âm thanh, còn tốc độ là mức độ nhanh hoặc chậm của sự vận động âm nhạc."
+      ],
+      "related_terms": [
+        "giai_dieu",
+        "hoa_am",
+        "am_sac",
+        "cuong_do_khai_niem",
+        "toc_do_khai_niem",
+        "truong_do_not_nhac"
+      ]
+    },
+    {
+      "id": "giai_dieu",
+      "name": "Giai điệu (Melody)",
+      "aliases": [
+        "melody",
+        "giai điệu âm nhạc",
+        "dòng giai điệu",
+        "giai điệu là gì"
+      ],
+      "definition": "Giai điệu là chuỗi các âm thanh có cao độ và trường độ được sắp xếp theo một trật tự nhất định, tạo thành một dòng âm nhạc có ý nghĩa và có thể được người nghe nhận biết. Giai điệu thường là phần âm thanh chính mà người nghe có thể ngân nga hoặc ghi nhớ trong một bài hát.",
+      "function": [
+        "Tạo nên nội dung âm nhạc chính của bài hát hoặc tác phẩm.",
+        "Thể hiện cảm xúc và giúp người nghe ghi nhớ tác phẩm.",
+        "Tạo nên đặc điểm riêng để phân biệt các giai điệu khác nhau."
+      ],
+      "structure": {
+        "components": [
+          {
+            "name": "Cao độ",
+            "description": "Quy định các nốt trong giai điệu cao hay thấp."
+          },
+          {
+            "name": "Trường độ",
+            "description": "Quy định độ dài ngắn của từng nốt trong giai điệu."
+          },
+          {
+            "name": "Sự liên kết giữa các nốt",
+            "description": "Tạo nên dòng âm thanh liên tục và có tính tổ chức."
+          }
+        ],
+        "simple_contour_examples": [
+          {
+            "type": "Đi lên",
+            "notes": "Đô – Rê – Mi – Fa – Sol",
+            "description": "Các nốt lần lượt cao hơn, tạo đường nét giai điệu đi lên."
+          },
+          {
+            "type": "Đi xuống",
+            "notes": "Sol – Fa – Mi – Rê – Đô",
+            "description": "Các nốt lần lượt thấp hơn, tạo đường nét giai điệu đi xuống."
+          },
+          {
+            "type": "Lặp lại một cao độ",
+            "notes": "Đô – Đô – Đô – Đô",
+            "description": "Các nốt có cùng cao độ, tạo đường nét giai điệu đứng yên về mặt cao độ."
+          }
+        ]
+      },
+      "rules": [
+        "Giai điệu được hình thành từ sự kết hợp của cao độ và trường độ.",
+        "Các nốt trong giai điệu có thể chuyển động đi lên, đi xuống, lặp lại hoặc kết hợp nhiều kiểu chuyển động.",
+        "Một giai điệu có thể được thể hiện bằng giọng hát hoặc nhạc cụ."
+      ],
+      "examples": [
+        "Chuỗi Đô – Rê – Mi – Fa – Sol là ví dụ về một giai điệu có các nốt đi lên liên tiếp.",
+        "Khi một người hát phần lời và giai điệu chính của bài hát, người đó đang thể hiện dòng giai điệu."
+      ],
+      "application": [
+        "Giúp người học nhận biết và ghi nhớ phần nhạc chính của một bài hát.",
+        "Hỗ trợ việc đọc nhạc, hát và chơi nhạc cụ.",
+        "Giúp phân biệt giai điệu chính với phần nhạc đệm."
+      ],
+      "common_mistakes": [
+        "Cho rằng một nốt nhạc riêng lẻ luôn tạo thành một giai điệu hoàn chỉnh.",
+        "Cho rằng giai điệu chỉ có thể được thể hiện bằng giọng hát.",
+        "Nhầm lẫn giai điệu với hòa âm: giai điệu là dòng âm thanh có tính nối tiếp, còn hòa âm liên quan đến sự kết hợp các âm thanh đồng thời."
+      ],
+      "related_terms": [
+        "am_nhac_khai_niem",
+        "hoa_am"
+      ]
+    },
+    {
+      "id": "hoa_am",
+      "name": "Hòa âm (Harmony)",
+      "aliases": [
+        "harmony",
+        "hòa âm là gì",
+        "hòa thanh",
+        "sự kết hợp các âm thanh"
+      ],
+      "definition": "Hòa âm là sự kết hợp và liên kết các âm thanh có cao độ khác nhau, thường vang lên đồng thời, tạo thành nền tảng âm thanh hỗ trợ cho giai điệu. Hòa âm góp phần tạo nên màu sắc, cảm xúc và chiều sâu cho tác phẩm âm nhạc.",
+      "function": [
+        "Hỗ trợ và làm phong phú cho giai điệu chính.",
+        "Tạo cảm giác ổn định, căng thẳng hoặc chuyển động trong âm nhạc.",
+        "Góp phần thể hiện cảm xúc và màu sắc riêng của tác phẩm."
+      ],
+      "structure": {
+        "basic_components": [
+          {
+            "name": "Các âm thanh kết hợp",
+            "description": "Nhiều âm có cao độ khác nhau được kết hợp để tạo nên một tổ hợp âm thanh."
+          },
+          {
+            "name": "Sự liên kết hòa âm",
+            "description": "Các tổ hợp âm thanh có thể nối tiếp nhau theo một trình tự để hỗ trợ sự phát triển của tác phẩm."
+          },
+          {
+            "name": "Mối quan hệ với giai điệu",
+            "description": "Hòa âm thường được sử dụng để hỗ trợ, làm nổi bật và bổ sung màu sắc cho giai điệu."
+          }
+        ],
+        "simple_example": {
+          "chord": "Đô – Mi – Sol",
+          "description": "Ba nốt Đô, Mi và Sol vang lên đồng thời tạo thành hợp âm Đô trưởng. Khi được sử dụng bên dưới một giai điệu phù hợp, hợp âm này có thể đóng vai trò hỗ trợ phần nhạc chính."
+        }
+      },
+      "rules": [
+        "Hòa âm thường được tạo nên từ sự kết hợp của nhiều âm thanh có cao độ khác nhau.",
+        "Các hợp âm có thể được sử dụng nối tiếp để tạo thành tiến hành hòa âm.",
+        "Hòa âm cần có sự phù hợp nhất định với giai điệu và nội dung âm nhạc."
+      ],
+      "examples": [
+        "Một người hát giai điệu Đô – Rê – Mi trong khi đàn piano chơi các hợp âm đệm bên dưới.",
+        "Khi đàn guitar chơi hợp âm Đô trưởng gồm các nốt Đô, Mi, Sol, các âm thanh kết hợp tạo nên nền hòa âm cho bài hát."
+      ],
+      "application": [
+        "Sử dụng trong đệm hát bằng piano, guitar và các nhạc cụ khác.",
+        "Giúp người học hiểu vai trò của hợp âm trong một tác phẩm.",
+        "Làm cơ sở để tìm hiểu cách phối hợp giai điệu và phần đệm."
+      ],
+      "common_mistakes": [
+        "Cho rằng hòa âm chỉ là việc chơi nhiều nốt cùng lúc mà không cần quan tâm đến mối quan hệ giữa chúng.",
+        "Nhầm lẫn hòa âm với giai điệu.",
+        "Cho rằng mọi hợp âm đều có thể sử dụng tùy ý trong mọi giai điệu mà không cần xét đến ngữ cảnh âm nhạc."
+      ],
+      "related_terms": [
+        "am_nhac_khai_niem",
+        "giai_dieu"
+      ]
+    },
+    {
+      "id": "nhac_cu_co_ban",
+      "name": "Các nhóm nhạc cụ cơ bản",
+      "aliases": [
+        "phân loại nhạc cụ",
+        "các loại nhạc cụ",
+        "nhạc cụ là gì",
+        "nhóm nhạc cụ"
+      ],
+      "definition": "Nhạc cụ là những phương tiện tạo ra âm thanh được sử dụng để biểu diễn âm nhạc. Nhạc cụ có thể được phân loại theo cách tạo ra âm thanh hoặc theo đặc điểm cấu tạo. Ở mức cơ bản, có thể tìm hiểu các nhóm nhạc cụ dây, nhạc cụ hơi, nhạc cụ gõ và nhạc cụ phím.",
+      "function": [
+        "Tạo ra âm thanh để thể hiện giai điệu, hòa âm và tiết tấu.",
+        "Làm phong phú màu sắc âm thanh của tác phẩm.",
+        "Đảm nhận các vai trò khác nhau như chơi giai điệu, đệm hợp âm hoặc giữ nhịp."
+      ],
+      "structure": {
+        "instrument_groups": [
+          {
+            "name": "Nhạc cụ dây",
+            "description": "Tạo âm thanh chủ yếu nhờ sự rung động của dây đàn.",
+            "examples": [
+              "Đàn guitar",
+              "Đàn violin",
+              "Đàn cello",
+              "Đàn tranh"
+            ]
+          },
+          {
+            "name": "Nhạc cụ hơi",
+            "description": "Tạo âm thanh nhờ sự rung động của cột không khí bên trong nhạc cụ hoặc luồng khí tương tác với bộ phận phát âm.",
+            "examples": [
+              "Sáo flute",
+              "Kèn trumpet",
+              "Kèn clarinet",
+              "Kèn saxophone"
+            ]
+          },
+          {
+            "name": "Nhạc cụ gõ",
+            "description": "Tạo âm thanh chủ yếu bằng cách gõ, lắc hoặc va chạm vào nhạc cụ.",
+            "examples": [
+              "Trống",
+              "Mõ",
+              "Thanh phách",
+              "Đàn tam giác"
+            ]
+          },
+          {
+            "name": "Nhạc cụ phím",
+            "description": "Được điều khiển bằng hệ thống phím để tạo ra âm thanh. Một số nhạc cụ phím có cơ chế tạo âm thanh khác nhau.",
+            "examples": [
+              "Đàn piano",
+              "Đàn organ",
+              "Đàn keyboard"
+            ]
+          }
+        ]
+      },
+      "rules": [
+        "Mỗi nhóm nhạc cụ có cách tạo ra âm thanh và đặc điểm cấu tạo riêng.",
+        "Một số nhạc cụ có thể thuộc nhiều cách phân loại khác nhau tùy theo tiêu chí phân loại.",
+        "Nhạc cụ có thể đảm nhận vai trò biểu diễn giai điệu, hòa âm, tiết tấu hoặc kết hợp nhiều vai trò."
+      ],
+      "examples": [
+        "Đàn violin thuộc nhóm nhạc cụ dây, tạo âm thanh chủ yếu bằng cách kéo vĩ trên dây đàn.",
+        "Sáo flute thuộc nhóm nhạc cụ hơi, tạo âm thanh nhờ luồng hơi làm rung cột không khí.",
+        "Trống thuộc nhóm nhạc cụ gõ, thường được sử dụng để giữ nhịp và tạo điểm nhấn tiết tấu.",
+        "Đàn piano là nhạc cụ phím, tạo âm thanh bằng cơ chế búa gõ vào dây đàn."
+      ],
+      "application": [
+        "Giúp người học nhận biết và phân biệt các loại nhạc cụ phổ biến.",
+        "Hỗ trợ lựa chọn nhạc cụ phù hợp khi học tập và biểu diễn.",
+        "Giúp hiểu vai trò của từng nhạc cụ trong một bản nhạc hoặc dàn nhạc."
+      ],
+      "common_mistakes": [
+        "Cho rằng tất cả nhạc cụ phím đều tạo âm thanh bằng cách gõ vào dây đàn. Piano cơ sử dụng búa gõ vào dây, trong khi organ điện tử và keyboard thường tạo âm thanh bằng hệ thống điện tử.",
+        "Nhầm lẫn nhạc cụ hơi với nhạc cụ dây.",
+        "Cho rằng nhạc cụ gõ chỉ có chức năng giữ nhịp, vì một số nhạc cụ gõ còn có thể tạo ra cao độ xác định và thể hiện giai điệu."
+      ],
+      "related_terms": [
+        "am_nhac_khai_niem",
+        "am_sac",
+        "giai_dieu",
+        "hoa_am"
+      ]
+    },
+    {
+      "id": "am_sac",
+      "name": "Âm sắc (Timbre)",
+      "aliases": [
+        "timbre",
+        "màu sắc âm thanh",
+        "âm sắc là gì",
+        "đặc điểm âm thanh của nhạc cụ"
+      ],
+      "definition": "Âm sắc là đặc điểm riêng của âm thanh giúp người nghe phân biệt các nguồn phát âm khác nhau, ngay cả khi chúng phát ra âm thanh có cùng cao độ và cường độ. Âm sắc phụ thuộc vào cấu tạo nguồn âm, cách tạo âm và đặc điểm dao động của âm thanh.",
+      "function": [
+        "Giúp phân biệt âm thanh phát ra từ các nhạc cụ và giọng hát khác nhau.",
+        "Tạo nên màu sắc riêng cho từng nhạc cụ và tác phẩm âm nhạc.",
+        "Góp phần tạo cảm xúc và sự phong phú trong biểu diễn âm nhạc."
+      ],
+      "structure": {
+        "main_characteristics": [
+          {
+            "name": "Đặc điểm nguồn âm",
+            "description": "Cấu tạo và vật liệu của nhạc cụ ảnh hưởng đến âm thanh được tạo ra."
+          },
+          {
+            "name": "Cách tạo âm",
+            "description": "Cách gảy, kéo, thổi hoặc gõ có thể làm thay đổi đặc điểm âm sắc."
+          },
+          {
+            "name": "Thành phần âm thanh",
+            "description": "Các thành phần âm thanh và sự thay đổi của chúng theo thời gian góp phần tạo nên đặc điểm âm sắc."
+          }
+        ]
+      },
+      "rules": [
+        "Âm sắc không đồng nghĩa với cao độ: hai nhạc cụ có thể phát ra cùng một nốt nhưng âm thanh vẫn khác nhau.",
+        "Âm sắc không đồng nghĩa với cường độ: âm thanh mạnh hay nhẹ không phải là yếu tố duy nhất quyết định âm sắc.",
+        "Âm sắc của cùng một nhạc cụ có thể thay đổi tùy theo cách chơi, kỹ thuật biểu diễn và âm vực."
+      ],
+      "examples": [
+        "Nếu đàn piano và đàn violin cùng phát ra nốt Đô ở cùng cao độ, người nghe vẫn có thể nhận ra âm thanh của từng nhạc cụ nhờ âm sắc khác nhau.",
+        "Đàn guitar khi gảy dây tạo ra âm thanh có đặc điểm khác với đàn violin khi kéo vĩ trên dây, dù hai nhạc cụ có thể cùng phát ra một nốt.",
+        "Cùng một cây sáo có thể tạo ra âm thanh khác nhau khi người chơi thay đổi cách thổi và âm vực."
+      ],
+      "application": [
+        "Giúp người nghe nhận biết nhạc cụ thông qua âm thanh.",
+        "Giúp lựa chọn và phối hợp nhạc cụ khi biểu diễn.",
+        "Hỗ trợ phân biệt màu sắc âm thanh trong các bản nhạc."
+      ],
+      "common_mistakes": [
+        "Nhầm lẫn âm sắc với cao độ.",
+        "Cho rằng âm thanh càng to thì âm sắc càng sáng hoặc càng cao.",
+        "Cho rằng mỗi nhạc cụ chỉ có một âm sắc cố định và không thể thay đổi."
+      ],
+      "related_terms": [
+        "am_nhac_khai_niem",
+        "nhac_cu_co_ban"
+      ]
+    }
+  ]
+}

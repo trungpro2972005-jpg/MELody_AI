@@ -1,0 +1,1136 @@
+
+{
+  "category_id": "khuong_nhac_not_nhac",
+  "category_name": "Khuông nhạc và ký hiệu nốt nhạc",
+  "description": "Kiến thức nền tảng về khuông nhạc, dòng kẻ, khe nhạc, khóa nhạc, tên gọi các nốt nhạc, vị trí nốt trên khuông nhạc, dòng kẻ phụ và phương pháp đọc nốt nhạc.",
+  "version": "1.0",
+  "language": "vi",
+  "knowledge_units": [
+    {
+      "id": "khuong_nhac_khai_niem",
+      "name": "Khái niệm khuông nhạc",
+      "aliases": [
+        "khuông nhạc",
+        "khuông nhạc là gì",
+        "staff",
+        "musical staff",
+        "năm dòng kẻ nhạc"
+      ],
+      "definition": "Khuông nhạc là hệ thống gồm năm dòng kẻ ngang song song và bốn khe nằm xen giữa các dòng kẻ. Đây là nền tảng để ghi chép và biểu diễn các nốt nhạc trong hệ thống ký âm phương Tây. Vị trí của nốt nhạc trên khuông, kết hợp với khóa nhạc, giúp xác định tên nốt và cao độ của nốt đó.",
+      "function": [
+        "Là nơi ghi các nốt nhạc và những ký hiệu âm nhạc khác.",
+        "Giúp xác định vị trí và cao độ tương đối của các nốt nhạc.",
+        "Tạo hệ thống thống nhất để ghi chép và đọc bản nhạc.",
+        "Kết hợp với khóa nhạc để xác định tên nốt cụ thể trên từng dòng và khe.",
+        "Cho phép ghi các nốt có cao độ nằm ngoài phạm vi năm dòng kẻ bằng cách sử dụng dòng kẻ phụ."
+      ],
+      "structure": {
+        "number_of_lines": 5,
+        "number_of_spaces": 4,
+        "description": "Năm dòng kẻ được đánh số từ dưới lên trên là dòng 1, dòng 2, dòng 3, dòng 4 và dòng 5. Bốn khe được đánh số từ dưới lên trên là khe 1, khe 2, khe 3 và khe 4.",
+        "components": [
+          {
+            "name": "Dòng kẻ",
+            "definition": "Các đường ngang song song tạo thành khuông nhạc.",
+            "position": "Có năm dòng, được đánh số từ dưới lên trên."
+          },
+          {
+            "name": "Khe nhạc",
+            "definition": "Khoảng trống nằm giữa hai dòng kẻ liên tiếp.",
+            "position": "Có bốn khe, được đánh số từ dưới lên trên."
+          }
+        ],
+        "position_order": {
+          "from_bottom_to_top": [
+            "Dòng 1",
+            "Khe 1",
+            "Dòng 2",
+            "Khe 2",
+            "Dòng 3",
+            "Khe 3",
+            "Dòng 4",
+            "Khe 4",
+            "Dòng 5"
+          ]
+        }
+      },
+      "rules": [
+        "Khuông nhạc tiêu chuẩn gồm năm dòng kẻ và bốn khe nhạc.",
+        "Dòng kẻ và khe nhạc được đếm từ dưới lên trên, không đếm từ trên xuống dưới.",
+        "Mỗi vị trí liên tiếp trên khuông nhạc, từ dòng sang khe hoặc từ khe sang dòng, tương ứng với một bậc tên nốt liền kề.",
+        "Chỉ nhìn vị trí nốt trên khuông nhạc chưa đủ để xác định tên nốt; cần biết khóa nhạc được đặt ở đầu khuông.",
+        "Một vị trí trên khuông có thể biểu thị cao độ khác nhau tùy theo loại khóa nhạc.",
+        "Các nốt nằm ngoài phạm vi năm dòng kẻ được ghi bằng dòng kẻ phụ."
+      ],
+      "examples": [
+        {
+          "question": "Khuông nhạc có bao nhiêu dòng kẻ?",
+          "answer": "Khuông nhạc tiêu chuẩn có năm dòng kẻ ngang song song."
+        },
+        {
+          "question": "Khuông nhạc có bao nhiêu khe?",
+          "answer": "Khuông nhạc có bốn khe nằm giữa năm dòng kẻ."
+        },
+        {
+          "question": "Dòng kẻ được đánh số theo hướng nào?",
+          "answer": "Dòng kẻ được đánh số từ dưới lên trên. Dòng dưới cùng là dòng 1 và dòng trên cùng là dòng 5."
+        },
+        {
+          "question": "Khe nhạc là gì?",
+          "answer": "Khe nhạc là khoảng trống nằm giữa hai dòng kẻ liên tiếp trên khuông nhạc."
+        },
+        {
+          "question": "Chỉ nhìn vị trí nốt trên khuông có xác định được tên nốt không?",
+          "answer": "Chưa đủ. Cần biết khóa nhạc được sử dụng vì mỗi loại khóa quy định tên nốt khác nhau tại cùng một vị trí."
+        }
+      ],
+      "application": [
+        "Nhận biết năm dòng kẻ và bốn khe trên bản nhạc.",
+        "Luyện xác định dòng và khe bằng cách đếm từ dưới lên trên.",
+        "Làm quen với việc xác định vị trí nốt trước khi học cách đọc nốt theo từng khóa.",
+        "Quan sát khuông nhạc để phân biệt các vị trí nằm trên dòng kẻ và nằm trong khe."
+      ],
+      "common_mistakes": [
+        "Nhầm khuông nhạc có bốn dòng kẻ và năm khe.",
+        "Đếm dòng kẻ từ trên xuống dưới.",
+        "Cho rằng cùng một vị trí trên khuông luôn tương ứng với cùng một tên nốt dù thay đổi khóa nhạc.",
+        "Nhầm vị trí nằm trên dòng kẻ với vị trí nằm trong khe.",
+        "Không nhận biết được các nốt nằm ngoài năm dòng kẻ."
+      ],
+      "related_terms": [
+        "dong_ke_va_khe_nhac",
+        "khoa_nhac",
+        "vi_tri_not_tren_khuong",
+        "not_phu"
+      ]
+    },
+    {
+      "id": "dong_ke_va_khe_nhac",
+      "name": "Dòng kẻ và khe nhạc",
+      "aliases": [
+        "dòng kẻ khuông nhạc",
+        "khe nhạc",
+        "vị trí dòng và khe",
+        "staff lines",
+        "staff spaces"
+      ],
+      "definition": "Dòng kẻ và khe nhạc là hai loại vị trí cơ bản để đặt nốt nhạc trên khuông nhạc. Dòng kẻ là các đường ngang, còn khe nhạc là khoảng trống giữa hai dòng kẻ. Nốt nhạc có thể được đặt trực tiếp trên dòng hoặc nằm trong khe. Mỗi vị trí liên tiếp từ dưới lên trên tương ứng với một tên nốt liền kề trong chuỗi Đô, Rê, Mi, Fa, Sol, La, Si.",
+      "function": [
+        "Xác định vị trí cụ thể của từng nốt trên khuông nhạc.",
+        "Giúp phân biệt các nốt có tên khác nhau.",
+        "Hỗ trợ đọc nốt theo thứ tự từ thấp lên cao hoặc từ cao xuống thấp.",
+        "Làm cơ sở để xác định vị trí nốt theo khóa Sol, khóa Fa và các khóa khác."
+      ],
+      "structure": {
+        "lines": [
+          {
+            "position": 1,
+            "name": "Dòng 1",
+            "description": "Dòng kẻ dưới cùng của khuông nhạc."
+          },
+          {
+            "position": 2,
+            "name": "Dòng 2",
+            "description": "Dòng kẻ thứ hai tính từ dưới lên."
+          },
+          {
+            "position": 3,
+            "name": "Dòng 3",
+            "description": "Dòng kẻ nằm giữa khuông nhạc."
+          },
+          {
+            "position": 4,
+            "name": "Dòng 4",
+            "description": "Dòng kẻ thứ tư tính từ dưới lên."
+          },
+          {
+            "position": 5,
+            "name": "Dòng 5",
+            "description": "Dòng kẻ trên cùng của khuông nhạc."
+          }
+        ],
+        "spaces": [
+          {
+            "position": 1,
+            "name": "Khe 1",
+            "description": "Khe nằm giữa dòng 1 và dòng 2."
+          },
+          {
+            "position": 2,
+            "name": "Khe 2",
+            "description": "Khe nằm giữa dòng 2 và dòng 3."
+          },
+          {
+            "position": 3,
+            "name": "Khe 3",
+            "description": "Khe nằm giữa dòng 3 và dòng 4."
+          },
+          {
+            "position": 4,
+            "name": "Khe 4",
+            "description": "Khe nằm giữa dòng 4 và dòng 5."
+          }
+        ],
+        "position_sequence": [
+          "Dòng 1",
+          "Khe 1",
+          "Dòng 2",
+          "Khe 2",
+          "Dòng 3",
+          "Khe 3",
+          "Dòng 4",
+          "Khe 4",
+          "Dòng 5"
+        ]
+      },
+      "rules": [
+        "Các dòng kẻ được đánh số từ 1 đến 5 theo chiều từ dưới lên trên.",
+        "Các khe được đánh số từ 1 đến 4 theo chiều từ dưới lên trên.",
+        "Nốt nằm trên đường ngang được gọi là nốt nằm trên dòng kẻ.",
+        "Nốt nằm giữa hai đường ngang được gọi là nốt nằm trong khe.",
+        "Khi đi từ một dòng lên khe ngay phía trên, tên nốt tăng lên một bậc.",
+        "Khi đi từ một khe lên dòng ngay phía trên, tên nốt cũng tăng lên một bậc.",
+        "Việc xác định tên nốt cụ thể phải dựa vào khóa nhạc."
+      ],
+      "examples": [
+        {
+          "question": "Dòng 1 nằm ở đâu?",
+          "answer": "Dòng 1 là dòng kẻ thấp nhất, nằm dưới cùng của khuông nhạc."
+        },
+        {
+          "question": "Khe 1 nằm ở đâu?",
+          "answer": "Khe 1 là khoảng trống nằm giữa dòng 1 và dòng 2."
+        },
+        {
+          "question": "Khi đi từ dòng 1 lên khe 1 thì vị trí nốt thay đổi như thế nào?",
+          "answer": "Tên nốt tăng lên một bậc liền kề trong chuỗi Đô, Rê, Mi, Fa, Sol, La, Si."
+        },
+        {
+          "question": "Dòng 5 nằm ở đâu?",
+          "answer": "Dòng 5 là dòng kẻ trên cùng của khuông nhạc."
+        },
+        {
+          "question": "Nốt nằm trong khe khác nốt nằm trên dòng như thế nào?",
+          "answer": "Nốt nằm trong khe có vị trí ở khoảng trống giữa hai dòng kẻ, còn nốt nằm trên dòng được đặt trực tiếp trên đường kẻ."
+        }
+      ],
+      "application": [
+        "Luyện đếm vị trí từ dòng 1 lên dòng 5.",
+        "Phân biệt nốt nằm trên dòng và nốt nằm trong khe.",
+        "Luyện đọc tên nốt theo thứ tự liền bậc sau khi đã xác định khóa nhạc.",
+        "Xác định vị trí của một nốt được chỉ định trong câu hỏi."
+      ],
+      "common_mistakes": [
+        "Nhầm khe 1 với dòng 1.",
+        "Đếm vị trí từ trên xuống dưới.",
+        "Bỏ qua các khe khi xác định thứ tự nốt.",
+        "Cho rằng hai nốt nằm trên hai dòng liên tiếp chỉ cách nhau một nửa cung. Thực tế, vị trí liên tiếp biểu thị một bậc tên nốt, còn khoảng cách cao độ cụ thể phụ thuộc vào dấu hóa và hệ thống âm."
+      ],
+      "related_terms": [
+        "khuong_nhac_khai_niem",
+        "khoa_nhac",
+        "vi_tri_not_tren_khuong"
+      ]
+    },
+    {
+      "id": "khoa_nhac",
+      "name": "Các loại khóa nhạc và chức năng",
+      "aliases": [
+        "khóa nhạc",
+        "khóa Sol",
+        "khóa Fa",
+        "khóa Đô",
+        "treble clef",
+        "bass clef",
+        "alto clef",
+        "tenor clef",
+        "clef"
+      ],
+      "definition": "Khóa nhạc là ký hiệu được đặt ở đầu khuông nhạc nhằm xác định tên nốt và cao độ quy ước cho các dòng, khe trên khuông. Khóa nhạc là căn cứ quan trọng để đọc đúng nốt nhạc. Những loại khóa thường gặp gồm khóa Sol, khóa Fa và khóa Đô.",
+      "function": [
+        "Xác định tên nốt tương ứng với từng dòng và khe trên khuông nhạc.",
+        "Xác định vùng cao độ thường dùng để ghi chép cho từng loại nhạc cụ hoặc giọng hát.",
+        "Giúp bản nhạc được ghi chép và đọc chính xác.",
+        "Phân biệt cách đọc nốt trên các khuông nhạc sử dụng khóa khác nhau."
+      ],
+      "structure": {
+        "treble_clef": {
+          "name": "Khóa Sol",
+          "english_name": "Treble Clef",
+          "symbol_name": "G clef",
+          "definition": "Khóa Sol là khóa nhạc có ký hiệu xoắn quanh dòng kẻ thứ hai tính từ dưới lên. Dòng này được xác định là nốt Sol ở quãng tám thứ nhất trên Đô giữa theo cách đánh số quãng tám khoa học.",
+          "reference_note": "Sol4 (G4)",
+          "reference_position": "Dòng 2",
+          "line_notes_bottom_to_top": [
+            "Mi4",
+            "Sol4",
+            "Si4",
+            "Rê5",
+            "Fa5"
+          ],
+          "space_notes_bottom_to_top": [
+            "Fa4",
+            "La4",
+            "Đô5",
+            "Mi5"
+          ],
+          "common_use": [
+            "Ghi chép các giai điệu có cao độ tương đối cao.",
+            "Thường dùng cho sáo, violin, tay phải piano và nhiều giọng hát."
+          ]
+        },
+        "bass_clef": {
+          "name": "Khóa Fa",
+          "english_name": "Bass Clef",
+          "symbol_name": "F clef",
+          "definition": "Khóa Fa có hai dấu chấm nằm hai bên dòng kẻ thứ tư tính từ dưới lên. Dòng này được xác định là nốt Fa ở quãng tám dưới Đô giữa.",
+          "reference_note": "Fa3 (F3)",
+          "reference_position": "Dòng 4",
+          "line_notes_bottom_to_top": [
+            "Sol2",
+            "Si2",
+            "Rê3",
+            "Fa3",
+            "La3"
+          ],
+          "space_notes_bottom_to_top": [
+            "La2",
+            "Đô3",
+            "Mi3",
+            "Sol3"
+          ],
+          "common_use": [
+            "Ghi chép các giai điệu có cao độ tương đối thấp.",
+            "Thường dùng cho cello, contrabass, bassoon, tay trái piano và nhiều nhạc cụ trầm."
+          ]
+        },
+        "alto_clef": {
+          "name": "Khóa Đô alto",
+          "english_name": "Alto Clef",
+          "definition": "Khóa Đô alto có phần giữa của ký hiệu khóa chỉ vào dòng kẻ thứ ba. Dòng này được xác định là Đô giữa.",
+          "reference_note": "Đô4 (C4)",
+          "reference_position": "Dòng 3",
+          "line_notes_bottom_to_top": [
+            "Fa3",
+            "La3",
+            "Đô4",
+            "Mi4",
+            "Sol4"
+          ],
+          "space_notes_bottom_to_top": [
+            "Sol3",
+            "Si3",
+            "Rê4",
+            "Fa4"
+          ],
+          "common_use": [
+            "Thường dùng cho đàn viola."
+          ]
+        },
+        "tenor_clef": {
+          "name": "Khóa Đô tenor",
+          "english_name": "Tenor Clef",
+          "definition": "Khóa Đô tenor có phần giữa của ký hiệu khóa chỉ vào dòng kẻ thứ tư. Dòng này được xác định là Đô giữa.",
+          "reference_note": "Đô4 (C4)",
+          "reference_position": "Dòng 4",
+          "line_notes_bottom_to_top": [
+            "Rê3",
+            "Fa3",
+            "La3",
+            "Đô4",
+            "Mi4"
+          ],
+          "space_notes_bottom_to_top": [
+            "Mi3",
+            "Sol3",
+            "Si3",
+            "Rê4"
+          ],
+          "common_use": [
+            "Có thể dùng cho một số nhạc cụ có âm vực trung trầm như cello, bassoon và trombone ở những đoạn có cao độ phù hợp."
+          ]
+        },
+        "middle_c": {
+          "name": "Đô giữa",
+          "english_name": "Middle C",
+          "note": "Đô4 (C4)",
+          "definition": "Đô giữa là nốt Đô thường được dùng làm mốc tham chiếu khi học đọc nốt. Trong hệ thống ký âm có khóa Sol, khóa Fa và khóa Đô, vị trí của Đô giữa được xác định khác nhau tùy theo khóa."
+        }
+      },
+      "rules": [
+        "Khóa nhạc được ghi ở đầu khuông nhạc, trước hóa biểu và các ký hiệu khác theo thứ tự trình bày thông thường.",
+        "Khóa Sol xác định dòng 2 là nốt Sol4.",
+        "Khóa Fa xác định dòng 4 là nốt Fa3.",
+        "Khóa Đô alto xác định dòng 3 là Đô4.",
+        "Khóa Đô tenor xác định dòng 4 là Đô4.",
+        "Không thể đọc chính xác tên nốt nếu không xác định loại khóa nhạc trước.",
+        "Một vị trí trên khuông nhạc có thể mang tên nốt khác nhau khi thay đổi khóa.",
+        "Khóa nhạc không phải là dấu hóa và không tự làm thay đổi tên nốt theo thăng hoặc giáng.",
+        "Khóa Sol và khóa Fa là hai loại khóa thường gặp nhất đối với người mới học nhạc lý."
+      ],
+      "examples": [
+        {
+          "question": "Khóa Sol dùng để xác định vị trí nốt nào?",
+          "answer": "Khóa Sol xác định dòng kẻ thứ hai từ dưới lên là nốt Sol4."
+        },
+        {
+          "question": "Khóa Fa dùng để xác định vị trí nốt nào?",
+          "answer": "Khóa Fa xác định dòng kẻ thứ tư từ dưới lên là nốt Fa3."
+        },
+        {
+          "question": "Khóa Đô alto xác định nốt nào?",
+          "answer": "Khóa Đô alto xác định dòng kẻ thứ ba là nốt Đô giữa, tức Đô4."
+        },
+        {
+          "question": "Khóa Đô tenor xác định nốt nào?",
+          "answer": "Khóa Đô tenor xác định dòng kẻ thứ tư là nốt Đô4."
+        },
+        {
+          "question": "Tại sao cần có khóa nhạc?",
+          "answer": "Khóa nhạc giúp xác định tên nốt và cao độ tương ứng với từng vị trí trên khuông nhạc."
+        },
+        {
+          "question": "Khóa Sol và khóa Fa có giống nhau không?",
+          "answer": "Không. Khóa Sol lấy dòng 2 làm mốc Sol4, còn khóa Fa lấy dòng 4 làm mốc Fa3. Vì vậy cách đọc tên nốt trên cùng một vị trí khuông sẽ khác nhau."
+        }
+      ],
+      "application": [
+        "Xác định khóa nhạc trước khi đọc bất kỳ nốt nào trên khuông.",
+        "Luyện đọc các nốt trên khóa Sol và khóa Fa.",
+        "Nhận biết khóa nhạc thường dùng trong bản nhạc piano, violin và các nhạc cụ khác.",
+        "Sử dụng Đô giữa làm mốc để liên hệ vị trí nốt giữa khóa Sol và khóa Fa."
+      ],
+      "common_mistakes": [
+        "Cho rằng khóa Sol xác định nốt Sol ở dòng 1.",
+        "Nhầm vị trí dòng 2 của khóa Sol với dòng 4 của khóa Fa.",
+        "Đọc nốt theo khóa Sol khi bản nhạc đang sử dụng khóa Fa.",
+        "Cho rằng khóa nhạc chỉ là ký hiệu trang trí ở đầu khuông.",
+        "Nhầm khóa Đô với dấu hóa Đô thăng hoặc Đô giáng."
+      ],
+      "related_terms": [
+        "khuong_nhac_khai_niem",
+        "ten_not_nhac",
+        "vi_tri_not_tren_khuong",
+        "not_phu",
+        "cach_doc_not_nhac"
+      ]
+    },
+    {
+      "id": "ten_not_nhac",
+      "name": "Tên gọi và quy ước nốt nhạc",
+      "aliases": [
+        "tên nốt nhạc",
+        "bảy nốt nhạc",
+        "Đô Rê Mi Fa Sol La Si",
+        "C D E F G A B",
+        "note names",
+        "musical notes"
+      ],
+      "definition": "Trong hệ thống nhạc lý phương Tây thông dụng, bảy tên nốt nhạc cơ bản là Đô, Rê, Mi, Fa, Sol, La và Si. Các tên này tương ứng với hệ thống chữ cái quốc tế C, D, E, F, G, A và B. Sau nốt Si, chuỗi tên nốt tiếp tục trở lại nốt Đô ở quãng tám tiếp theo. Tên nốt xác định vị trí của âm trong hệ thống ký âm, còn cao độ cụ thể còn phụ thuộc vào quãng tám và dấu hóa.",
+      "function": [
+        "Đặt tên và phân biệt các âm trong hệ thống nhạc lý.",
+        "Là cơ sở để đọc, viết và ghi nhớ nốt nhạc.",
+        "Giúp xác định tên nốt trên khuông nhạc sau khi đã biết khóa.",
+        "Là nền tảng để học gam, giọng, quãng, hợp âm và các kiến thức nhạc lý khác."
+      ],
+      "structure": {
+        "basic_note_names": [
+          {
+            "vietnamese_name": "Đô",
+            "international_name": "C",
+            "next_note": "Rê"
+          },
+          {
+            "vietnamese_name": "Rê",
+            "international_name": "D",
+            "next_note": "Mi"
+          },
+          {
+            "vietnamese_name": "Mi",
+            "international_name": "E",
+            "next_note": "Fa"
+          },
+          {
+            "vietnamese_name": "Fa",
+            "international_name": "F",
+            "next_note": "Sol"
+          },
+          {
+            "vietnamese_name": "Sol",
+            "international_name": "G",
+            "next_note": "La"
+          },
+          {
+            "vietnamese_name": "La",
+            "international_name": "A",
+            "next_note": "Si"
+          },
+          {
+            "vietnamese_name": "Si",
+            "international_name": "B",
+            "next_note": "Đô ở quãng tám tiếp theo"
+          }
+        ],
+        "note_sequence": [
+          "Đô",
+          "Rê",
+          "Mi",
+          "Fa",
+          "Sol",
+          "La",
+          "Si",
+          "Đô"
+        ],
+        "international_sequence": [
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "A",
+          "B",
+          "C"
+        ],
+        "octave": {
+          "definition": "Quãng tám là khoảng cách giữa hai nốt cùng tên liên tiếp, trong đó nốt phía trên có tần số gấp đôi nốt phía dưới trong hệ thống cao độ chuẩn.",
+          "example": "Đô4 (C4) và Đô5 (C5) là hai nốt cùng tên ở hai quãng tám khác nhau.",
+          "scientific_pitch_notation": "Hệ thống ký hiệu cao độ khoa học thường dùng chữ cái kết hợp với số quãng tám, ví dụ C4, D4, G4."
+        }
+      },
+      "rules": [
+        "Có bảy tên nốt cơ bản: Đô, Rê, Mi, Fa, Sol, La và Si.",
+        "Thứ tự tên nốt đi lên là Đô, Rê, Mi, Fa, Sol, La, Si rồi đến Đô ở quãng tám tiếp theo.",
+        "Quy ước chữ cái quốc tế là C = Đô, D = Rê, E = Mi, F = Fa, G = Sol, A = La, B = Si.",
+        "Sau Si là Đô ở quãng tám tiếp theo; sau C là D trong chuỗi tên chữ cái.",
+        "Tên nốt và quãng tám là hai thông tin khác nhau. Ví dụ Đô4 và Đô5 có cùng tên nốt nhưng khác cao độ.",
+        "Dấu thăng, dấu giáng và dấu bình có thể làm thay đổi cao độ của nốt nhưng không nhất thiết làm thay đổi chữ cái tên nốt.",
+        "Không được nhầm thứ tự chữ cái quốc tế bắt đầu từ A với thứ tự đọc nốt theo hệ Đô trưởng bắt đầu từ Đô."
+      ],
+      "examples": [
+        {
+          "question": "Có bao nhiêu nốt nhạc cơ bản?",
+          "answer": "Có bảy nốt nhạc cơ bản: Đô, Rê, Mi, Fa, Sol, La và Si."
+        },
+        {
+          "question": "Nốt Đô được ký hiệu bằng chữ cái nào?",
+          "answer": "Nốt Đô được ký hiệu bằng chữ C."
+        },
+        {
+          "question": "Nốt Mi được ký hiệu bằng chữ cái nào?",
+          "answer": "Nốt Mi được ký hiệu bằng chữ E."
+        },
+        {
+          "question": "Nốt Sol được ký hiệu bằng chữ cái nào?",
+          "answer": "Nốt Sol được ký hiệu bằng chữ G."
+        },
+        {
+          "question": "Sau nốt Si là nốt nào?",
+          "answer": "Sau nốt Si là nốt Đô ở quãng tám tiếp theo."
+        },
+        {
+          "question": "C, D, E, F, G, A, B tương ứng với những nốt nào?",
+          "answer": "C là Đô, D là Rê, E là Mi, F là Fa, G là Sol, A là La và B là Si."
+        },
+        {
+          "question": "Đô4 và Đô5 có phải cùng một nốt không?",
+          "answer": "Hai nốt có cùng tên Đô nhưng nằm ở hai quãng tám khác nhau nên có cao độ khác nhau."
+        }
+      ],
+      "application": [
+        "Học thuộc thứ tự bảy nốt nhạc cơ bản.",
+        "Ghi nhớ cách chuyển đổi giữa tên nốt tiếng Việt và chữ cái quốc tế.",
+        "Sử dụng tên nốt để đọc vị trí nốt trên khuông nhạc.",
+        "Phân biệt các nốt cùng tên nhưng nằm ở những quãng tám khác nhau."
+      ],
+      "common_mistakes": [
+        "Nhầm C là nốt Si thay vì Đô.",
+        "Nhầm D là Đô thay vì Rê.",
+        "Không nhớ thứ tự bảy nốt cơ bản.",
+        "Cho rằng sau Si là một tên nốt hoàn toàn mới thay vì quay lại Đô ở quãng tám tiếp theo.",
+        "Không phân biệt tên nốt với cao độ cụ thể của nốt.",
+        "Nhầm chữ cái A là nốt Đô vì thứ tự bảng chữ cái bắt đầu bằng A."
+      ],
+      "related_terms": [
+        "khoa_nhac",
+        "vi_tri_not_tren_khuong",
+        "not_phu",
+        "cach_doc_not_nhac"
+      ]
+    },
+    {
+      "id": "vi_tri_not_tren_khuong",
+      "name": "Vị trí các nốt trên khuông nhạc",
+      "aliases": [
+        "vị trí nốt nhạc",
+        "nốt Đô nằm ở đâu",
+        "nốt Rê nằm ở đâu",
+        "nốt Mi nằm ở đâu",
+        "nốt Fa nằm ở đâu",
+        "nốt Sol nằm ở đâu",
+        "nốt La nằm ở đâu",
+        "nốt Si nằm ở đâu",
+        "note positions on staff"
+      ],
+      "definition": "Vị trí nốt trên khuông nhạc là vị trí cụ thể mà đầu nốt nhạc được đặt trên dòng kẻ, trong khe hoặc trên các dòng kẻ phụ. Vị trí này kết hợp với khóa nhạc để xác định tên nốt và quãng tám. Trên cùng một khuông, thứ tự tên nốt tăng dần từ dưới lên trên và giảm dần từ trên xuống dưới.",
+      "function": [
+        "Giúp xác định chính xác tên nốt khi đọc bản nhạc.",
+        "Xác định cao độ tương đối của nốt thông qua vị trí trên khuông.",
+        "Giúp người học đọc nốt theo chiều đi lên hoặc đi xuống.",
+        "Làm cơ sở để nhận diện nốt trên bản nhạc bằng mắt."
+      ],
+      "structure": {
+        "treble_clef": {
+          "name": "Vị trí nốt trên khóa Sol",
+          "description": "Các vị trí được liệt kê từ dưới lên trên.",
+          "lines_bottom_to_top": [
+            {
+              "position": "Dòng 1",
+              "note": "Mi4",
+              "international_name": "E4"
+            },
+            {
+              "position": "Dòng 2",
+              "note": "Sol4",
+              "international_name": "G4"
+            },
+            {
+              "position": "Dòng 3",
+              "note": "Si4",
+              "international_name": "B4"
+            },
+            {
+              "position": "Dòng 4",
+              "note": "Rê5",
+              "international_name": "D5"
+            },
+            {
+              "position": "Dòng 5",
+              "note": "Fa5",
+              "international_name": "F5"
+            }
+          ],
+          "spaces_bottom_to_top": [
+            {
+              "position": "Khe 1",
+              "note": "Fa4",
+              "international_name": "F4"
+            },
+            {
+              "position": "Khe 2",
+              "note": "La4",
+              "international_name": "A4"
+            },
+            {
+              "position": "Khe 3",
+              "note": "Đô5",
+              "international_name": "C5"
+            },
+            {
+              "position": "Khe 4",
+              "note": "Mi5",
+              "international_name": "E5"
+            }
+          ],
+          "additional_reference": [
+            {
+              "position": "Dòng kẻ phụ ngay dưới khuông",
+              "note": "Đô4",
+              "international_name": "C4",
+              "description": "Đô giữa, nằm trên dòng kẻ phụ đầu tiên bên dưới khuông khóa Sol."
+            },
+            {
+              "position": "Khe giữa dòng 1 và dòng kẻ phụ dưới khuông",
+              "note": "Rê4",
+              "international_name": "D4"
+            }
+          ]
+        },
+        "bass_clef": {
+          "name": "Vị trí nốt trên khóa Fa",
+          "description": "Các vị trí được liệt kê từ dưới lên trên.",
+          "lines_bottom_to_top": [
+            {
+              "position": "Dòng 1",
+              "note": "Sol2",
+              "international_name": "G2"
+            },
+            {
+              "position": "Dòng 2",
+              "note": "Si2",
+              "international_name": "B2"
+            },
+            {
+              "position": "Dòng 3",
+              "note": "Rê3",
+              "international_name": "D3"
+            },
+            {
+              "position": "Dòng 4",
+              "note": "Fa3",
+              "international_name": "F3"
+            },
+            {
+              "position": "Dòng 5",
+              "note": "La3",
+              "international_name": "A3"
+            }
+          ],
+          "spaces_bottom_to_top": [
+            {
+              "position": "Khe 1",
+              "note": "La2",
+              "international_name": "A2"
+            },
+            {
+              "position": "Khe 2",
+              "note": "Đô3",
+              "international_name": "C3"
+            },
+            {
+              "position": "Khe 3",
+              "note": "Mi3",
+              "international_name": "E3"
+            },
+            {
+              "position": "Khe 4",
+              "note": "Sol3",
+              "international_name": "G3"
+            }
+          ],
+          "additional_reference": [
+            {
+              "position": "Dòng kẻ phụ ngay trên khuông",
+              "note": "Đô4",
+              "international_name": "C4",
+              "description": "Đô giữa, nằm trên dòng kẻ phụ đầu tiên phía trên khuông khóa Fa."
+            },
+            {
+              "position": "Khe giữa dòng kẻ phụ trên và dòng 5",
+              "note": "Si3",
+              "international_name": "B3"
+            }
+          ]
+        },
+        "comparison": [
+          {
+            "position": "Dòng 1",
+            "treble_clef": "Mi4",
+            "bass_clef": "Sol2"
+          },
+          {
+            "position": "Khe 1",
+            "treble_clef": "Fa4",
+            "bass_clef": "La2"
+          },
+          {
+            "position": "Dòng 2",
+            "treble_clef": "Sol4",
+            "bass_clef": "Si2"
+          },
+          {
+            "position": "Khe 2",
+            "treble_clef": "La4",
+            "bass_clef": "Đô3"
+          },
+          {
+            "position": "Dòng 3",
+            "treble_clef": "Si4",
+            "bass_clef": "Rê3"
+          },
+          {
+            "position": "Khe 3",
+            "treble_clef": "Đô5",
+            "bass_clef": "Mi3"
+          },
+          {
+            "position": "Dòng 4",
+            "treble_clef": "Rê5",
+            "bass_clef": "Fa3"
+          },
+          {
+            "position": "Khe 4",
+            "treble_clef": "Mi5",
+            "bass_clef": "Sol3"
+          },
+          {
+            "position": "Dòng 5",
+            "treble_clef": "Fa5",
+            "bass_clef": "La3"
+          }
+        ]
+      },
+      "rules": [
+        "Luôn xác định khóa nhạc trước khi xác định tên nốt.",
+        "Trên khóa Sol, năm dòng từ dưới lên là Mi, Sol, Si, Rê, Fa.",
+        "Trên khóa Sol, bốn khe từ dưới lên là Fa, La, Đô, Mi.",
+        "Trên khóa Fa, năm dòng từ dưới lên là Sol, Si, Rê, Fa, La.",
+        "Trên khóa Fa, bốn khe từ dưới lên là La, Đô, Mi, Sol.",
+        "Đô giữa là Đô4 (C4), nằm trên dòng kẻ phụ đầu tiên dưới khuông khóa Sol và trên dòng kẻ phụ đầu tiên phía trên khuông khóa Fa.",
+        "Khi đi lên một vị trí liền kề trên khuông, tên nốt tăng một bậc theo thứ tự Đô, Rê, Mi, Fa, Sol, La, Si.",
+        "Khi đi xuống một vị trí liền kề trên khuông, tên nốt giảm một bậc theo thứ tự Si, La, Sol, Fa, Mi, Rê, Đô.",
+        "Vị trí khuông xác định tên nốt và quãng tám theo khóa; dấu hóa có thể tiếp tục làm thay đổi cao độ của nốt.",
+        "Không được lấy bảng vị trí của khóa Sol để đọc bản nhạc đang sử dụng khóa Fa."
+      ],
+      "examples": [
+        {
+          "question": "Trên khóa Sol, dòng 1 là nốt gì?",
+          "answer": "Dòng 1 là nốt Mi4."
+        },
+        {
+          "question": "Trên khóa Sol, dòng 2 là nốt gì?",
+          "answer": "Dòng 2 là nốt Sol4."
+        },
+        {
+          "question": "Trên khóa Sol, dòng 3 là nốt gì?",
+          "answer": "Dòng 3 là nốt Si4."
+        },
+        {
+          "question": "Trên khóa Sol, dòng 4 là nốt gì?",
+          "answer": "Dòng 4 là nốt Rê5."
+        },
+        {
+          "question": "Trên khóa Sol, dòng 5 là nốt gì?",
+          "answer": "Dòng 5 là nốt Fa5."
+        },
+        {
+          "question": "Trên khóa Sol, khe 1 là nốt gì?",
+          "answer": "Khe 1 là nốt Fa4."
+        },
+        {
+          "question": "Trên khóa Sol, khe 2 là nốt gì?",
+          "answer": "Khe 2 là nốt La4."
+        },
+        {
+          "question": "Trên khóa Sol, khe 3 là nốt gì?",
+          "answer": "Khe 3 là nốt Đô5."
+        },
+        {
+          "question": "Trên khóa Sol, khe 4 là nốt gì?",
+          "answer": "Khe 4 là nốt Mi5."
+        },
+        {
+          "question": "Trên khóa Fa, dòng 1 là nốt gì?",
+          "answer": "Dòng 1 là nốt Sol2."
+        },
+        {
+          "question": "Trên khóa Fa, dòng 4 là nốt gì?",
+          "answer": "Dòng 4 là nốt Fa3."
+        },
+        {
+          "question": "Trên khóa Fa, khe 2 là nốt gì?",
+          "answer": "Khe 2 là nốt Đô3."
+        },
+        {
+          "question": "Đô giữa nằm ở đâu trên khóa Sol?",
+          "answer": "Đô giữa (Đô4) nằm trên dòng kẻ phụ đầu tiên ngay dưới khuông nhạc khóa Sol."
+        },
+        {
+          "question": "Đô giữa nằm ở đâu trên khóa Fa?",
+          "answer": "Đô giữa (Đô4) nằm trên dòng kẻ phụ đầu tiên ngay phía trên khuông nhạc khóa Fa."
+        },
+        {
+          "question": "Cùng là dòng 1 nhưng khóa Sol và khóa Fa có cùng tên nốt không?",
+          "answer": "Không. Dòng 1 khóa Sol là Mi4, còn dòng 1 khóa Fa là Sol2."
+        }
+      ],
+      "application": [
+        "Luyện đọc lần lượt năm dòng và bốn khe trên khóa Sol.",
+        "Luyện đọc lần lượt năm dòng và bốn khe trên khóa Fa.",
+        "Sử dụng bảng vị trí để kiểm tra tên nốt khi đọc bản nhạc.",
+        "Luyện xác định Đô giữa làm mốc tham chiếu giữa hai khóa.",
+        "Thực hành đọc các chuỗi nốt đi lên và đi xuống trên khuông nhạc."
+      ],
+      "common_mistakes": [
+        "Nhầm nốt Mi dòng 1 của khóa Sol với nốt Sol dòng 1 của khóa Fa.",
+        "Đọc dòng 2 khóa Sol thành nốt La thay vì Sol.",
+        "Đọc khe 2 khóa Sol thành nốt Si thay vì La.",
+        "Nhầm khe 3 khóa Sol là nốt Si thay vì Đô.",
+        "Cho rằng Đô giữa nằm ở dòng 1 của khóa Sol.",
+        "Không phân biệt được Đô giữa trên khóa Sol và khóa Fa.",
+        "Chỉ đếm dòng mà bỏ qua các khe khi xác định vị trí nốt.",
+        "Không xét dấu hóa khi xác định cao độ thực tế của nốt."
+      ],
+      "related_terms": [
+        "khuong_nhac_khai_niem",
+        "dong_ke_va_khe_nhac",
+        "khoa_nhac",
+        "ten_not_nhac",
+        "not_phu",
+        "cach_doc_not_nhac"
+      ]
+    },
+    {
+      "id": "not_phu",
+      "name": "Dòng kẻ phụ và khe phụ",
+      "aliases": [
+        "dòng kẻ phụ",
+        "khe phụ",
+        "ledger lines",
+        "ledger spaces",
+        "nốt ngoài khuông nhạc",
+        "nốt nằm ngoài năm dòng kẻ"
+      ],
+      "definition": "Dòng kẻ phụ là những đoạn kẻ ngang ngắn được thêm phía trên hoặc phía dưới khuông nhạc để ghi các nốt có cao độ nằm ngoài phạm vi năm dòng kẻ chính. Khe phụ là khoảng trống nằm giữa các dòng kẻ phụ hoặc giữa dòng kẻ phụ với dòng kẻ chính gần nhất. Chúng giúp mở rộng phạm vi ghi nốt mà không cần tạo thêm một khuông nhạc mới.",
+      "function": [
+        "Ghi các nốt có cao độ thấp hơn hoặc cao hơn phạm vi năm dòng kẻ chính.",
+        "Mở rộng phạm vi cao độ của khuông nhạc.",
+        "Giúp ghi chép nốt nhạc chính xác khi giai điệu vượt khỏi phạm vi khuông.",
+        "Cho phép sử dụng cùng một khuông nhạc cho nhiều nốt ở các quãng tám khác nhau."
+      ],
+      "structure": {
+        "ledger_line": {
+          "definition": "Đoạn kẻ ngang ngắn được vẽ qua vị trí đầu nốt nhạc nằm ngoài năm dòng kẻ chính.",
+          "position": [
+            "Phía trên dòng 5.",
+            "Phía dưới dòng 1."
+          ]
+        },
+        "ledger_space": {
+          "definition": "Khoảng trống nằm giữa dòng kẻ phụ và dòng kẻ chính gần nhất hoặc giữa hai dòng kẻ phụ liên tiếp.",
+          "position": [
+            "Phía trên dòng 5.",
+            "Phía dưới dòng 1."
+          ]
+        },
+        "treble_clef_examples": [
+          {
+            "position": "Dòng kẻ phụ đầu tiên dưới khuông",
+            "note": "Đô4",
+            "international_name": "C4",
+            "description": "Đô giữa."
+          },
+          {
+            "position": "Khe ngay dưới dòng 1",
+            "note": "Rê4",
+            "international_name": "D4"
+          },
+          {
+            "position": "Dòng kẻ phụ đầu tiên trên khuông",
+            "note": "La5",
+            "international_name": "A5"
+          },
+          {
+            "position": "Khe ngay trên dòng 5",
+            "note": "Sol5",
+            "international_name": "G5"
+          }
+        ],
+        "bass_clef_examples": [
+          {
+            "position": "Dòng kẻ phụ đầu tiên trên khuông",
+            "note": "Đô4",
+            "international_name": "C4",
+            "description": "Đô giữa."
+          },
+          {
+            "position": "Khe ngay trên dòng 5",
+            "note": "Si3",
+            "international_name": "B3"
+          },
+          {
+            "position": "Dòng kẻ phụ đầu tiên dưới khuông",
+            "note": "Mi2",
+            "international_name": "E2"
+          },
+          {
+            "position": "Khe ngay dưới dòng 1",
+            "note": "Fa2",
+            "international_name": "F2"
+          }
+        ]
+      },
+      "rules": [
+        "Dòng kẻ phụ chỉ được vẽ tại vị trí cần ghi nốt nằm ngoài năm dòng kẻ chính.",
+        "Dòng kẻ phụ thường ngắn hơn các dòng kẻ chính của khuông nhạc.",
+        "Nốt nằm trên dòng kẻ phụ phải có đầu nốt được đặt đúng tại vị trí dòng kẻ phụ.",
+        "Nốt nằm trong khe phụ không có đường kẻ đi qua chính giữa đầu nốt.",
+        "Dòng kẻ phụ có thể xuất hiện phía trên hoặc phía dưới khuông nhạc.",
+        "Muốn xác định tên nốt trên dòng kẻ phụ vẫn phải căn cứ vào khóa nhạc.",
+        "Không được nhầm dòng kẻ phụ với dòng kẻ chính của một khuông nhạc khác."
+      ],
+      "examples": [
+        {
+          "question": "Dòng kẻ phụ là gì?",
+          "answer": "Dòng kẻ phụ là đoạn kẻ ngang ngắn được thêm phía trên hoặc phía dưới khuông nhạc để ghi các nốt nằm ngoài năm dòng kẻ chính."
+        },
+        {
+          "question": "Tại sao cần có dòng kẻ phụ?",
+          "answer": "Dòng kẻ phụ giúp ghi các nốt có cao độ quá cao hoặc quá thấp so với phạm vi năm dòng kẻ chính."
+        },
+        {
+          "question": "Đô giữa nằm trên dòng kẻ phụ nào của khóa Sol?",
+          "answer": "Đô giữa (Đô4) nằm trên dòng kẻ phụ đầu tiên phía dưới khuông khóa Sol."
+        },
+        {
+          "question": "Đô giữa nằm trên dòng kẻ phụ nào của khóa Fa?",
+          "answer": "Đô giữa (Đô4) nằm trên dòng kẻ phụ đầu tiên phía trên khuông khóa Fa."
+        },
+        {
+          "question": "Khe phụ khác dòng kẻ phụ như thế nào?",
+          "answer": "Dòng kẻ phụ là một đoạn đường ngang đi qua vị trí nốt, còn khe phụ là khoảng trống giữa các dòng kẻ."
+        }
+      ],
+      "application": [
+        "Nhận biết các nốt nằm ngoài năm dòng kẻ chính.",
+        "Luyện đọc Đô giữa trên khuông khóa Sol và khóa Fa.",
+        "Phân biệt nốt nằm trên dòng kẻ phụ với nốt nằm trong khe phụ.",
+        "Thực hành đọc những nốt cao hoặc thấp hơn phạm vi khuông nhạc."
+      ],
+      "common_mistakes": [
+        "Không nhận ra dòng kẻ phụ vì đoạn kẻ ngắn.",
+        "Nhầm Đô giữa trên khóa Sol với Đô giữa trên khóa Fa.",
+        "Đọc nốt nằm trong khe phụ thành nốt nằm trên dòng kẻ phụ.",
+        "Quên xác định khóa nhạc trước khi đọc nốt phụ.",
+        "Cho rằng dòng kẻ phụ chỉ xuất hiện phía dưới khuông."
+      ],
+      "related_terms": [
+        "khuong_nhac_khai_niem",
+        "khoa_nhac",
+        "vi_tri_not_tren_khuong",
+        "cach_doc_not_nhac"
+      ]
+    },
+    {
+      "id": "cach_doc_not_nhac",
+      "name": "Phương pháp đọc và xác định nốt nhạc",
+      "aliases": [
+        "cách đọc nốt nhạc",
+        "cách xác định nốt trên khuông",
+        "đọc nốt theo khóa Sol",
+        "đọc nốt theo khóa Fa",
+        "nhận diện nốt nhạc",
+        "how to read music notes",
+        "note identification"
+      ],
+      "definition": "Đọc nốt nhạc là quá trình xác định tên nốt và cao độ dựa trên vị trí đầu nốt trên khuông nhạc, loại khóa nhạc, quãng tám và các dấu hóa liên quan. Người học cần xác định khóa nhạc trước, sau đó xác định vị trí dòng hoặc khe, đếm thứ tự tên nốt và xét các dấu hóa để đọc đúng nốt.",
+      "function": [
+        "Giúp người học đọc được tên nốt và cao độ trong bản nhạc.",
+        "Hỗ trợ quá trình học hát và chơi nhạc cụ.",
+        "Là kỹ năng nền tảng để tiếp cận các kiến thức nhạc lý khác.",
+        "Giúp nhận biết sự chuyển động đi lên, đi xuống hoặc lặp lại của giai điệu.",
+        "Giảm nhầm lẫn khi đọc các nốt nằm trên dòng kẻ phụ hoặc trong các khóa khác nhau."
+      ],
+      "structure": {
+        "reading_method": [
+          {
+            "step": 1,
+            "name": "Xác định khóa nhạc",
+            "description": "Quan sát ký hiệu ở đầu khuông để xác định bản nhạc sử dụng khóa Sol, khóa Fa hoặc khóa khác."
+          },
+          {
+            "step": 2,
+            "name": "Xác định vị trí nốt",
+            "description": "Quan sát đầu nốt nằm trên dòng kẻ, trong khe hay trên dòng kẻ phụ."
+          },
+          {
+            "step": 3,
+            "name": "Đếm vị trí từ mốc tham chiếu",
+            "description": "Sử dụng nốt đã biết từ khóa nhạc để xác định tên các nốt còn lại theo thứ tự Đô, Rê, Mi, Fa, Sol, La, Si."
+          },
+          {
+            "step": 4,
+            "name": "Xác định quãng tám",
+            "description": "Dựa vào vị trí và khóa nhạc để xác định nốt thuộc quãng tám nào, ví dụ C4 hoặc C5."
+          },
+          {
+            "step": 5,
+            "name": "Xét dấu hóa",
+            "description": "Quan sát hóa biểu và dấu hóa bất thường để xác định cao độ thực tế của nốt."
+          },
+          {
+            "step": 6,
+            "name": "Đọc tên nốt",
+            "description": "Kết hợp tên nốt, quãng tám và dấu hóa nếu có để đọc đầy đủ thông tin của nốt."
+          }
+        ],
+        "reference_positions": {
+          "treble_clef": {
+            "reference_note": "Sol4",
+            "reference_position": "Dòng 2",
+            "method": "Từ Sol4 trên dòng 2, đi xuống lần lượt là Fa4 ở khe 1, Mi4 ở dòng 1, Rê4 ở khe dưới dòng 1 và Đô4 ở dòng kẻ phụ đầu tiên dưới khuông."
+          },
+          "bass_clef": {
+            "reference_note": "Fa3",
+            "reference_position": "Dòng 4",
+            "method": "Từ Fa3 trên dòng 4, đi xuống lần lượt là Mi3 ở khe 3, Rê3 ở dòng 3, Đô3 ở khe 2, Si2 ở dòng 2 và La2 ở khe 1."
+          }
+        },
+        "reading_direction": {
+          "ascending": "Khi đi lên từng vị trí liền kề trên khuông, tên nốt tăng theo thứ tự Đô, Rê, Mi, Fa, Sol, La, Si rồi quay lại Đô ở quãng tám tiếp theo.",
+          "descending": "Khi đi xuống từng vị trí liền kề trên khuông, tên nốt giảm theo thứ tự Si, La, Sol, Fa, Mi, Rê, Đô rồi tiếp tục xuống các quãng tám thấp hơn."
+        }
+      },
+      "rules": [
+        "Luôn xác định khóa nhạc trước khi đọc nốt.",
+        "Đếm vị trí từ dưới lên trên khi xác định nốt theo chiều đi lên.",
+        "Mỗi lần chuyển từ dòng sang khe hoặc khe sang dòng liền kề là tăng hoặc giảm một bậc tên nốt.",
+        "Cần phân biệt vị trí của nốt với cao độ thực tế sau khi xét dấu hóa.",
+        "Cần xác định quãng tám khi bản nhạc yêu cầu đọc đầy đủ cao độ.",
+        "Khi gặp nốt nằm ngoài năm dòng kẻ chính, cần kiểm tra dòng kẻ phụ và khe phụ.",
+        "Không được áp dụng bảng nốt của khóa Sol cho khóa Fa hoặc ngược lại.",
+        "Nếu có hóa biểu hoặc dấu hóa bất thường, cần xét chúng khi đọc cao độ của nốt.",
+        "Tên nốt và cao độ là hai thông tin liên quan nhưng không hoàn toàn giống nhau: cùng một tên nốt có thể xuất hiện ở nhiều quãng tám."
+      ],
+      "examples": [
+        {
+          "question": "Các bước cơ bản để đọc một nốt nhạc là gì?",
+          "answer": "Trước tiên xác định khóa nhạc, sau đó xác định vị trí đầu nốt trên dòng hoặc khe, đếm tên nốt theo mốc tham chiếu, xác định quãng tám và cuối cùng xét dấu hóa."
+        },
+        {
+          "question": "Làm thế nào để xác định một nốt trên khóa Sol?",
+          "answer": "Lấy dòng 2 làm mốc Sol4, sau đó đếm lên hoặc xuống theo thứ tự Đô, Rê, Mi, Fa, Sol, La, Si để tìm tên nốt ở vị trí cần xác định."
+        },
+        {
+          "question": "Làm thế nào để xác định một nốt trên khóa Fa?",
+          "answer": "Lấy dòng 4 làm mốc Fa3, sau đó đếm lên hoặc xuống theo thứ tự các tên nốt liền kề để xác định vị trí nốt."
+        },
+        {
+          "question": "Nốt nằm trên dòng 1 của khóa Sol là nốt gì?",
+          "answer": "Đó là Mi4."
+        },
+        {
+          "question": "Nốt nằm trong khe 2 của khóa Sol là nốt gì?",
+          "answer": "Đó là La4."
+        },
+        {
+          "question": "Nốt nằm trên dòng 4 của khóa Fa là nốt gì?",
+          "answer": "Đó là Fa3."
+        },
+        {
+          "question": "Khi đọc một nốt có dấu thăng cần chú ý điều gì?",
+          "answer": "Cần xác định tên nốt và vị trí trước, sau đó xét dấu thăng để xác định cao độ được nâng lên một nửa cung."
+        },
+        {
+          "question": "Tại sao cần xác định khóa nhạc trước khi đọc nốt?",
+          "answer": "Vì khóa nhạc quy định tên nốt tại từng dòng và khe. Nếu xác định sai khóa thì có thể đọc sai toàn bộ các nốt trên khuông."
+        }
+      ],
+      "application": [
+        "Luyện đọc tên các nốt trên khóa Sol theo thứ tự từ thấp lên cao.",
+        "Luyện đọc tên các nốt trên khóa Fa theo thứ tự từ thấp lên cao.",
+        "Thực hành xác định Đô giữa làm mốc tham chiếu.",
+        "Đọc các nốt trên dòng kẻ phụ.",
+        "Kết hợp nhận diện vị trí nốt với hóa biểu và dấu hóa bất thường.",
+        "Luyện đọc các chuỗi nốt ngắn để tăng khả năng nhận diện vị trí nốt."
+      ],
+      "common_mistakes": [
+        "Không xác định khóa nhạc trước khi đọc nốt.",
+        "Nhầm thứ tự các dòng và khe.",
+        "Đọc nốt từ trên xuống dưới khi đang cần xác định chiều đi lên.",
+        "Nhầm vị trí nốt trên khóa Sol với vị trí nốt trên khóa Fa.",
+        "Không xác định quãng tám của nốt.",
+        "Bỏ qua dòng kẻ phụ khi gặp nốt nằm ngoài khuông.",
+        "Chỉ đọc tên nốt mà không xét dấu hóa.",
+        "Nhầm lẫn tên nốt với cao độ thực tế."
+      ],
+      "related_terms": [
+        "khuong_nhac_khai_niem",
+        "dong_ke_va_khe_nhac",
+        "khoa_nhac",
+        "ten_not_nhac",
+        "vi_tri_not_tren_khuong",
+        "not_phu"
+      ]
+    }
+  ]
+}

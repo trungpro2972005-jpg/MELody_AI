@@ -1,0 +1,1016 @@
+
+{
+  "category_id": "cau_truc_ban_nhac",
+  "category_name": "Cấu trúc bản nhạc",
+  "description": "Kiến thức về cách tổ chức và sắp xếp các thành phần của một tác phẩm âm nhạc, từ mô-típ, tiết nhạc, câu nhạc đến đoạn nhạc, phần nhạc và hình thức toàn tác phẩm. Bao gồm các nguyên tắc phát triển chủ đề, nhắc lại, tương phản, biến tấu và những hình thức âm nhạc phổ biến.",
+  "version": "1.0",
+  "language": "vi",
+  "knowledge_units": [
+    {
+      "id": "cau_truc_khai_niem",
+      "name": "Khái niệm cấu trúc bản nhạc",
+      "aliases": [
+        "cấu trúc âm nhạc",
+        "hình thức âm nhạc",
+        "musical structure",
+        "musical form"
+      ],
+      "definition": "Cấu trúc bản nhạc là cách tổ chức, sắp xếp và liên kết các thành phần âm nhạc trong một tác phẩm, tạo nên sự thống nhất và mạch phát triển của tác phẩm. Các thành phần có thể được tổ chức từ những đơn vị nhỏ như mô-típ, tiết nhạc, câu nhạc đến các đơn vị lớn hơn như đoạn nhạc, phần nhạc và toàn bộ hình thức tác phẩm. Cấu trúc giúp người nghe nhận biết sự lặp lại, phát triển, tương phản và kết thúc của các ý tưởng âm nhạc.",
+      "function": [
+        "Tổ chức các ý tưởng âm nhạc thành một tổng thể có trật tự.",
+        "Tạo sự thống nhất giữa các thành phần của tác phẩm.",
+        "Tạo sự cân đối, liên kết và phát triển trong âm nhạc.",
+        "Giúp người nghe nhận biết các phần giống nhau hoặc khác nhau.",
+        "Làm cơ sở cho việc phân tích, ghi nhớ và biểu diễn tác phẩm."
+      ],
+      "structure": {
+        "small_units": [
+          "Mô-típ âm nhạc",
+          "Tiết nhạc",
+          "Câu nhạc"
+        ],
+        "medium_units": [
+          "Đoạn nhạc",
+          "Phần nhạc"
+        ],
+        "large_units": [
+          "Toàn bộ hình thức tác phẩm"
+        ],
+        "organizational_principles": [
+          "Nhắc lại",
+          "Phát triển",
+          "Tương phản",
+          "Biến tấu",
+          "Liên kết và kết thúc"
+        ]
+      },
+      "rules": [
+        "Các đơn vị cấu trúc nhỏ thường kết hợp với nhau để tạo thành đơn vị lớn hơn.",
+        "Một tác phẩm có thể sử dụng một hoặc nhiều chủ đề âm nhạc.",
+        "Cấu trúc âm nhạc có thể dựa trên sự nhắc lại, tương phản hoặc phát triển ý tưởng.",
+        "Không phải mọi tác phẩm đều có cấu trúc giống nhau.",
+        "Cần phân biệt cấu trúc của tác phẩm với cách chia trang hoặc chia hệ thống khuông nhạc trong bản in."
+      ],
+      "examples": [
+        "Một bài hát có thể gồm phần mở đầu, phiên khúc, điệp khúc và phần kết.",
+        "Một đoạn nhạc ngắn có thể được xây dựng từ hai câu nhạc có quan hệ hỏi – đáp.",
+        "Một tác phẩm khí nhạc có thể sử dụng hình thức sonata gồm trình bày, phát triển và tái hiện."
+      ],
+      "application": [
+        "Phân tích hình thức và bố cục của tác phẩm.",
+        "Xác định các phần, đoạn và câu nhạc.",
+        "Hỗ trợ ghi nhớ và luyện tập biểu diễn.",
+        "Sáng tác và phát triển ý tưởng âm nhạc."
+      ],
+      "common_mistakes": [
+        "Cho rằng cấu trúc bản nhạc chỉ là cách chia các ô nhịp.",
+        "Nhầm lẫn giữa câu nhạc, đoạn nhạc và phần nhạc.",
+        "Cho rằng mọi tác phẩm đều phải có một hình thức cố định.",
+        "Không phân biệt sự nhắc lại nguyên dạng với sự phát triển hoặc biến tấu."
+      ],
+      "related_terms": [
+        "mo_tip",
+        "tiet_nhac",
+        "cau_nhac",
+        "doan_nhac",
+        "phan_nhac",
+        "chu_de_am_nhac"
+      ]
+    },
+    {
+      "id": "mo_tip",
+      "name": "Mô-típ âm nhạc (Motif)",
+      "aliases": [
+        "motif",
+        "mô típ",
+        "mô-típ",
+        "âm hình",
+        "musical motif",
+        "music motive"
+      ],
+      "definition": "Mô-típ âm nhạc là một đơn vị ý tưởng âm nhạc ngắn, có đặc điểm dễ nhận biết về giai điệu, tiết tấu, nhịp điệu hoặc sự kết hợp giữa các yếu tố này. Mô-típ thường là thành phần nhỏ được sử dụng để xây dựng và phát triển các câu nhạc, đoạn nhạc hoặc chủ đề của tác phẩm.",
+      "function": [
+        "Tạo ra ý tưởng âm nhạc cơ bản cho tác phẩm.",
+        "Làm chất liệu để xây dựng câu nhạc và chủ đề.",
+        "Giúp tạo sự thống nhất và khả năng nhận diện tác phẩm.",
+        "Là cơ sở để phát triển âm nhạc thông qua nhắc lại, biến đổi hoặc mở rộng."
+      ],
+      "structure": {
+        "melodic_motif": "Mô-típ được nhận diện chủ yếu qua hướng đi và quan hệ cao độ của các nốt nhạc.",
+        "rhythmic_motif": "Mô-típ được nhận diện chủ yếu qua cách sắp xếp các trường độ và tiết tấu.",
+        "combined_motif": "Mô-típ kết hợp đặc điểm giai điệu và tiết tấu."
+      },
+      "rules": [
+        "Mô-típ thường có độ dài ngắn, nhưng không có số nốt hoặc số phách cố định.",
+        "Một mô-típ có thể được nhắc lại nguyên dạng ở vị trí khác.",
+        "Mô-típ có thể được biến đổi bằng cách thay đổi cao độ, tiết tấu, hướng đi giai điệu hoặc cách phối hợp các yếu tố.",
+        "Một chủ đề âm nhạc có thể được xây dựng từ một hoặc nhiều mô-típ.",
+        "Không phải mọi nhóm nốt ngắn đều có vai trò là mô-típ; cần xét tính nhận diện và chức năng trong tác phẩm."
+      ],
+      "examples": [
+        "Một nhóm bốn nốt có tiết tấu ngắn – ngắn – dài – dài được lặp lại trong nhiều câu nhạc có thể tạo thành mô-típ tiết tấu.",
+        "Một âm hình giai điệu đi lên từng bậc rồi quay xuống có thể được phát triển thành nhiều biến thể.",
+        "Trong một tác phẩm, mô-típ mở đầu có thể xuất hiện nhiều lần với cao độ hoặc tiết tấu được thay đổi."
+      ],
+      "application": [
+        "Nhận diện ý tưởng âm nhạc lặp lại trong tác phẩm.",
+        "Phân tích cách nhà soạn nhạc phát triển chủ đề.",
+        "Sáng tác giai điệu từ một âm hình ngắn.",
+        "Luyện tập ghi nhớ các mẫu giai điệu và tiết tấu."
+      ],
+      "common_mistakes": [
+        "Đồng nhất mô-típ với toàn bộ câu nhạc.",
+        "Cho rằng mô-típ bắt buộc phải có một số nốt cố định.",
+        "Chỉ nhận diện mô-típ theo cao độ mà bỏ qua tiết tấu.",
+        "Cho rằng mô-típ xuất hiện lại phải giống hoàn toàn lần đầu."
+      ],
+      "related_terms": [
+        "tiet_nhac",
+        "cau_nhac",
+        "chu_de_am_nhac",
+        "bien_tau"
+      ]
+    },
+    {
+      "id": "tiet_nhac",
+      "name": "Tiết nhạc",
+      "aliases": [
+        "tiết nhạc",
+        "musical subphrase",
+        "phrase member",
+        "nửa câu nhạc"
+      ],
+      "definition": "Tiết nhạc là đơn vị cấu trúc nhỏ trong câu nhạc, thường gồm một nhóm mô-típ hoặc một ý nhạc ngắn có quan hệ chặt chẽ với các tiết nhạc khác. Trong nhiều trường hợp, hai tiết nhạc kết hợp tạo thành một câu nhạc hoàn chỉnh. Tuy nhiên, cách phân chia tiết nhạc có thể thay đổi tùy theo phong cách, cấu trúc và ngữ cảnh của tác phẩm.",
+      "function": [
+        "Tổ chức câu nhạc thành các đơn vị nhỏ hơn.",
+        "Tạo sự cân đối giữa các thành phần trong câu nhạc.",
+        "Giúp hình thành quan hệ hỏi – đáp hoặc tiếp nối giữa các ý nhạc.",
+        "Hỗ trợ phân tích và ghi nhớ cấu trúc giai điệu."
+      ],
+      "structure": {
+        "common_organization": "Một câu nhạc có thể gồm hai tiết nhạc có độ dài tương đương hoặc khác nhau.",
+        "first_segment": "Tiết nhạc thứ nhất có thể đưa ra ý tưởng ban đầu.",
+        "second_segment": "Tiết nhạc thứ hai có thể tiếp nối, mở rộng, trả lời hoặc hoàn thiện ý tưởng."
+      },
+      "rules": [
+        "Tiết nhạc thường ngắn hơn câu nhạc.",
+        "Không có quy định bắt buộc mọi câu nhạc đều phải có đúng hai tiết nhạc.",
+        "Ranh giới tiết nhạc có thể được nhận biết qua nhịp điệu, hướng giai điệu, điểm nghỉ và sự phân chia ý nhạc.",
+        "Cần xét mối quan hệ âm nhạc thay vì chỉ dựa vào số lượng ô nhịp để xác định tiết nhạc."
+      ],
+      "examples": [
+        "Một câu nhạc dài bốn ô nhịp có thể được chia thành hai tiết nhạc, mỗi tiết dài hai ô nhịp.",
+        "Tiết nhạc thứ nhất tạo một ý giai điệu chưa hoàn chỉnh, tiết nhạc thứ hai tiếp nối và đưa giai điệu về điểm kết.",
+        "Một câu nhạc có thể được chia thành ba tiết nhạc ngắn nếu cách tổ chức âm nhạc yêu cầu."
+      ],
+      "application": [
+        "Phân tích cấu trúc bên trong của câu nhạc.",
+        "Chia nhỏ giai điệu để luyện tập.",
+        "Xác định các điểm nghỉ và điểm nối giữa những ý nhạc.",
+        "Sáng tác câu nhạc có sự cân đối và liên kết."
+      ],
+      "common_mistakes": [
+        "Cho rằng tiết nhạc luôn dài hai ô nhịp.",
+        "Nhầm tiết nhạc với ô nhịp.",
+        "Cho rằng một câu nhạc luôn phải chia thành hai tiết nhạc bằng nhau.",
+        "Chỉ dựa vào dấu lặng để xác định ranh giới tiết nhạc."
+      ],
+      "related_terms": [
+        "mo_tip",
+        "cau_nhac",
+        "doan_nhac"
+      ]
+    },
+    {
+      "id": "cau_nhac",
+      "name": "Câu nhạc (Musical Phrase)",
+      "aliases": [
+        "phrase",
+        "musical phrase",
+        "câu giai điệu",
+        "câu nhạc"
+      ],
+      "definition": "Câu nhạc là một đơn vị âm nhạc tương đối hoàn chỉnh về mặt ý tưởng, có điểm bắt đầu, quá trình phát triển và điểm kết thúc hoặc tạm nghỉ. Câu nhạc thường được hình thành từ các mô-típ và tiết nhạc liên kết với nhau. Trong giai điệu, câu nhạc có thể được nhận biết thông qua hướng đi giai điệu, tiết tấu, sự phân chia ý nhạc, điểm nghỉ và cảm giác kết thúc.",
+      "function": [
+        "Tạo nên một ý tưởng giai điệu tương đối hoàn chỉnh.",
+        "Tổ chức giai điệu thành các đơn vị dễ nhận biết và ghi nhớ.",
+        "Tạo sự cân đối giữa các phần của đoạn nhạc.",
+        "Giúp xác định cách lấy hơi, ngắt câu và thể hiện sắc thái khi biểu diễn.",
+        "Là thành phần quan trọng để xây dựng đoạn nhạc."
+      ],
+      "structure": {
+        "beginning": "Đưa ra ý tưởng hoặc âm hình giai điệu ban đầu.",
+        "development": "Mở rộng, tiếp nối hoặc biến đổi ý tưởng.",
+        "ending": "Tạo cảm giác tạm dừng hoặc hoàn chỉnh bằng một điểm kết phù hợp."
+      },
+      "rules": [
+        "Câu nhạc có thể có độ dài khác nhau tùy tác phẩm.",
+        "Câu nhạc thường được hình thành từ một hoặc nhiều tiết nhạc.",
+        "Một câu nhạc có thể kết thúc bằng cảm giác chưa hoàn chỉnh hoặc hoàn chỉnh.",
+        "Điểm kết của câu nhạc không nhất thiết trùng với cuối một ô nhịp.",
+        "Cần phân tích cả giai điệu, tiết tấu và hòa âm để xác định ranh giới câu nhạc."
+      ],
+      "examples": [
+        "Một giai điệu gồm bốn ô nhịp có thể tạo thành một câu nhạc hoàn chỉnh.",
+        "Hai câu nhạc có thể nối tiếp nhau để tạo thành một đoạn nhạc.",
+        "Một câu nhạc có thể kết thúc bằng âm chủ để tạo cảm giác ổn định."
+      ],
+      "application": [
+        "Chia câu khi luyện hát hoặc chơi nhạc cụ.",
+        "Xác định cách lấy hơi và ngắt nghỉ.",
+        "Phân tích sự phát triển của giai điệu.",
+        "Xây dựng các câu nhạc trong sáng tác."
+      ],
+      "common_mistakes": [
+        "Đồng nhất câu nhạc với một dòng khuông nhạc.",
+        "Cho rằng câu nhạc luôn có bốn ô nhịp.",
+        "Cho rằng mọi câu nhạc đều phải kết thúc bằng âm chủ.",
+        "Không phân biệt câu nhạc với tiết nhạc và đoạn nhạc."
+      ],
+      "related_terms": [
+        "mo_tip",
+        "tiet_nhac",
+        "cau_nhac_hoi_dap",
+        "doan_nhac"
+      ]
+    },
+    {
+      "id": "cau_nhac_hoi_dap",
+      "name": "Câu nhạc hỏi và câu nhạc đáp",
+      "aliases": [
+        "câu hỏi và câu đáp",
+        "antecedent and consequent",
+        "musical question and answer",
+        "câu nhạc tiền đề và hậu đề"
+      ],
+      "definition": "Câu nhạc hỏi và câu nhạc đáp là hai câu nhạc có quan hệ liên kết, trong đó câu thứ nhất thường tạo cảm giác chưa hoàn chỉnh hoặc đặt ra một ý tưởng, còn câu thứ hai tiếp nối và có xu hướng hoàn thiện ý tưởng đó. Trong phân tích âm nhạc, hai câu này thường được gọi là câu tiền đề (antecedent) và câu hậu đề (consequent).",
+      "function": [
+        "Tạo sự đối thoại và liên kết giữa các câu nhạc.",
+        "Tạo cảm giác chờ đợi rồi được giải quyết.",
+        "Giúp đoạn nhạc có cấu trúc cân đối và dễ ghi nhớ.",
+        "Tạo sự phát triển cho chủ đề âm nhạc."
+      ],
+      "structure": {
+        "antecedent": {
+          "vietnamese_name": "Câu tiền đề hoặc câu hỏi",
+          "function": "Đưa ra ý tưởng âm nhạc và thường kết thúc bằng cảm giác chưa hoàn chỉnh."
+        },
+        "consequent": {
+          "vietnamese_name": "Câu hậu đề hoặc câu đáp",
+          "function": "Tiếp nối ý tưởng và thường kết thúc với cảm giác hoàn chỉnh hơn."
+        }
+      },
+      "rules": [
+        "Hai câu thường có quan hệ về mô-típ, tiết tấu hoặc đường nét giai điệu.",
+        "Câu hỏi thường kết thúc bằng một dạng kết chưa hoàn chỉnh, chẳng hạn kết ở hợp âm át trong ngữ cảnh giọng trưởng.",
+        "Câu đáp thường có xu hướng tạo sự hoàn chỉnh hơn, chẳng hạn kết ở hợp âm chủ.",
+        "Hai câu có thể có độ dài tương đương nhưng không bắt buộc phải bằng nhau.",
+        "Quan hệ hỏi – đáp là cách mô tả chức năng âm nhạc, không nhất thiết là hai câu hát có nội dung đặt câu hỏi và trả lời."
+      ],
+      "examples": [
+        "Câu thứ nhất kết thúc ở hợp âm át của giọng Đô trưởng, tạo cảm giác cần tiếp tục; câu thứ hai kết thúc ở hợp âm chủ Đô trưởng, tạo cảm giác ổn định.",
+        "Hai câu có thể bắt đầu bằng cùng một mô-típ nhưng câu thứ hai thay đổi phần kết.",
+        "Câu hỏi và câu đáp có thể sử dụng hai đường giai điệu khác nhau nhưng vẫn liên kết về chủ đề."
+      ],
+      "application": [
+        "Phân tích cấu trúc câu nhạc trong bài hát.",
+        "Nhận biết quan hệ giữa các câu giai điệu.",
+        "Sáng tác giai điệu theo kiểu hỏi – đáp.",
+        "Thể hiện sắc thái chờ đợi và hoàn chỉnh khi biểu diễn."
+      ],
+      "common_mistakes": [
+        "Cho rằng câu hỏi luôn phải kết thúc bằng dấu hỏi hoặc lời ca nghi vấn.",
+        "Cho rằng câu đáp bắt buộc phải lặp lại nguyên vẹn câu hỏi.",
+        "Đồng nhất câu hỏi với kết nửa và câu đáp với kết hoàn toàn trong mọi trường hợp.",
+        "Chỉ xét cao độ mà bỏ qua quan hệ hòa âm và cảm giác kết thúc."
+      ],
+      "related_terms": [
+        "cau_nhac",
+        "cadence",
+        "doan_nhac",
+        "hoa_am"
+      ]
+    },
+    {
+      "id": "doan_nhac",
+      "name": "Đoạn nhạc (Musical Section hoặc Period)",
+      "aliases": [
+        "đoạn nhạc",
+        "period",
+        "musical period",
+        "section",
+        "đơn vị đoạn nhạc"
+      ],
+      "definition": "Đoạn nhạc là một đơn vị cấu trúc lớn hơn câu nhạc, thường gồm một hoặc nhiều câu nhạc có quan hệ chặt chẽ về nội dung và chức năng. Đoạn nhạc có thể tạo thành một ý tưởng âm nhạc tương đối hoàn chỉnh và có vị trí trong hình thức tổng thể của tác phẩm. Trong một số hệ thống lý thuyết, thuật ngữ period được dùng với nghĩa hẹp hơn để chỉ một cấu trúc gồm các câu tiền đề và hậu đề; vì vậy cần căn cứ vào ngữ cảnh khi sử dụng thuật ngữ này.",
+      "function": [
+        "Liên kết nhiều câu nhạc thành một đơn vị lớn hơn.",
+        "Tạo sự hoàn chỉnh về ý tưởng âm nhạc.",
+        "Tổ chức các phần trong hình thức tác phẩm.",
+        "Tạo cơ sở để phát triển hoặc tương phản với đoạn nhạc khác."
+      ],
+      "structure": {
+        "common_components": [
+          "Một hoặc nhiều câu nhạc",
+          "Các mô-típ có quan hệ liên kết",
+          "Điểm kết hoặc điểm chuyển tiếp"
+        ],
+        "possible_organization": "Một đoạn nhạc có thể gồm hai câu nhạc, chẳng hạn câu hỏi và câu đáp."
+      },
+      "rules": [
+        "Đoạn nhạc thường có quy mô lớn hơn câu nhạc.",
+        "Không có số lượng câu nhạc cố định cho mọi đoạn.",
+        "Đoạn nhạc có thể kết thúc tương đối hoàn chỉnh hoặc tạo cảm giác cần chuyển sang đoạn tiếp theo.",
+        "Trong một số tài liệu, đoạn nhạc và period có phạm vi ý nghĩa khác nhau; không nên mặc định hai thuật ngữ luôn đồng nghĩa.",
+        "Cần xem xét cả quan hệ giai điệu, hòa âm và cấu trúc để xác định ranh giới đoạn nhạc."
+      ],
+      "examples": [
+        "Một đoạn nhạc gồm hai câu, trong đó câu thứ nhất tạo cảm giác chưa hoàn chỉnh và câu thứ hai tạo cảm giác kết thúc.",
+        "Một bài hát có thể có đoạn phiên khúc và đoạn điệp khúc với nội dung giai điệu khác nhau.",
+        "Một tác phẩm khí nhạc có thể gồm nhiều đoạn nhạc liên kết thành các phần lớn."
+      ],
+      "application": [
+        "Phân chia tác phẩm thành các đoạn.",
+        "Phân tích sự phát triển và tương phản giữa các đoạn.",
+        "Xác định vị trí chuyển tiếp trong tác phẩm.",
+        "Hỗ trợ ghi nhớ và biểu diễn."
+      ],
+      "common_mistakes": [
+        "Đồng nhất đoạn nhạc với câu nhạc.",
+        "Cho rằng một đoạn nhạc luôn có đúng hai câu.",
+        "Nhầm thuật ngữ period với section trong mọi hệ thống lý thuyết.",
+        "Chỉ dựa vào dấu lặp để xác định đoạn nhạc."
+      ],
+      "related_terms": [
+        "cau_nhac",
+        "phan_nhac",
+        "chu_de_am_nhac",
+        "hinh_thuc_mot_doan"
+      ]
+    },
+    {
+      "id": "phan_nhac",
+      "name": "Phần nhạc (Section)",
+      "aliases": [
+        "section",
+        "phần của tác phẩm",
+        "music section",
+        "phần A phần B"
+      ],
+      "definition": "Phần nhạc là một đơn vị cấu trúc có quy mô tương đối lớn trong tác phẩm, được hình thành từ một hoặc nhiều đoạn nhạc. Các phần thường có chức năng hoặc đặc điểm riêng, chẳng hạn giới thiệu chủ đề, phát triển ý tưởng, tạo tương phản hoặc kết thúc tác phẩm. Trong phân tích hình thức, các phần thường được ký hiệu bằng chữ cái A, B, C để thể hiện mối quan hệ giữa chúng.",
+      "function": [
+        "Tổ chức các đoạn nhạc thành bố cục lớn hơn.",
+        "Phân chia tác phẩm theo chức năng và nội dung âm nhạc.",
+        "Tạo sự tương phản và phát triển giữa các phần.",
+        "Giúp người phân tích mô tả hình thức tác phẩm bằng ký hiệu."
+      ],
+      "structure": {
+        "section_A": "Phần A thường giới thiệu chủ đề hoặc ý tưởng âm nhạc chính.",
+        "section_B": "Phần B có thể tạo tương phản hoặc phát triển nội dung của phần A.",
+        "section_C": "Phần C có thể mở rộng, bổ sung hoặc tạo một ý tưởng mới."
+      },
+      "rules": [
+        "Một phần nhạc có thể bao gồm nhiều đoạn nhạc.",
+        "Các phần có thể được ký hiệu A, B, C theo thứ tự xuất hiện.",
+        "Nếu phần A xuất hiện lại, có thể ký hiệu A' khi có biến đổi hoặc A khi được nhắc lại nguyên dạng theo quy ước phân tích.",
+        "Ranh giới giữa các phần có thể được nhận biết qua chủ đề, giọng điệu, hòa âm, tiết tấu và cấu trúc.",
+        "Không phải mọi tác phẩm đều có đủ ba phần A, B và C."
+      ],
+      "examples": [
+        "Hình thức A-B gồm phần A và phần B có nội dung khác nhau.",
+        "Hình thức A-B-A có phần A xuất hiện lại sau phần B.",
+        "Một bài hát có thể có phần phiên khúc, điệp khúc và phần chuyển tiếp."
+      ],
+      "application": [
+        "Phân tích bố cục tổng thể của tác phẩm.",
+        "Xác định các phần tương phản hoặc nhắc lại.",
+        "Mô tả hình thức bằng ký hiệu chữ cái.",
+        "Hỗ trợ ghi nhớ cấu trúc khi biểu diễn."
+      ],
+      "common_mistakes": [
+        "Nhầm phần nhạc với đoạn nhạc.",
+        "Cho rằng ký hiệu A, B, C là ký hiệu bắt buộc được in trong mọi bản nhạc.",
+        "Cho rằng phần A' luôn giống hệt phần A.",
+        "Chỉ dựa vào lời ca để phân chia phần nhạc mà bỏ qua cấu trúc âm nhạc."
+      ],
+      "related_terms": [
+        "doan_nhac",
+        "chu_de_am_nhac",
+        "hinh_thuc_mot_doan",
+        "hinh_thuc_hai_doan",
+        "hinh_thuc_ba_doan"
+      ]
+    },
+    {
+      "id": "chu_de_am_nhac",
+      "name": "Chủ đề âm nhạc (Theme)",
+      "aliases": [
+        "theme",
+        "chủ đề",
+        "chủ đề giai điệu",
+        "musical theme",
+        "chủ đề chính"
+      ],
+      "definition": "Chủ đề âm nhạc là một ý tưởng âm nhạc có tính nhận diện, thường được thể hiện bằng một giai điệu hoặc một nhóm mô-típ có đặc điểm riêng. Chủ đề có thể xuất hiện ở đầu tác phẩm, được nhắc lại, biến đổi hoặc phát triển trong các phần tiếp theo. Chủ đề không nhất thiết phải là một câu nhạc duy nhất mà có thể bao gồm một cấu trúc dài hơn.",
+      "function": [
+        "Tạo nội dung âm nhạc chính để người nghe nhận diện.",
+        "Làm chất liệu cho sự phát triển của tác phẩm.",
+        "Liên kết các phần khác nhau thông qua những yếu tố âm nhạc chung.",
+        "Tạo bản sắc và tính thống nhất cho tác phẩm."
+      ],
+      "structure": {
+        "melodic_identity": "Đường nét giai điệu đặc trưng.",
+        "rhythmic_identity": "Đặc điểm tiết tấu có tính nhận diện.",
+        "harmonic_context": "Quan hệ hòa âm hỗ trợ và định hình chủ đề.",
+        "development": "Chủ đề có thể được nhắc lại, biến đổi, mở rộng hoặc chuyển sang giọng khác."
+      },
+      "rules": [
+        "Chủ đề thường có tính nhận diện rõ ràng.",
+        "Chủ đề có thể được xây dựng từ một hoặc nhiều mô-típ.",
+        "Một tác phẩm có thể có một chủ đề chính hoặc nhiều chủ đề.",
+        "Chủ đề có thể xuất hiện ở nhiều giọng hoặc được biến đổi về tiết tấu, cao độ và hòa âm.",
+        "Không đồng nhất chủ đề với toàn bộ hình thức tác phẩm."
+      ],
+      "examples": [
+        "Một giai điệu mở đầu có đặc điểm tiết tấu nổi bật và được nhắc lại trong phần kết có thể là chủ đề chính.",
+        "Một tác phẩm có thể giới thiệu chủ đề thứ nhất, sau đó trình bày chủ đề thứ hai có tính tương phản.",
+        "Một chủ đề có thể được trình bày lại ở giọng khác để tạo sự thay đổi về màu sắc âm nhạc."
+      ],
+      "application": [
+        "Nhận diện chủ đề chính trong tác phẩm.",
+        "Phân tích sự phát triển chủ đề.",
+        "So sánh các lần xuất hiện của cùng một chủ đề.",
+        "Sáng tác và phát triển ý tưởng âm nhạc."
+      ],
+      "common_mistakes": [
+        "Cho rằng chủ đề chỉ là một mô-típ ngắn.",
+        "Cho rằng chủ đề luôn phải xuất hiện ở đầu tác phẩm.",
+        "Nhầm chủ đề với phần nhạc.",
+        "Không nhận ra chủ đề khi nó được biến đổi."
+      ],
+      "related_terms": [
+        "mo_tip",
+        "cau_nhac",
+        "doan_nhac",
+        "bien_tau"
+      ]
+    },
+    {
+      "id": "nhac_lai_trong_am_nhac",
+      "name": "Sự nhắc lại trong âm nhạc",
+      "aliases": [
+        "repetition",
+        "nhắc lại",
+        "lặp lại giai điệu",
+        "âm nhạc lặp lại"
+      ],
+      "definition": "Sự nhắc lại là nguyên tắc tổ chức âm nhạc trong đó một mô-típ, câu nhạc, đoạn nhạc hoặc phần nhạc được trình bày lại. Việc nhắc lại có thể giữ nguyên nội dung hoặc có những thay đổi nhỏ về cao độ, tiết tấu, hòa âm, cách phối khí và sắc thái. Sự nhắc lại giúp tạo tính thống nhất và làm cho ý tưởng âm nhạc trở nên dễ nhận biết.",
+      "function": [
+        "Tạo tính thống nhất và liên kết trong tác phẩm.",
+        "Giúp người nghe ghi nhớ chủ đề.",
+        "Tạo cảm giác quen thuộc và cân đối.",
+        "Nhấn mạnh một ý tưởng âm nhạc quan trọng.",
+        "Làm cơ sở để tạo biến thể và phát triển."
+      ],
+      "structure": {
+        "exact_repetition": "Nhắc lại nguyên dạng một ý tưởng âm nhạc.",
+        "varied_repetition": "Nhắc lại nhưng có thay đổi một số yếu tố.",
+        "repetition_at_different_pitch": "Nhắc lại ý tưởng ở cao độ hoặc giọng khác."
+      },
+      "rules": [
+        "Sự nhắc lại có thể diễn ra ở nhiều cấp độ, từ mô-típ đến toàn bộ phần nhạc.",
+        "Không phải mọi lần xuất hiện lại đều phải giống hoàn toàn lần đầu.",
+        "Một đoạn nhạc được nhắc lại có thể được thay đổi về hòa âm hoặc phối khí mà vẫn giữ đặc điểm nhận diện.",
+        "Cần phân biệt sự nhắc lại với việc phát triển một ý tưởng mới."
+      ],
+      "examples": [
+        "Điệp khúc của một bài hát được lặp lại sau mỗi phiên khúc.",
+        "Một mô-típ giai điệu xuất hiện ở đầu tác phẩm và được nhắc lại ở cuối tác phẩm.",
+        "Một câu nhạc được trình bày lại ở giọng khác nhưng giữ nguyên đường nét tiết tấu."
+      ],
+      "application": [
+        "Phân tích các phần lặp lại trong tác phẩm.",
+        "Nhận biết cấu trúc điệp khúc và chủ đề.",
+        "Sáng tác giai điệu có tính thống nhất.",
+        "Hỗ trợ ghi nhớ và biểu diễn."
+      ],
+      "common_mistakes": [
+        "Cho rằng nhắc lại luôn có nghĩa là lặp nguyên dạng.",
+        "Không nhận ra sự nhắc lại khi giai điệu được chuyển giọng.",
+        "Nhầm sự nhắc lại với sự biến tấu.",
+        "Cho rằng một tác phẩm có nhiều phần lặp lại sẽ thiếu tính sáng tạo."
+      ],
+      "related_terms": [
+        "bien_tau",
+        "chu_de_am_nhac",
+        "hinh_thuc_mot_doan",
+        "hinh_thuc_rondo"
+      ]
+    },
+    {
+      "id": "tuong_phan_trong_am_nhac",
+      "name": "Sự tương phản trong âm nhạc",
+      "aliases": [
+        "contrast",
+        "tương phản",
+        "đối lập âm nhạc",
+        "musical contrast"
+      ],
+      "definition": "Sự tương phản là nguyên tắc tổ chức âm nhạc trong đó các mô-típ, câu nhạc, đoạn nhạc hoặc phần nhạc có những đặc điểm khác nhau được đặt cạnh nhau. Sự khác biệt có thể thể hiện ở giai điệu, tiết tấu, tốc độ, cường độ, giọng điệu, hòa âm, âm sắc hoặc cách phối khí. Tương phản tạo sự đa dạng và làm nổi bật các phần của tác phẩm.",
+      "function": [
+        "Tạo sự đa dạng trong nội dung âm nhạc.",
+        "Làm nổi bật sự khác biệt giữa các phần.",
+        "Tạo cảm giác chuyển biến và phát triển.",
+        "Giúp người nghe nhận biết ranh giới giữa các phần nhạc.",
+        "Tạo sự cân bằng với nguyên tắc nhắc lại."
+      ],
+      "structure": {
+        "melodic_contrast": "Khác biệt về đường nét và cấu trúc giai điệu.",
+        "rhythmic_contrast": "Khác biệt về tiết tấu và nhịp điệu.",
+        "dynamic_contrast": "Khác biệt về cường độ mạnh nhẹ.",
+        "tempo_contrast": "Khác biệt về tốc độ.",
+        "tonal_contrast": "Khác biệt về giọng hoặc trung tâm âm điệu.",
+        "timbre_contrast": "Khác biệt về âm sắc và cách phối khí."
+      },
+      "rules": [
+        "Tương phản có thể xuất hiện giữa hai câu nhạc hoặc hai phần lớn của tác phẩm.",
+        "Các yếu tố tương phản không nhất thiết phải thay đổi đồng thời.",
+        "Sự tương phản vẫn có thể nằm trong một tổng thể thống nhất nhờ quan hệ chủ đề hoặc cấu trúc.",
+        "Cần phân biệt tương phản với sự thay đổi ngẫu nhiên không có vai trò cấu trúc."
+      ],
+      "examples": [
+        "Phần A có giai điệu nhẹ nhàng, phần B có tiết tấu mạnh và nhanh hơn.",
+        "Một câu nhạc sử dụng âm vực thấp, câu tiếp theo chuyển lên âm vực cao.",
+        "Một tác phẩm chuyển từ sắc thái êm dịu sang mạnh mẽ để tạo sự tương phản."
+      ],
+      "application": [
+        "Phân tích sự khác biệt giữa các phần của tác phẩm.",
+        "Sáng tác các đoạn nhạc có tính đa dạng.",
+        "Thể hiện sự chuyển biến về sắc thái khi biểu diễn.",
+        "Nhận diện hình thức có các phần tương phản."
+      ],
+      "common_mistakes": [
+        "Cho rằng tương phản chỉ là thay đổi tốc độ.",
+        "Cho rằng các phần tương phản không được có bất kỳ yếu tố chung nào.",
+        "Nhầm tương phản với sự phát triển từ cùng một mô-típ.",
+        "Không phân biệt tương phản về giai điệu với tương phản về phối khí."
+      ],
+      "related_terms": [
+        "nhac_lai_trong_am_nhac",
+        "bien_tau",
+        "phan_nhac",
+        "hinh_thuc_hai_doan"
+      ]
+    },
+    {
+      "id": "bien_tau",
+      "name": "Sự biến tấu âm nhạc (Variation)",
+      "aliases": [
+        "variation",
+        "biến tấu",
+        "phát triển biến tấu",
+        "musical variation"
+      ],
+      "definition": "Biến tấu là cách phát triển một chủ đề hoặc ý tưởng âm nhạc bằng việc thay đổi một hoặc nhiều yếu tố nhưng vẫn giữ lại những đặc điểm đủ để người nghe nhận ra mối liên hệ với chủ đề ban đầu. Các yếu tố có thể được biến đổi gồm giai điệu, tiết tấu, hòa âm, nhịp điệu, âm sắc, âm vực và cách phối khí.",
+      "function": [
+        "Tạo sự đa dạng từ một ý tưởng âm nhạc ban đầu.",
+        "Duy trì tính thống nhất thông qua chủ đề gốc.",
+        "Phát triển nội dung tác phẩm mà không cần đưa ra chủ đề hoàn toàn mới.",
+        "Tạo sự phong phú về sắc thái và cách thể hiện."
+      ],
+      "structure": {
+        "melodic_variation": "Thay đổi đường nét hoặc một số cao độ trong giai điệu.",
+        "rhythmic_variation": "Thay đổi cách phân chia và sắp xếp trường độ.",
+        "harmonic_variation": "Thay đổi hoặc bổ sung cách hòa âm cho chủ đề.",
+        "ornamental_variation": "Thêm các nốt trang trí hoặc hình thức trang sức giai điệu.",
+        "textural_variation": "Thay đổi cách phối khí hoặc kết cấu âm thanh."
+      },
+      "rules": [
+        "Biến tấu phải duy trì mối liên hệ nhận diện với chủ đề ban đầu.",
+        "Có thể chỉ thay đổi một yếu tố hoặc đồng thời nhiều yếu tố.",
+        "Mức độ biến đổi có thể nhẹ hoặc rất lớn tùy phong cách.",
+        "Một chủ đề có thể được phát triển thành nhiều biến tấu liên tiếp.",
+        "Không phải mọi thay đổi trong bản nhạc đều được xem là biến tấu; cần có quan hệ rõ ràng với chủ đề gốc."
+      ],
+      "examples": [
+        "Một giai điệu được giữ nguyên cao độ nhưng thay đổi tiết tấu từ nốt đen sang các nốt móc đơn.",
+        "Một chủ đề được trình bày lại với nhiều nốt trang trí hơn.",
+        "Một giai điệu ban đầu được chuyển sang âm vực cao và phối khí bằng nhạc cụ khác.",
+        "Một chủ đề được giữ lại đường nét chính nhưng thay đổi hòa âm ở lần trình bày tiếp theo."
+      ],
+      "application": [
+        "Phân tích cách phát triển chủ đề trong tác phẩm.",
+        "Sáng tác các phiên bản khác nhau từ một giai điệu.",
+        "Tạo sự phong phú trong biểu diễn và phối khí.",
+        "Nhận diện hình thức chủ đề và biến tấu."
+      ],
+      "common_mistakes": [
+        "Cho rằng biến tấu là thay đổi hoàn toàn chủ đề.",
+        "Nhầm biến tấu với việc nhắc lại nguyên dạng.",
+        "Cho rằng chỉ thay đổi giai điệu mới được xem là biến tấu.",
+        "Không nhận ra mối liên hệ giữa biến tấu và chủ đề ban đầu."
+      ],
+      "related_terms": [
+        "chu_de_am_nhac",
+        "nhac_lai_trong_am_nhac",
+        "tuong_phan_trong_am_nhac",
+        "hinh_thuc_chu_de_va_bien_tau"
+      ]
+    },
+    {
+      "id": "hinh_thuc_mot_doan",
+      "name": "Hình thức một đoạn đơn",
+      "aliases": [
+        "hình thức một đoạn",
+        "one-part form",
+        "binary? no",
+        "hình thức đơn đoạn",
+        "one-section form"
+      ],
+      "definition": "Hình thức một đoạn đơn là hình thức âm nhạc có một phần chính, thường được ký hiệu là A. Phần này có thể gồm một hoặc nhiều câu nhạc liên kết với nhau để tạo thành một ý tưởng tương đối hoàn chỉnh. Đây là một trong những hình thức có quy mô nhỏ và thường gặp trong các bài hát hoặc tác phẩm ngắn.",
+      "function": [
+        "Trình bày một ý tưởng âm nhạc tập trung trong một phần.",
+        "Tạo cấu trúc gọn gàng và dễ ghi nhớ.",
+        "Phù hợp với các tác phẩm có nội dung ngắn hoặc một chủ đề thống nhất."
+      ],
+      "structure": {
+        "notation": "A",
+        "main_section": "Một phần âm nhạc chính.",
+        "internal_content": "Có thể gồm một hoặc nhiều câu nhạc, có thể có sự nhắc lại hoặc biến đổi."
+      },
+      "rules": [
+        "Toàn bộ tác phẩm được tổ chức trong một phần chính.",
+        "Một phần có thể gồm nhiều câu nhạc.",
+        "Hình thức một đoạn đơn không đồng nghĩa với việc tác phẩm chỉ có một câu nhạc.",
+        "Sự nhắc lại bên trong phần A không nhất thiết làm tác phẩm trở thành hình thức hai đoạn."
+      ],
+      "examples": [
+        "Một bài hát ngắn chỉ có một phần giai điệu chính và không có phần B độc lập.",
+        "Một tác phẩm nhỏ gồm hai câu nhạc có liên hệ chặt chẽ, cùng tạo thành phần A."
+      ],
+      "application": [
+        "Nhận diện hình thức tác phẩm ngắn.",
+        "Phân tích sự tổ chức của một phần âm nhạc.",
+        "Sáng tác giai điệu có bố cục đơn giản."
+      ],
+      "common_mistakes": [
+        "Cho rằng hình thức một đoạn chỉ có một câu nhạc.",
+        "Nhầm sự nhắc lại nội bộ với việc xuất hiện một phần mới.",
+        "Đồng nhất mọi bài hát ngắn với hình thức một đoạn đơn.",
+        "Chỉ dựa vào độ dài tác phẩm để xác định hình thức."
+      ],
+      "related_terms": [
+        "phan_nhac",
+        "cau_nhac",
+        "hinh_thuc_hai_doan",
+        "hinh_thuc_ba_doan"
+      ]
+    },
+    {
+      "id": "hinh_thuc_hai_doan",
+      "name": "Hình thức hai đoạn đơn",
+      "aliases": [
+        "hình thức hai đoạn",
+        "binary form",
+        "two-part form",
+        "hình thức AB",
+        "hình thức A B"
+      ],
+      "definition": "Hình thức hai đoạn đơn là hình thức âm nhạc gồm hai phần chính, thường được ký hiệu là A và B. Hai phần có thể có nội dung tương phản, trong đó phần B có thể phát triển ý tưởng từ phần A hoặc đưa ra chất liệu mới. Hình thức này có thể có sự khác biệt về giai điệu, giọng điệu, hòa âm và cách tổ chức câu nhạc.",
+      "function": [
+        "Tạo bố cục gồm hai phần có quan hệ với nhau.",
+        "Tạo sự phát triển hoặc tương phản giữa hai phần.",
+        "Giúp tác phẩm có cấu trúc lớn hơn hình thức một đoạn đơn."
+      ],
+      "structure": {
+        "notation": "A-B",
+        "section_A": "Phần thứ nhất, giới thiệu ý tưởng âm nhạc.",
+        "section_B": "Phần thứ hai, có thể phát triển, tương phản hoặc bổ sung cho phần A.",
+        "relationship": "Hai phần có thể khác nhau nhưng vẫn liên kết về chủ đề hoặc cấu trúc."
+      },
+      "rules": [
+        "Tác phẩm có hai phần chính được phân biệt về chức năng hoặc nội dung.",
+        "Phần B không nhất thiết phải hoàn toàn khác phần A.",
+        "Một số hình thức hai đoạn có dấu lặp cho từng phần.",
+        "Không nên xác định hình thức chỉ bằng cách đếm số dấu lặp hoặc số dòng khuông nhạc."
+      ],
+      "examples": [
+        "Một tác phẩm có phần A trình bày giai điệu chính và phần B đưa ra giai điệu tương phản.",
+        "Phần A kết thúc ở một giọng liên quan, phần B tiếp tục phát triển và tạo điểm kết cho tác phẩm.",
+        "Một tác phẩm có cấu trúc A-B, trong đó phần B sử dụng mô-típ từ phần A nhưng thay đổi giai điệu."
+      ],
+      "application": [
+        "Phân tích tác phẩm có hai phần chính.",
+        "Nhận diện quan hệ tương phản hoặc phát triển giữa A và B.",
+        "Sáng tác các tác phẩm có bố cục hai phần."
+      ],
+      "common_mistakes": [
+        "Nhầm hình thức A-B với A-B-A.",
+        "Cho rằng phần B bắt buộc phải có chủ đề hoàn toàn mới.",
+        "Cho rằng hai phần phải có độ dài bằng nhau.",
+        "Không xem xét mối liên hệ về giọng và hòa âm giữa hai phần."
+      ],
+      "related_terms": [
+        "hinh_thuc_mot_doan",
+        "hinh_thuc_ba_doan",
+        "tuong_phan_trong_am_nhac",
+        "phan_nhac"
+      ]
+    },
+    {
+      "id": "hinh_thuc_ba_doan",
+      "name": "Hình thức ba đoạn đơn",
+      "aliases": [
+        "hình thức ba đoạn",
+        "ternary form",
+        "three-part form",
+        "hình thức ABA",
+        "hình thức A B A"
+      ],
+      "definition": "Hình thức ba đoạn đơn là hình thức âm nhạc gồm ba phần chính, thường được ký hiệu A-B-A. Phần A trình bày chủ đề ban đầu, phần B tạo sự tương phản hoặc phát triển, sau đó phần A được nhắc lại để khôi phục ý tưởng chính và tạo sự cân đối cho toàn tác phẩm. Phần A khi xuất hiện lại có thể giữ nguyên hoặc có một số thay đổi.",
+      "function": [
+        "Tạo cấu trúc cân đối giữa phần mở đầu, phần tương phản và phần quay lại.",
+        "Làm nổi bật chủ đề chính thông qua sự nhắc lại.",
+        "Tạo sự đa dạng bằng phần B tương phản.",
+        "Tạo cảm giác thống nhất và hoàn chỉnh."
+      ],
+      "structure": {
+        "notation": "A-B-A",
+        "section_A": "Giới thiệu chủ đề chính.",
+        "section_B": "Tạo tương phản hoặc phát triển ý tưởng.",
+        "section_A_return": "Nhắc lại phần A để khôi phục chủ đề ban đầu."
+      },
+      "rules": [
+        "Phần A xuất hiện ở đầu và được nhắc lại sau phần B.",
+        "Phần B thường có đặc điểm tương phản với A nhưng vẫn có thể liên hệ về chất liệu.",
+        "Phần A trở lại có thể giống nguyên dạng hoặc được biến đổi.",
+        "Nếu phần A trở lại có thay đổi đáng kể, có thể dùng ký hiệu A' trong phân tích.",
+        "Cần phân biệt hình thức ba đoạn với một đoạn nhạc có ba câu."
+      ],
+      "examples": [
+        "Một tác phẩm có phần A ở giọng Đô trưởng, phần B chuyển sang La thứ hoặc một giọng liên quan, sau đó A trở lại ở Đô trưởng.",
+        "Một bản nhạc có phần đầu nhẹ nhàng, phần giữa mạnh mẽ hơn và phần cuối quay lại chủ đề nhẹ nhàng ban đầu.",
+        "Cấu trúc A-B-A' trong đó phần cuối nhắc lại chủ đề A nhưng có thêm trang trí giai điệu."
+      ],
+      "application": [
+        "Nhận diện hình thức ba phần trong tác phẩm.",
+        "Phân tích sự tương phản và nhắc lại.",
+        "Sáng tác tác phẩm có cấu trúc cân đối.",
+        "Hỗ trợ ghi nhớ các phần của tác phẩm."
+      ],
+      "common_mistakes": [
+        "Cho rằng phần A trở lại bắt buộc phải giống hoàn toàn lần đầu.",
+        "Nhầm A-B-A với A-B.",
+        "Cho rằng ba đoạn đơn chỉ gồm ba câu nhạc.",
+        "Không nhận ra phần B có vai trò tương phản."
+      ],
+      "related_terms": [
+        "hinh_thuc_mot_doan",
+        "hinh_thuc_hai_doan",
+        "nhac_lai_trong_am_nhac",
+        "tuong_phan_trong_am_nhac"
+      ]
+    },
+    {
+      "id": "hinh_thuc_rondo",
+      "name": "Hình thức Rondo",
+      "aliases": [
+        "rondo",
+        "ronđô",
+        "hình thức rondo",
+        "rondo form"
+      ],
+      "definition": "Hình thức Rondo là hình thức âm nhạc trong đó một chủ đề chính, thường ký hiệu là A, xuất hiện lặp lại xen kẽ với các phần khác nhau như B, C hoặc D. Chủ đề A đóng vai trò như điểm tựa giúp liên kết các phần và tạo tính thống nhất cho tác phẩm.",
+      "function": [
+        "Tạo sự thống nhất thông qua việc chủ đề chính xuất hiện nhiều lần.",
+        "Tạo sự đa dạng bằng các phần xen kẽ có nội dung khác nhau.",
+        "Giúp người nghe nhận diện chủ đề chính trong suốt tác phẩm.",
+        "Tạo bố cục có tính luân phiên giữa phần quen thuộc và phần mới."
+      ],
+      "structure": {
+        "common_patterns": [
+          "A-B-A-C-A",
+          "A-B-A-C-A-B-A"
+        ],
+        "refrain": "Phần A là chủ đề chính hoặc điệp khúc được nhắc lại.",
+        "episodes": "Các phần B, C hoặc những phần khác tạo sự tương phản hoặc phát triển."
+      },
+      "rules": [
+        "Chủ đề A xuất hiện nhiều lần trong tác phẩm.",
+        "Các phần xen kẽ thường có chất liệu khác với chủ đề A.",
+        "Số lượng phần xen kẽ và số lần xuất hiện của A có thể thay đổi.",
+        "Không phải mọi tác phẩm có cấu trúc lặp lại đều là Rondo; cần có quan hệ giữa chủ đề chính và các phần xen kẽ.",
+        "Rondo có thể có nhiều biến thể về bố cục tùy thời kỳ và phong cách."
+      ],
+      "examples": [
+        "Cấu trúc A-B-A-C-A gồm chủ đề A được nhắc lại sau mỗi phần tương phản.",
+        "Một tác phẩm có chủ đề chính vui tươi xuất hiện nhiều lần, xen kẽ với các đoạn B và C có giai điệu khác.",
+        "Một số chương kết của tác phẩm cổ điển sử dụng hình thức Rondo."
+      ],
+      "application": [
+        "Nhận diện hình thức Rondo trong tác phẩm.",
+        "Phân tích mối quan hệ giữa chủ đề chính và các phần xen kẽ.",
+        "Sáng tác tác phẩm có một chủ đề được nhắc lại nhiều lần.",
+        "Ghi nhớ bố cục của tác phẩm nhiều phần."
+      ],
+      "common_mistakes": [
+        "Nhầm Rondo với hình thức ba đoạn A-B-A.",
+        "Cho rằng Rondo chỉ có duy nhất một dạng cấu trúc.",
+        "Không phân biệt chủ đề A với các phần xen kẽ.",
+        "Cho rằng các phần B và C bắt buộc phải hoàn toàn không liên quan đến A."
+      ],
+      "related_terms": [
+        "chu_de_am_nhac",
+        "nhac_lai_trong_am_nhac",
+        "tuong_phan_trong_am_nhac",
+        "bien_tau"
+      ]
+    },
+    {
+      "id": "hinh_thuc_chu_de_va_bien_tau",
+      "name": "Hình thức chủ đề và biến tấu",
+      "aliases": [
+        "theme and variations",
+        "chủ đề và biến tấu",
+        "variation form",
+        "hình thức biến tấu"
+      ],
+      "definition": "Hình thức chủ đề và biến tấu là hình thức âm nhạc bắt đầu bằng một chủ đề chính, sau đó chủ đề được trình bày lại qua nhiều phiên bản khác nhau. Mỗi biến tấu có thể thay đổi giai điệu, tiết tấu, hòa âm, âm vực, âm sắc hoặc cách phối khí nhưng vẫn giữ mối liên hệ nhận diện với chủ đề ban đầu.",
+      "function": [
+        "Khai thác một chủ đề theo nhiều cách khác nhau.",
+        "Tạo sự đa dạng nhưng vẫn duy trì tính thống nhất.",
+        "Thể hiện khả năng phát triển chất liệu âm nhạc.",
+        "Làm nổi bật những đặc điểm của chủ đề thông qua các biến thể."
+      ],
+      "structure": {
+        "theme": "Chủ đề gốc được trình bày đầu tiên.",
+        "variation_1": "Biến tấu thứ nhất, thay đổi một hoặc nhiều yếu tố.",
+        "variation_2": "Biến tấu tiếp theo với cách phát triển khác.",
+        "additional_variations": "Có thể tiếp tục xuất hiện nhiều biến tấu khác."
+      },
+      "rules": [
+        "Chủ đề gốc thường được trình bày trước các biến tấu.",
+        "Mỗi biến tấu phải có quan hệ với chủ đề ban đầu.",
+        "Mức độ biến đổi có thể khác nhau giữa các biến tấu.",
+        "Các biến tấu có thể thay đổi nhịp điệu, tốc độ, hòa âm, âm sắc hoặc cấu trúc giai điệu.",
+        "Không nhất thiết mọi biến tấu đều phải giữ nguyên toàn bộ giai điệu gốc."
+      ],
+      "examples": [
+        "Một chủ đề đơn giản được trình bày trước, sau đó xuất hiện phiên bản có nhiều nốt móc đơn và nốt trang trí hơn.",
+        "Một chủ đề được biến tấu bằng cách thay đổi nhịp điệu từ nhịp chậm sang nhịp nhanh.",
+        "Một chủ đề được trình bày ở âm vực thấp, sau đó được chuyển lên âm vực cao và thay đổi cách phối khí."
+      ],
+      "application": [
+        "Phân tích các tác phẩm có nhiều biến tấu.",
+        "Nhận diện mối liên hệ giữa chủ đề và các phiên bản.",
+        "Sáng tác nhiều phiên bản từ một giai điệu ban đầu.",
+        "Rèn luyện khả năng phát triển ý tưởng âm nhạc."
+      ],
+      "common_mistakes": [
+        "Nhầm hình thức chủ đề và biến tấu với hình thức Rondo.",
+        "Cho rằng các biến tấu phải giữ nguyên toàn bộ cao độ của chủ đề.",
+        "Không nhận ra chủ đề gốc khi các biến tấu có mức độ thay đổi lớn.",
+        "Cho rằng mọi phần nhạc khác nhau đều là một biến tấu."
+      ],
+      "related_terms": [
+        "bien_tau",
+        "chu_de_am_nhac",
+        "nhac_lai_trong_am_nhac",
+        "hinh_thuc_rondo"
+      ]
+    },
+    {
+      "id": "hinh_thuc_sonata",
+      "name": "Hình thức sonata (Sonata Form)",
+      "aliases": [
+        "sonata form",
+        "hình thức sonata",
+        "sonata allegro form",
+        "hình thức sonata-allegro"
+      ],
+      "definition": "Hình thức sonata là hình thức âm nhạc quy mô lớn thường được sử dụng trong các chương của sonata, giao hưởng, tứ tấu dây và nhiều tác phẩm khí nhạc thời kỳ Cổ điển. Hình thức sonata điển hình gồm ba phần chính: trình bày, phát triển và tái hiện. Các phần này tổ chức những chủ đề và quan hệ giọng điệu theo một quá trình phát triển có tính thống nhất và tương phản.",
+      "function": [
+        "Tổ chức các chủ đề âm nhạc trong một cấu trúc lớn.",
+        "Tạo sự tương phản giữa các chủ đề và khu vực giọng điệu.",
+        "Phát triển chất liệu âm nhạc thông qua biến đổi và chuyển giọng.",
+        "Tạo sự cân bằng giữa trình bày, phát triển và tái hiện."
+      ],
+      "structure": {
+        "exposition": {
+          "vietnamese_name": "Trình bày",
+          "function": "Giới thiệu chủ đề thứ nhất, khu vực chuyển tiếp và chủ đề thứ hai; thiết lập sự tương phản về chủ đề hoặc giọng điệu."
+        },
+        "development": {
+          "vietnamese_name": "Phát triển",
+          "function": "Khai thác và biến đổi các chất liệu đã được giới thiệu, có thể thông qua phân đoạn, biến tấu và chuyển giọng."
+        },
+        "recapitulation": {
+          "vietnamese_name": "Tái hiện",
+          "function": "Đưa các chủ đề chính trở lại, thường điều chỉnh quan hệ giọng điệu để tạo sự thống nhất với giọng chủ."
+        },
+        "optional_coda": "Một số tác phẩm có phần Coda ở cuối để mở rộng hoặc nhấn mạnh kết thúc."
+      },
+      "rules": [
+        "Hình thức sonata điển hình có ba phần chính là trình bày, phát triển và tái hiện.",
+        "Phần trình bày thường giới thiệu hai chủ đề hoặc hai nhóm chủ đề có quan hệ tương phản.",
+        "Trong nhiều tác phẩm cổ điển ở giọng trưởng, chủ đề thứ hai thường xuất hiện ở giọng át hoặc một giọng liên quan; ở giọng thứ, quan hệ giọng có thể khác.",
+        "Phần phát triển khai thác chất liệu đã xuất hiện, thường có nhiều chuyển giọng và biến đổi.",
+        "Phần tái hiện đưa các chủ đề trở lại, thường quy tụ về giọng chủ.",
+        "Một số tác phẩm có phần trình bày được lặp lại.",
+        "Không phải mọi tác phẩm mang tên sonata đều sử dụng hình thức sonata ở mọi chương.",
+        "Hình thức sonata có nhiều biến thể theo thời kỳ, nhà soạn nhạc và tác phẩm."
+      ],
+      "examples": [
+        "Một chương giao hưởng có phần trình bày giới thiệu chủ đề A ở giọng chủ và chủ đề B ở giọng liên quan, phần phát triển biến đổi hai chủ đề, phần tái hiện đưa chúng trở lại trong giọng chủ.",
+        "Một chương sonata có phần trình bày được lặp lại trước khi bước vào phần phát triển.",
+        "Một tác phẩm có phần Coda mở rộng sau khi hoàn thành phần tái hiện."
+      ],
+      "application": [
+        "Phân tích các chương sonata và giao hưởng.",
+        "Nhận diện các chủ đề và quan hệ giọng điệu.",
+        "Tìm hiểu cách phát triển chất liệu âm nhạc.",
+        "Nghiên cứu cấu trúc tác phẩm khí nhạc quy mô lớn."
+      ],
+      "common_mistakes": [
+        "Nhầm hình thức sonata với toàn bộ thể loại sonata.",
+        "Cho rằng mọi tác phẩm sonata đều có ba chương.",
+        "Cho rằng chủ đề thứ hai luôn phải nằm ở giọng át trong mọi trường hợp.",
+        "Nhầm phần phát triển với phần tái hiện.",
+        "Cho rằng mọi tác phẩm có ba phần đều là hình thức sonata."
+      ],
+      "related_terms": [
+        "chu_de_am_nhac",
+        "bien_tau",
+        "phan_nhac",
+        "hinh_thuc_ba_doan",
+        "chuyen_giong"
+      ]
+    },
+    {
+      "id": "phan_tich_cau_truc",
+      "name": "Phương pháp phân tích cấu trúc bản nhạc",
+      "aliases": [
+        "phân tích hình thức âm nhạc",
+        "music form analysis",
+        "musical structure analysis",
+        "cách phân tích bản nhạc"
+      ],
+      "definition": "Phân tích cấu trúc bản nhạc là quá trình xác định và giải thích cách các đơn vị âm nhạc được tổ chức, liên kết và phát triển trong tác phẩm. Người phân tích cần nhận diện các mô-típ, câu nhạc, đoạn nhạc, phần nhạc, chủ đề, sự nhắc lại, tương phản và biến tấu để xác định hình thức tổng thể.",
+      "function": [
+        "Làm rõ bố cục và mối quan hệ giữa các phần của tác phẩm.",
+        "Giúp hiểu cách chủ đề được giới thiệu và phát triển.",
+        "Xác định các đoạn lặp, đoạn tương phản và điểm kết.",
+        "Hỗ trợ học tập, nghiên cứu, sáng tác và biểu diễn âm nhạc."
+      ],
+      "structure": {
+        "step_1": "Nghe toàn bộ tác phẩm hoặc quan sát bản nhạc để nhận biết bố cục chung.",
+        "step_2": "Xác định các mô-típ và chủ đề có tính nhận diện.",
+        "step_3": "Chia giai điệu thành các câu nhạc và xác định điểm kết của từng câu.",
+        "step_4": "Nhóm các câu nhạc có quan hệ với nhau thành đoạn nhạc.",
+        "step_5": "Xác định các phần lớn và ký hiệu chúng bằng A, B, C hoặc A'.",
+        "step_6": "So sánh các phần để nhận biết nhắc lại, tương phản và biến tấu.",
+        "step_7": "Đối chiếu giọng điệu, hòa âm, tiết tấu và chủ đề để kiểm tra cách phân chia.",
+        "step_8": "Kết luận hình thức tổng thể của tác phẩm."
+      },
+      "rules": [
+        "Không nên chỉ dựa vào số ô nhịp để xác định cấu trúc.",
+        "Cần xem xét đồng thời giai điệu, tiết tấu, hòa âm và chức năng của các phần.",
+        "Các phần có cùng chất liệu có thể được xem là những lần nhắc lại hoặc biến thể.",
+        "Ký hiệu A, B, C là công cụ phân tích, không nhất thiết được in sẵn trong bản nhạc.",
+        "Cần phân biệt hình thức một đoạn, hai đoạn, ba đoạn, Rondo, chủ đề và biến tấu và hình thức sonata.",
+        "Một tác phẩm có thể có hình thức phức tạp hơn các mô hình cơ bản được giới thiệu trong phần nhạc lý nhập môn."
+      ],
+      "examples": [
+        "Một tác phẩm có cấu trúc A-B-A có thể được xác định bằng cách nhận diện phần A xuất hiện ở đầu, phần B tương phản ở giữa và phần A trở lại ở cuối.",
+        "Một tác phẩm có cấu trúc A-B-A-C-A có thể được nhận diện là Rondo vì chủ đề A xuất hiện xen kẽ với các phần khác.",
+        "Một tác phẩm có chủ đề gốc và nhiều phiên bản biến đổi có thể được phân tích theo hình thức chủ đề và biến tấu."
+      ],
+      "application": [
+        "Phân tích bài hát và tác phẩm khí nhạc.",
+        "Viết bài thu hoạch hoặc báo cáo phân tích tác phẩm.",
+        "Hỗ trợ sáng tác và sắp xếp bố cục âm nhạc.",
+        "Xây dựng câu hỏi và bài tập nhận biết hình thức âm nhạc."
+      ],
+      "common_mistakes": [
+        "Chia đoạn chỉ dựa trên dấu lặp.",
+        "Nhầm số phần của tác phẩm với số câu nhạc.",
+        "Không nhận ra chủ đề khi được biến tấu.",
+        "Gọi mọi cấu trúc A-B-A là hình thức sonata.",
+        "Không xem xét quan hệ giọng điệu và hòa âm khi phân tích."
+      ],
+      "related_terms": [
+        "cau_truc_khai_niem",
+        "mo_tip",
+        "cau_nhac",
+        "doan_nhac",
+        "phan_nhac",
+        "chu_de_am_nhac",
+        "hinh_thuc_mot_doan",
+        "hinh_thuc_hai_doan",
+        "hinh_thuc_ba_doan",
+        "hinh_thuc_rondo",
+        "hinh_thuc_chu_de_va_bien_tau",
+        "hinh_thuc_sonata"
+      ]
+    }
+  ]
+}

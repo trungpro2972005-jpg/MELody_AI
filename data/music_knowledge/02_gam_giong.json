@@ -1,0 +1,2232 @@
+
+{
+  "category_id": "gam_giong",
+  "category_name": "Gam và giọng",
+  "description": "Hệ thống kiến thức về gam, giọng trưởng, giọng thứ, cấu tạo gam, các bậc âm, hóa biểu, dấu hóa, vòng quãng năm, quan hệ giữa các giọng và chuyển giọng. Nội dung bao gồm khái niệm, công thức, quy tắc, ví dụ thực hành và phương pháp phân tích.",
+  "version": "2.0",
+  "language": "vi",
+  "knowledge_units": [
+    {
+      "id": "gam_khai_niem",
+      "name": "Khái niệm gam",
+      "aliases": [
+        "gam nhạc",
+        "thang âm",
+        "scale",
+        "musical scale",
+        "gam là gì",
+        "các âm trong gam"
+      ],
+      "definition": "Gam là một hệ thống gồm các âm thanh được sắp xếp theo thứ tự cao độ từ thấp lên cao hoặc từ cao xuống thấp. Trong hệ thống điệu tính thông dụng, gam thường gồm bảy âm khác nhau trong phạm vi một quãng tám, âm thứ tám lặp lại tên âm đầu ở cao độ cao hơn một quãng tám. Các âm trong gam có quan hệ về khoảng cách cao độ và được tổ chức xung quanh một âm chủ.",
+      "function": [
+        "Tạo cơ sở cao độ để xây dựng giai điệu.",
+        "Là nguồn âm cơ bản để xây dựng các hợp âm và tiến hành hòa âm.",
+        "Giúp xác định những nốt nhạc thường xuất hiện trong một hệ thống âm nhạc.",
+        "Làm cơ sở hình thành các giọng trưởng và giọng thứ.",
+        "Giúp người học luyện tập cao độ, nhận biết quan hệ giữa các âm và đọc bản nhạc.",
+        "Hỗ trợ phân tích cấu trúc giai điệu và nhận biết các nốt nằm ngoài hệ thống gam."
+      ],
+      "structure": {
+        "basic_structure": "Một gam trưởng hoặc gam thứ thông dụng có bảy bậc âm cơ bản. Khi đến âm thứ tám, tên nốt được lặp lại ở cao độ cao hơn một quãng tám.",
+        "components": [
+          {
+            "component": "Âm chủ",
+            "explanation": "Âm giữ vai trò trung tâm của gam, thường được xem là bậc I và là điểm quy chiếu để xác định các bậc còn lại."
+          },
+          {
+            "component": "Các bậc âm",
+            "explanation": "Những âm được sắp xếp theo thứ tự từ bậc I đến bậc VII."
+          },
+          {
+            "component": "Khoảng cách cao độ",
+            "explanation": "Khoảng cách giữa các bậc được xác định bằng cung và nửa cung. Mỗi loại gam có cách sắp xếp khoảng cách riêng."
+          },
+          {
+            "component": "Quãng tám",
+            "explanation": "Khoảng cách giữa hai âm cùng tên ở hai cao độ khác nhau, chẳng hạn Đô thấp và Đô cao."
+          }
+        ],
+        "example": {
+          "name": "Gam Đô trưởng",
+          "notes": [
+            "Đô",
+            "Rê",
+            "Mi",
+            "Fa",
+            "Sol",
+            "La",
+            "Si",
+            "Đô"
+          ],
+          "letter_names": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      },
+      "rules": [
+        "Các âm trong gam được sắp xếp theo thứ tự cao độ.",
+        "Âm đầu tiên của gam được xem là âm chủ khi gam được trình bày từ bậc I.",
+        "Âm chủ là cơ sở để xác định vị trí và tên gọi các bậc còn lại.",
+        "Khoảng cách giữa các âm liên tiếp phụ thuộc vào loại gam.",
+        "Gam trưởng và gam thứ có công thức cung, nửa cung khác nhau.",
+        "Không phải mọi gam đều bắt đầu bằng Đô hoặc chỉ sử dụng các nốt tự nhiên.",
+        "Một gam có thể được trình bày theo chiều đi lên hoặc đi xuống."
+      ],
+      "examples": [
+        {
+          "name": "Gam Đô trưởng",
+          "notes": "Đô - Rê - Mi - Fa - Sol - La - Si - Đô",
+          "explanation": "Gam Đô trưởng có công thức 1 - 1 - 1/2 - 1 - 1 - 1 - 1/2 cung."
+        },
+        {
+          "name": "Gam La thứ tự nhiên",
+          "notes": "La - Si - Đô - Rê - Mi - Fa - Sol - La",
+          "explanation": "Gam La thứ tự nhiên có công thức 1 - 1/2 - 1 - 1 - 1/2 - 1 - 1 cung."
+        },
+        {
+          "name": "Gam Sol trưởng",
+          "notes": "Sol - La - Si - Đô - Rê - Mi - Fa thăng - Sol",
+          "explanation": "Fa phải được nâng thành Fa thăng để bảo đảm đúng cấu trúc gam trưởng."
+        }
+      ],
+      "application": [
+        "Luyện tập đọc và hát các nốt nhạc theo thứ tự.",
+        "Sử dụng gam làm cơ sở xây dựng giai điệu.",
+        "Xác định các nốt phù hợp khi sáng tác hoặc đệm nhạc.",
+        "Phân tích cấu trúc cao độ của một bản nhạc.",
+        "Luyện tập nhận biết âm chủ và các bậc trong gam."
+      ],
+      "common_mistakes": [
+        "Nhầm lẫn gam với giọng: gam là hệ thống các âm được sắp xếp theo cao độ, còn giọng là hệ thống tổ chức âm nhạc xoay quanh một âm chủ.",
+        "Cho rằng mọi gam đều bắt đầu bằng Đô.",
+        "Cho rằng mọi gam đều có cùng công thức khoảng cách.",
+        "Không phân biệt âm chủ với các âm còn lại.",
+        "Cho rằng gam chỉ có thể gồm các nốt tự nhiên mà không có dấu hóa."
+      ],
+      "related_terms": [
+        "giong_khai_niem",
+        "gam_truong",
+        "gam_thu_tu_nhien",
+        "bac_trong_gam",
+        "hoa_bieu",
+        "cong_thuc_gam_truong",
+        "cong_thuc_gam_thu"
+      ]
+    },
+    {
+      "id": "giong_khai_niem",
+      "name": "Khái niệm giọng",
+      "aliases": [
+        "giọng nhạc",
+        "điệu nhạc",
+        "key",
+        "musical key",
+        "giọng trưởng",
+        "giọng thứ",
+        "giọng là gì",
+        "xác định giọng"
+      ],
+      "definition": "Giọng là hệ thống tổ chức các âm thanh trong một tác phẩm hoặc một đoạn nhạc xung quanh một âm chủ nhất định. Trong hệ thống điệu tính trưởng - thứ, giọng xác định âm chủ, tính chất trưởng hoặc thứ và quan hệ chức năng giữa các âm, hợp âm. Một giọng thường có gam tương ứng và hóa biểu phù hợp.",
+      "function": [
+        "Xác định trung tâm cao độ của một bản nhạc.",
+        "Tạo nên tính chất trưởng hoặc thứ của hệ thống âm nhạc.",
+        "Giúp xác định mối quan hệ giữa giai điệu và hòa âm.",
+        "Làm cơ sở để phân tích sự ổn định, căng thẳng và kết thúc của tác phẩm.",
+        "Hỗ trợ xác định hợp âm phù hợp với giai điệu.",
+        "Giúp nhận biết sự chuyển giọng trong quá trình diễn tiến của tác phẩm."
+      ],
+      "structure": {
+        "main_components": [
+          {
+            "component": "Âm chủ",
+            "explanation": "Âm giữ vai trò trung tâm của giọng, thường tạo cảm giác ổn định và là điểm kết thúc quan trọng của giai điệu hoặc hòa âm."
+          },
+          {
+            "component": "Các âm trong giọng",
+            "explanation": "Những âm thuộc hệ thống gam tương ứng với giọng. Trong thực tế, tác phẩm cũng có thể xuất hiện các nốt ngoài gam."
+          },
+          {
+            "component": "Tính chất trưởng hoặc thứ",
+            "explanation": "Được thể hiện thông qua cấu trúc gam, quan hệ giữa các bậc và đặc điểm hòa âm."
+          },
+          {
+            "component": "Hóa biểu",
+            "explanation": "Các dấu thăng hoặc dấu giáng được ghi ở đầu khuông nhạc để biểu thị hệ thống dấu hóa cố định."
+          },
+          {
+            "component": "Chức năng hòa âm",
+            "explanation": "Quan hệ giữa các hợp âm, đặc biệt là hợp âm chủ, hạ át và át, góp phần xác lập trung tâm giọng."
+          }
+        ],
+        "examples": [
+          {
+            "name": "Giọng Đô trưởng",
+            "symbol": "C major",
+            "tonic": "Đô (C)",
+            "scale": "Đô - Rê - Mi - Fa - Sol - La - Si - Đô",
+            "key_signature": "Không có dấu thăng hoặc dấu giáng."
+          },
+          {
+            "name": "Giọng La thứ",
+            "symbol": "A minor",
+            "tonic": "La (A)",
+            "scale": "La - Si - Đô - Rê - Mi - Fa - Sol - La",
+            "key_signature": "Không có dấu thăng hoặc dấu giáng."
+          },
+          {
+            "name": "Giọng Sol trưởng",
+            "symbol": "G major",
+            "tonic": "Sol (G)",
+            "scale": "Sol - La - Si - Đô - Rê - Mi - Fa thăng - Sol",
+            "key_signature": "Một dấu thăng ở Fa."
+          }
+        ]
+      },
+      "rules": [
+        "Một giọng được xác định bởi âm chủ và tính chất trưởng hoặc thứ.",
+        "Giọng trưởng thường có gam trưởng tương ứng.",
+        "Giọng thứ có thể sử dụng gam thứ tự nhiên, thứ hòa thanh hoặc thứ giai điệu tùy ngữ cảnh.",
+        "Hóa biểu giúp nhận biết hệ thống dấu hóa cố định nhưng không phải lúc nào cũng đủ để xác định chính xác giọng.",
+        "Hai giọng song song có cùng hóa biểu nhưng khác âm chủ.",
+        "Hai giọng cùng tên có cùng âm chủ nhưng khác tính chất trưởng và thứ.",
+        "Một bản nhạc có thể chuyển giọng trong quá trình diễn tiến."
+      ],
+      "examples": [
+        {
+          "name": "Giọng Sol trưởng và Mi thứ",
+          "major_key": "Sol trưởng",
+          "minor_key": "Mi thứ",
+          "key_signature": "Một dấu thăng ở Fa.",
+          "explanation": "Hai giọng có cùng hóa biểu nhưng Sol và Mi là hai âm chủ khác nhau."
+        },
+        {
+          "name": "Giọng Đô trưởng và Đô thứ",
+          "major_key": "Đô trưởng",
+          "minor_key": "Đô thứ",
+          "key_signature": "Đô trưởng không có dấu hóa; Đô thứ có ba dấu giáng.",
+          "explanation": "Hai giọng có cùng âm chủ Đô nhưng khác tính chất trưởng và thứ."
+        }
+      ],
+      "application": [
+        "Xác định giọng của bản nhạc.",
+        "Lựa chọn hợp âm phù hợp để đệm cho giai điệu.",
+        "Phân tích quan hệ giữa các phần trong tác phẩm.",
+        "Nhận biết sự chuyển giọng.",
+        "Phân biệt các giọng có cùng hóa biểu hoặc cùng âm chủ."
+      ],
+      "common_mistakes": [
+        "Đồng nhất giọng với gam.",
+        "Cho rằng chỉ cần nhìn hóa biểu là luôn xác định được chính xác giọng.",
+        "Nhầm lẫn giữa giọng song song và giọng cùng tên.",
+        "Không xác định âm chủ khi phân tích giọng.",
+        "Cho rằng giọng thứ chỉ sử dụng gam thứ tự nhiên."
+      ],
+      "related_terms": [
+        "gam_khai_niem",
+        "gam_truong",
+        "gam_thu_tu_nhien",
+        "hoa_bieu",
+        "giong_song_song",
+        "giong_cung_ten",
+        "chuyen_giong"
+      ]
+    },
+    {
+      "id": "gam_truong",
+      "name": "Gam trưởng",
+      "aliases": [
+        "gam trưởng",
+        "major scale",
+        "thang âm trưởng",
+        "cấu trúc gam trưởng",
+        "gam major",
+        "nốt trong gam trưởng"
+      ],
+      "definition": "Gam trưởng là gam gồm bảy âm khác nhau trong một quãng tám, có cấu trúc khoảng cách giữa các âm liên tiếp là một cung, một cung, nửa cung, một cung, một cung, một cung và nửa cung. Bậc I là âm chủ. Đặc điểm quan trọng của gam trưởng là khoảng cách nửa cung nằm giữa bậc III - IV và bậc VII - I tiếp theo.",
+      "function": [
+        "Tạo cơ sở cao độ cho các giọng trưởng.",
+        "Là nền tảng để xây dựng giai điệu và hợp âm trong hệ thống trưởng.",
+        "Giúp người học nhận biết đặc điểm khoảng cách của hệ thống âm trưởng.",
+        "Hỗ trợ xác định các dấu hóa khi xây dựng gam từ một nốt bất kỳ.",
+        "Là cơ sở để xác định các hợp âm ba trưởng, thứ và các hợp âm khác trong giọng trưởng."
+      ],
+      "structure": {
+        "interval_pattern": [
+          "Bậc I đến II: 1 cung.",
+          "Bậc II đến III: 1 cung.",
+          "Bậc III đến IV: 1/2 cung.",
+          "Bậc IV đến V: 1 cung.",
+          "Bậc V đến VI: 1 cung.",
+          "Bậc VI đến VII: 1 cung.",
+          "Bậc VII đến I tiếp theo: 1/2 cung."
+        ],
+        "formula": "1 - 1 - 1/2 - 1 - 1 - 1 - 1/2",
+        "example": {
+          "name": "Gam Đô trưởng",
+          "notes": [
+            "Đô",
+            "Rê",
+            "Mi",
+            "Fa",
+            "Sol",
+            "La",
+            "Si",
+            "Đô"
+          ],
+          "letter_names": [
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A",
+            "B",
+            "C"
+          ],
+          "semitone_positions": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12
+          ]
+        }
+      },
+      "rules": [
+        "Gam trưởng có bảy bậc cơ bản, được ký hiệu bằng số La Mã từ I đến VII.",
+        "Bậc I là âm chủ.",
+        "Khoảng cách giữa bậc III và IV là nửa cung.",
+        "Khoảng cách giữa bậc VII và bậc I tiếp theo là nửa cung.",
+        "Các gam trưởng khác nhau có thể cần sử dụng dấu thăng hoặc dấu giáng để giữ đúng cấu trúc khoảng cách.",
+        "Khi xây dựng gam trưởng, phải sử dụng lần lượt bảy tên nốt liên tiếp, không tùy tiện bỏ qua hoặc lặp tên nốt.",
+        "Bậc III của gam trưởng cách bậc I một quãng ba trưởng."
+      ],
+      "examples": [
+        {
+          "name": "Gam Đô trưởng",
+          "notes": "C - D - E - F - G - A - B - C",
+          "explanation": "Không cần dấu hóa vì các nốt tự nhiên đã tạo đúng công thức gam trưởng."
+        },
+        {
+          "name": "Gam Sol trưởng",
+          "notes": "G - A - B - C - D - E - F# - G",
+          "explanation": "Fa được nâng thành Fa thăng để tạo một cung giữa Mi và Fa thăng, đồng thời tạo nửa cung giữa Fa thăng và Sol."
+        },
+        {
+          "name": "Gam Fa trưởng",
+          "notes": "F - G - A - Bb - C - D - E - F",
+          "explanation": "Si được hạ thành Si giáng để tạo nửa cung giữa La và Si giáng."
+        }
+      ],
+      "application": [
+        "Luyện tập gam trưởng để phát triển khả năng đọc cao độ và cảm nhận âm nhạc.",
+        "Sử dụng gam trưởng để xây dựng giai điệu và hợp âm.",
+        "Dùng cấu trúc cung và nửa cung để xác định các nốt trong một gam trưởng bất kỳ.",
+        "Dùng làm cơ sở xác định các giọng trưởng.",
+        "Luyện tập chuyển gam từ âm chủ này sang âm chủ khác."
+      ],
+      "common_mistakes": [
+        "Nhớ sai thứ tự cung và nửa cung.",
+        "Quên thêm dấu hóa khi xây dựng gam trưởng ngoài Đô trưởng.",
+        "Nhầm khoảng cách giữa hai nốt liền tên với khoảng cách nửa cung.",
+        "Cho rằng gam trưởng nào cũng không có dấu hóa.",
+        "Sử dụng sai tên nốt khi viết gam, chẳng hạn thay một bậc bằng tên nốt trùng âm nhưng không đúng cách viết lý thuyết."
+      ],
+      "related_terms": [
+        "gam_khai_niem",
+        "giong_khai_niem",
+        "bac_trong_gam",
+        "hoa_bieu",
+        "gam_thu_tu_nhien",
+        "cong_thuc_gam_truong"
+      ]
+    },
+    {
+      "id": "gam_thu_tu_nhien",
+      "name": "Gam thứ tự nhiên",
+      "aliases": [
+        "gam thứ",
+        "thứ tự nhiên",
+        "natural minor scale",
+        "minor natural",
+        "gam minor tự nhiên",
+        "cấu tạo gam thứ tự nhiên"
+      ],
+      "definition": "Gam thứ tự nhiên là gam gồm bảy âm khác nhau trong một quãng tám, có cấu trúc khoảng cách giữa các âm liên tiếp là một cung, nửa cung, một cung, một cung, nửa cung, một cung và một cung. Đây là dạng cơ bản của hệ thống gam thứ, trong đó bậc VII không được nâng cao.",
+      "function": [
+        "Tạo cơ sở cao độ cho các giọng thứ.",
+        "Là dạng cơ bản để nghiên cứu hệ thống âm thứ.",
+        "Giúp người học nhận biết quan hệ giữa gam thứ và gam trưởng song song.",
+        "Làm cơ sở để hình thành gam thứ hòa thanh và gam thứ giai điệu.",
+        "Hỗ trợ phân tích các giai điệu và hợp âm trong giọng thứ."
+      ],
+      "structure": {
+        "interval_pattern": [
+          "Bậc I đến II: 1 cung.",
+          "Bậc II đến III: 1/2 cung.",
+          "Bậc III đến IV: 1 cung.",
+          "Bậc IV đến V: 1 cung.",
+          "Bậc V đến VI: 1/2 cung.",
+          "Bậc VI đến VII: 1 cung.",
+          "Bậc VII đến I tiếp theo: 1 cung."
+        ],
+        "formula": "1 - 1/2 - 1 - 1 - 1/2 - 1 - 1",
+        "example": {
+          "name": "Gam La thứ tự nhiên",
+          "notes": [
+            "La",
+            "Si",
+            "Đô",
+            "Rê",
+            "Mi",
+            "Fa",
+            "Sol",
+            "La"
+          ],
+          "letter_names": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "A"
+          ],
+          "semitone_positions": [
+            0,
+            2,
+            3,
+            5,
+            7,
+            8,
+            10,
+            12
+          ]
+        }
+      },
+      "rules": [
+        "Gam thứ tự nhiên có nửa cung giữa bậc II và III, đồng thời có nửa cung giữa bậc V và VI.",
+        "Khoảng cách từ bậc VII lên bậc I tiếp theo là một cung.",
+        "Âm chủ là bậc I.",
+        "Gam thứ tự nhiên có cùng các nốt cơ bản với gam trưởng song song tương ứng.",
+        "Bậc III thấp hơn bậc III của gam trưởng cùng tên một nửa cung.",
+        "Bậc VII của gam thứ tự nhiên không có khoảng cách nửa cung với âm chủ tiếp theo.",
+        "Trong thực hành, giọng thứ có thể sử dụng thêm dạng thứ hòa thanh và thứ giai điệu."
+      ],
+      "examples": [
+        {
+          "name": "La thứ tự nhiên",
+          "notes": "A - B - C - D - E - F - G - A",
+          "explanation": "La thứ tự nhiên có cùng các nốt cơ bản với Đô trưởng."
+        },
+        {
+          "name": "Mi thứ tự nhiên",
+          "notes": "E - F# - G - A - B - C - D - E",
+          "explanation": "Mi thứ tự nhiên có cùng các nốt cơ bản với Sol trưởng."
+        },
+        {
+          "name": "Rê thứ tự nhiên",
+          "notes": "D - E - F - G - A - Bb - C - D",
+          "explanation": "Rê thứ tự nhiên có cùng các nốt cơ bản với Fa trưởng."
+        }
+      ],
+      "application": [
+        "Xây dựng giai điệu trong giọng thứ.",
+        "Phân tích các bản nhạc sử dụng hệ thống âm thứ.",
+        "So sánh gam thứ tự nhiên với gam thứ hòa thanh và thứ giai điệu.",
+        "Nhận biết quan hệ giữa các giọng song song.",
+        "Xác định các bậc âm trong giọng thứ."
+      ],
+      "common_mistakes": [
+        "Nhầm cấu trúc gam thứ tự nhiên với gam trưởng.",
+        "Cho rằng bậc VII của gam thứ tự nhiên luôn được nâng cao.",
+        "Không phân biệt gam thứ tự nhiên với gam thứ hòa thanh.",
+        "Nhầm giọng La thứ với giọng Đô trưởng vì hai giọng có cùng hóa biểu.",
+        "Cho rằng mọi tác phẩm ở giọng thứ chỉ sử dụng các nốt của gam thứ tự nhiên."
+      ],
+      "related_terms": [
+        "gam_truong",
+        "gam_thu_hoa_thanh",
+        "gam_thu_giai_dieu",
+        "giong_song_song",
+        "bac_trong_gam",
+        "cong_thuc_gam_thu"
+      ]
+    },
+    {
+      "id": "gam_thu_hoa_thanh",
+      "name": "Gam thứ hòa thanh",
+      "aliases": [
+        "thứ hòa thanh",
+        "harmonic minor scale",
+        "gam minor hòa thanh",
+        "gam thứ có bậc VII tăng",
+        "nâng bậc VII gam thứ"
+      ],
+      "definition": "Gam thứ hòa thanh là dạng gam thứ trong đó bậc VII được nâng lên một nửa cung so với gam thứ tự nhiên. Việc nâng bậc VII tạo ra khoảng cách một cung rưỡi giữa bậc VI và VII, đồng thời tạo khoảng cách nửa cung giữa bậc VII và âm chủ ở quãng tám tiếp theo.",
+      "function": [
+        "Tăng sức hút của bậc VII hướng về âm chủ.",
+        "Tạo điều kiện hình thành hợp âm át trưởng trong giọng thứ.",
+        "Tăng tính định hướng và sức căng trong tiến hành hòa âm.",
+        "Giúp phân biệt âm dẫn trong gam thứ tự nhiên và gam thứ hòa thanh.",
+        "Hỗ trợ phân tích các hợp âm át trong hệ thống giọng thứ."
+      ],
+      "structure": {
+        "formula": "1 - 1/2 - 1 - 1 - 1/2 - 1.5 - 1/2",
+        "main_change": "Nâng bậc VII của gam thứ tự nhiên lên một nửa cung; các bậc còn lại giữ nguyên.",
+        "intervals": [
+          "I - II: 1 cung.",
+          "II - III: 1/2 cung.",
+          "III - IV: 1 cung.",
+          "IV - V: 1 cung.",
+          "V - VI: 1/2 cung.",
+          "VI - VII: 1 cung rưỡi.",
+          "VII - I tiếp theo: 1/2 cung."
+        ],
+        "example": {
+          "name": "La thứ hòa thanh",
+          "natural_minor": "La - Si - Đô - Rê - Mi - Fa - Sol - La",
+          "harmonic_minor": "La - Si - Đô - Rê - Mi - Fa - Sol# - La",
+          "changed_note": "Sol được nâng thành Sol thăng."
+        }
+      },
+      "rules": [
+        "Bậc VII được nâng lên một nửa cung so với gam thứ tự nhiên.",
+        "Các bậc còn lại giữ nguyên so với gam thứ tự nhiên.",
+        "Khoảng cách giữa bậc VI và VII là một cung rưỡi.",
+        "Khoảng cách giữa bậc VII và âm chủ tiếp theo là nửa cung.",
+        "Bậc VII sau khi nâng thường có xu hướng tiến lên bậc I.",
+        "Trong La thứ hòa thanh, Sol thăng tạo sức hút mạnh về La.",
+        "Việc nâng bậc VII thường hỗ trợ hình thành hợp âm át trưởng V hoặc hợp âm át bảy V7 trong giọng thứ.",
+        "Dấu thăng xuất hiện khi nâng bậc VII trong giai điệu không đồng nghĩa với việc hóa biểu của giọng đã thay đổi."
+      ],
+      "examples": [
+        {
+          "name": "La thứ hòa thanh",
+          "notes": "A - B - C - D - E - F - G# - A",
+          "explanation": "Sol được nâng thành Sol thăng, tạo nửa cung dẫn về La."
+        },
+        {
+          "name": "Mi thứ hòa thanh",
+          "notes": "E - F# - G - A - B - C - D# - E",
+          "explanation": "Rê được nâng thành Rê thăng, tạo nửa cung dẫn về Mi."
+        },
+        {
+          "name": "Rê thứ hòa thanh",
+          "notes": "D - E - F - G - A - Bb - C# - D",
+          "explanation": "Đô được nâng thành Đô thăng để tạo nửa cung dẫn về Rê."
+        }
+      ],
+      "application": [
+        "Sử dụng để xây dựng hợp âm át trong giọng thứ.",
+        "Phân tích các giai điệu có bậc VII tăng.",
+        "Giải thích sức hút của âm dẫn về âm chủ.",
+        "So sánh đặc điểm của gam thứ tự nhiên và thứ hòa thanh.",
+        "Phân tích tiến hành hòa âm trong giọng thứ."
+      ],
+      "common_mistakes": [
+        "Nâng nhầm bậc VI thay vì bậc VII.",
+        "Cho rằng toàn bộ các bậc trong gam đều thay đổi.",
+        "Quên rằng gam thứ hòa thanh có khoảng cách một cung rưỡi giữa bậc VI và VII.",
+        "Nhầm Sol thăng trong La thứ hòa thanh với dấu thăng cố định của hóa biểu.",
+        "Nhầm gam thứ hòa thanh với gam thứ giai điệu."
+      ],
+      "related_terms": [
+        "gam_thu_tu_nhien",
+        "gam_thu_giai_dieu",
+        "bac_trong_gam",
+        "hop_am_bay",
+        "chuc_nang_hoa_am",
+        "cong_thuc_gam_thu"
+      ]
+    },
+    {
+      "id": "gam_thu_giai_dieu",
+      "name": "Gam thứ giai điệu",
+      "aliases": [
+        "thứ giai điệu",
+        "melodic minor scale",
+        "gam melodic minor",
+        "gam thứ biến đổi bậc VI và VII",
+        "nâng bậc VI và VII"
+      ],
+      "definition": "Gam thứ giai điệu là dạng gam thứ trong đó bậc VI và bậc VII được nâng lên một nửa cung so với gam thứ tự nhiên khi đi lên. Theo cách trình bày cổ điển thông dụng, khi đi xuống, gam trở về dạng thứ tự nhiên. Cách thay đổi này giúp đường nét giai điệu đi lên thuận lợi hơn.",
+      "function": [
+        "Tạo đường nét giai điệu thuận lợi hơn trong một số trường hợp.",
+        "Hạn chế khoảng cách một cung rưỡi giữa bậc VI và VII khi đi lên.",
+        "Tạo sự linh hoạt trong chuyển động giai điệu của giọng thứ.",
+        "Giúp người học hiểu sự thay đổi cao độ giữa ba dạng gam thứ.",
+        "Hỗ trợ phân tích giai điệu trong các tác phẩm sử dụng hệ thống thứ."
+      ],
+      "structure": {
+        "ascending_formula": "1 - 1/2 - 1 - 1 - 1 - 1 - 1/2",
+        "descending_formula": "1 - 1 - 1/2 - 1 - 1 - 1 - 1",
+        "main_change": "Khi đi lên, nâng bậc VI và VII của gam thứ tự nhiên. Khi đi xuống theo cách cổ điển, trở về dạng thứ tự nhiên.",
+        "example": {
+          "name": "La thứ giai điệu",
+          "ascending": "La - Si - Đô - Rê - Mi - Fa# - Sol# - La",
+          "descending": "La - Sol - Fa - Mi - Rê - Đô - Si - La",
+          "changed_notes": "Khi đi lên, Fa được nâng thành Fa thăng và Sol được nâng thành Sol thăng. Khi đi xuống, hai nốt trở về Fa tự nhiên và Sol tự nhiên."
+        }
+      },
+      "rules": [
+        "Khi đi lên theo cách trình bày cổ điển, bậc VI và VII được nâng lên một nửa cung so với gam thứ tự nhiên.",
+        "Khi đi xuống theo cách trình bày cổ điển, bậc VI và VII trở về cao độ của gam thứ tự nhiên.",
+        "Các bậc I, II, III, IV và V không thay đổi so với gam thứ tự nhiên.",
+        "Khi đi lên, khoảng cách giữa bậc V và VI, VI và VII đều là một cung.",
+        "Khoảng cách giữa bậc VII và I tiếp theo khi đi lên là nửa cung.",
+        "Cần phân biệt quy tắc gam thứ giai điệu cổ điển với một số hệ thống lý thuyết hiện đại, trong đó dạng melodic minor đi lên có thể được sử dụng ở cả hai chiều.",
+        "Việc nâng hoặc hạ bậc VI và VII trong giai điệu không nhất thiết làm thay đổi giọng của toàn bộ tác phẩm."
+      ],
+      "examples": [
+        {
+          "name": "La thứ giai điệu đi lên",
+          "notes": "A - B - C - D - E - F# - G# - A",
+          "explanation": "Fa và Sol được nâng lên thành Fa thăng và Sol thăng."
+        },
+        {
+          "name": "La thứ giai điệu đi xuống",
+          "notes": "A - G - F - E - D - C - B - A",
+          "explanation": "Theo cách trình bày cổ điển, gam trở về các nốt của La thứ tự nhiên."
+        },
+        {
+          "name": "Mi thứ giai điệu đi lên",
+          "notes": "E - F# - G - A - B - C# - D# - E",
+          "explanation": "Đô và Rê được nâng thành Đô thăng và Rê thăng."
+        }
+      ],
+      "application": [
+        "Phân tích giai điệu trong các tác phẩm sử dụng hệ thống thứ.",
+        "Luyện tập gam thứ giai điệu theo cả hai chiều.",
+        "So sánh sự thay đổi cao độ giữa ba dạng gam thứ.",
+        "Giải thích vai trò của bậc VI và VII trong chuyển động giai điệu.",
+        "Nhận biết các dấu hóa bất thường trong giọng thứ."
+      ],
+      "common_mistakes": [
+        "Chỉ nâng bậc VII mà quên bậc VI.",
+        "Nhầm gam thứ giai điệu với gam thứ hòa thanh.",
+        "Không phân biệt chiều đi lên và chiều đi xuống.",
+        "Cho rằng mọi hệ thống nhạc hiện đại đều bắt buộc hạ bậc VI và VII khi đi xuống.",
+        "Cho rằng việc thay đổi bậc VI và VII luôn đồng nghĩa với chuyển giọng."
+      ],
+      "related_terms": [
+        "gam_thu_tu_nhien",
+        "gam_thu_hoa_thanh",
+        "bac_trong_gam",
+        "giong_khai_niem",
+        "cong_thuc_gam_thu"
+      ]
+    },
+    {
+      "id": "bac_trong_gam",
+      "name": "Các bậc trong gam",
+      "aliases": [
+        "bậc âm",
+        "bậc của gam",
+        "scale degrees",
+        "degree",
+        "bậc I",
+        "bậc II",
+        "bậc III",
+        "bậc IV",
+        "bậc V",
+        "bậc VI",
+        "bậc VII",
+        "tên gọi các bậc âm"
+      ],
+      "definition": "Bậc trong gam là vị trí của một âm trong hệ thống gam, được xác định theo thứ tự tính từ âm chủ. Trong gam bảy âm, các bậc thường được ký hiệu bằng số La Mã từ I đến VII. Mỗi bậc có tên gọi riêng và có thể đảm nhận vai trò khác nhau trong giai điệu và hòa âm.",
+      "function": [
+        "Xác định vị trí và vai trò của từng âm trong gam.",
+        "Giúp phân tích giai điệu và hòa âm.",
+        "Làm cơ sở xác định các hợp âm được xây dựng trên từng bậc.",
+        "Giúp giải thích quan hệ giữa âm chủ, âm át và âm dẫn.",
+        "Hỗ trợ nhận biết xu hướng ổn định hoặc chuyển động của các âm."
+      ],
+      "structure": [
+        {
+          "degree": "I",
+          "name": "Chủ âm",
+          "english": "Tonic",
+          "function": "Là trung tâm ổn định của giọng, tạo cảm giác nghỉ và thường là điểm kết thúc quan trọng."
+        },
+        {
+          "degree": "II",
+          "name": "Thượng chủ âm",
+          "english": "Supertonic",
+          "function": "Nằm phía trên chủ âm một bậc, thường tham gia tạo chuyển động hướng đến các bậc khác."
+        },
+        {
+          "degree": "III",
+          "name": "Trung âm",
+          "english": "Mediant",
+          "function": "Nằm giữa chủ âm và át âm, góp phần thể hiện tính chất trưởng hoặc thứ của gam."
+        },
+        {
+          "degree": "IV",
+          "name": "Hạ át âm",
+          "english": "Subdominant",
+          "function": "Có quan hệ chức năng với chủ âm và át âm, thường tạo chuyển động rời khỏi trạng thái ổn định của chủ âm."
+        },
+        {
+          "degree": "V",
+          "name": "Át âm",
+          "english": "Dominant",
+          "function": "Tạo sức căng và thường hướng về chủ âm."
+        },
+        {
+          "degree": "VI",
+          "name": "Thượng át âm",
+          "english": "Submediant",
+          "function": "Có thể tham gia tạo màu sắc và thay thế hoặc mở rộng chức năng hòa âm trong một số ngữ cảnh."
+        },
+        {
+          "degree": "VII",
+          "name": "Bậc VII",
+          "english": "Leading tone or subtonic",
+          "function": "Trong gam trưởng và gam thứ hòa thanh, bậc VII cách chủ âm tiếp theo nửa cung nên thường có xu hướng dẫn về chủ âm. Trong gam thứ tự nhiên, bậc VII cách chủ âm tiếp theo một cung và thường được gọi là âm dưới chủ."
+        }
+      ],
+      "rules": [
+        "Bậc I luôn là âm chủ của gam.",
+        "Các bậc được xác định theo thứ tự từ âm chủ, không phụ thuộc vào tên chữ cái cụ thể.",
+        "Bậc III góp phần phân biệt tính chất trưởng và thứ.",
+        "Bậc IV được gọi là hạ át âm và bậc V được gọi là át âm.",
+        "Trong gam trưởng, bậc VII cách âm chủ tiếp theo nửa cung.",
+        "Trong gam thứ tự nhiên, bậc VII cách âm chủ tiếp theo một cung.",
+        "Trong gam thứ hòa thanh, bậc VII được nâng lên và cách âm chủ tiếp theo nửa cung.",
+        "Tên gọi chức năng của các bậc có thể khác nhau đôi chút giữa các hệ thống tài liệu.",
+        "Cần phân biệt tên bậc âm với tên nốt cụ thể."
+      ],
+      "examples": [
+        {
+          "name": "Các bậc trong gam Đô trưởng",
+          "notes": [
+            "I: Đô",
+            "II: Rê",
+            "III: Mi",
+            "IV: Fa",
+            "V: Sol",
+            "VI: La",
+            "VII: Si"
+          ],
+          "explanation": "Đô là chủ âm, Fa là hạ át âm, Sol là át âm và Si là âm dẫn."
+        },
+        {
+          "name": "Các bậc trong gam La thứ tự nhiên",
+          "notes": [
+            "I: La",
+            "II: Si",
+            "III: Đô",
+            "IV: Rê",
+            "V: Mi",
+            "VI: Fa",
+            "VII: Sol"
+          ],
+          "explanation": "La là chủ âm. Bậc VII là Sol tự nhiên, cách La tiếp theo một cung."
+        },
+        {
+          "name": "Các bậc trong gam La thứ hòa thanh",
+          "notes": [
+            "I: La",
+            "II: Si",
+            "III: Đô",
+            "IV: Rê",
+            "V: Mi",
+            "VI: Fa",
+            "VII: Sol thăng"
+          ],
+          "explanation": "Sol thăng là bậc VII được nâng cao, cách La tiếp theo nửa cung."
+        }
+      ],
+      "application": [
+        "Phân tích vị trí các nốt trong giai điệu.",
+        "Xác định hợp âm xây dựng trên từng bậc của gam.",
+        "Nhận biết âm chủ, át âm và âm dẫn.",
+        "Phân tích tiến hành hòa âm và kết thúc câu nhạc.",
+        "Giải thích chức năng của từng âm trong một giai điệu."
+      ],
+      "common_mistakes": [
+        "Đếm bậc từ một nốt bất kỳ thay vì từ âm chủ.",
+        "Nhầm số bậc với số quãng.",
+        "Cho rằng bậc VII trong mọi loại gam thứ đều là âm dẫn cách chủ âm nửa cung.",
+        "Nhầm tên bậc với tên nốt cố định.",
+        "Cho rằng một bậc luôn có cùng chức năng trong mọi ngữ cảnh hòa âm."
+      ],
+      "related_terms": [
+        "gam_truong",
+        "gam_thu_tu_nhien",
+        "gam_thu_hoa_thanh",
+        "bac_am_va_chuc_nang",
+        "chuc_nang_hoa_am"
+      ]
+    },
+    {
+      "id": "hoa_bieu",
+      "name": "Hóa biểu",
+      "aliases": [
+        "dấu hóa đầu khuông nhạc",
+        "key signature",
+        "hóa biểu là gì",
+        "hóa biểu thăng",
+        "hóa biểu giáng",
+        "dấu thăng hóa biểu",
+        "dấu giáng hóa biểu",
+        "số dấu hóa"
+      ],
+      "definition": "Hóa biểu là tập hợp các dấu thăng hoặc dấu giáng được đặt ở đầu mỗi khuông nhạc, ngay sau khóa nhạc và trước chỉ số nhịp. Hóa biểu cho biết những nốt nào được thay đổi cao độ một cách cố định trong hệ thống ký âm của bản nhạc. Trong hệ thống giọng trưởng và thứ thông dụng, hóa biểu có thể không có dấu hóa hoặc gồm từ một đến bảy dấu thăng hoặc dấu giáng.",
+      "function": [
+        "Giúp xác định hệ thống dấu hóa cố định của bản nhạc.",
+        "Giảm việc phải ghi lặp lại dấu thăng hoặc dấu giáng trước từng nốt.",
+        "Hỗ trợ nhận biết các giọng có thể tương ứng với bản nhạc.",
+        "Giúp người biểu diễn đọc đúng cao độ.",
+        "Hỗ trợ phân tích gam, giọng và chuyển giọng.",
+        "Giúp phân biệt dấu hóa cố định với dấu hóa bất thường."
+      ],
+      "structure": {
+        "types": [
+          {
+            "type": "Hóa biểu thăng",
+            "symbol": "♯",
+            "function": "Các nốt mang tên tương ứng được nâng cao một nửa cung."
+          },
+          {
+            "type": "Hóa biểu giáng",
+            "symbol": "♭",
+            "function": "Các nốt mang tên tương ứng được hạ thấp một nửa cung."
+          }
+        ],
+        "sharp_order": [
+          "Fa thăng",
+          "Đô thăng",
+          "Sol thăng",
+          "Rê thăng",
+          "La thăng",
+          "Mi thăng",
+          "Si thăng"
+        ],
+        "flat_order": [
+          "Si giáng",
+          "Mi giáng",
+          "La giáng",
+          "Rê giáng",
+          "Sol giáng",
+          "Đô giáng",
+          "Fa giáng"
+        ],
+        "position": "Hóa biểu được ghi sau khóa nhạc và trước chỉ số nhịp.",
+        "effect": "Các dấu hóa trong hóa biểu áp dụng cho các nốt cùng tên ở mọi quãng tám theo quy tắc ký âm thông dụng."
+      },
+      "rules": [
+        "Hóa biểu có thể gồm từ 0 đến 7 dấu thăng hoặc từ 0 đến 7 dấu giáng trong hệ thống giọng trưởng và thứ thông dụng.",
+        "Thứ tự ghi dấu thăng là Fa - Đô - Sol - Rê - La - Mi - Si.",
+        "Thứ tự ghi dấu giáng là Si - Mi - La - Rê - Sol - Đô - Fa.",
+        "Dấu hóa trong hóa biểu có hiệu lực đối với các nốt cùng tên ở mọi quãng tám trong khuông nhạc.",
+        "Dấu hóa bất thường được ghi trực tiếp trước nốt nhạc và có quy tắc hiệu lực riêng.",
+        "Dấu bình có thể hủy hiệu lực của dấu thăng hoặc dấu giáng đang áp dụng đối với nốt được chỉ định.",
+        "Hóa biểu được lặp lại ở đầu các khuông nhạc mới theo quy tắc trình bày bản nhạc.",
+        "Hóa biểu có thể giúp tìm hai giọng song song, nhưng cần phân tích âm chủ để phân biệt giọng trưởng và giọng thứ.",
+        "Khi giọng thay đổi, hóa biểu mới có thể được ghi để thể hiện hệ thống dấu hóa mới."
+      ],
+      "examples": [
+        {
+          "name": "Không có dấu hóa",
+          "key_signature": "0 dấu thăng, 0 dấu giáng",
+          "keys": [
+            "Đô trưởng",
+            "La thứ"
+          ],
+          "explanation": "Hai giọng này không có dấu thăng hoặc dấu giáng trong hóa biểu."
+        },
+        {
+          "name": "Một dấu thăng",
+          "key_signature": "Fa thăng",
+          "keys": [
+            "Sol trưởng",
+            "Mi thứ"
+          ],
+          "explanation": "Các nốt Fa trong bản nhạc được nâng thành Fa thăng theo hóa biểu."
+        },
+        {
+          "name": "Hai dấu thăng",
+          "key_signature": "Fa thăng, Đô thăng",
+          "keys": [
+            "Rê trưởng",
+            "Si thứ"
+          ],
+          "explanation": "Các nốt Fa và Đô được nâng cao một nửa cung."
+        },
+        {
+          "name": "Một dấu giáng",
+          "key_signature": "Si giáng",
+          "keys": [
+            "Fa trưởng",
+            "Rê thứ"
+          ],
+          "explanation": "Các nốt Si được hạ thấp một nửa cung."
+        },
+        {
+          "name": "Hai dấu giáng",
+          "key_signature": "Si giáng, Mi giáng",
+          "keys": [
+            "Si giáng trưởng",
+            "Sol thứ"
+          ],
+          "explanation": "Các nốt Si và Mi được hạ thấp một nửa cung."
+        }
+      ],
+      "application": [
+        "Đọc và xác định các dấu hóa cố định trong bản nhạc.",
+        "Xác định những nốt cần nâng hoặc hạ khi biểu diễn.",
+        "Hỗ trợ xác định giọng của bản nhạc.",
+        "Phân biệt dấu hóa cố định với dấu hóa bất thường.",
+        "Nhận biết sự thay đổi hóa biểu khi chuyển giọng."
+      ],
+      "common_mistakes": [
+        "Nhầm vị trí hóa biểu với dấu hóa bất thường.",
+        "Ghi sai thứ tự dấu thăng hoặc dấu giáng.",
+        "Cho rằng hóa biểu chỉ có tác dụng với nốt ở đúng quãng tám được ghi.",
+        "Quên dấu bình khi một nốt cần trở về cao độ tự nhiên.",
+        "Cho rằng hóa biểu luôn xác định duy nhất một giọng.",
+        "Nhầm số lượng dấu hóa với tên giọng mà không kiểm tra âm chủ."
+      ],
+      "related_terms": [
+        "gam_truong",
+        "gam_thu_tu_nhien",
+        "giong_khai_niem",
+        "hoa_bieu_va_dau_hoa",
+        "xac_dinh_giong_tu_hoa_bieu",
+        "vong_quang_nam"
+      ]
+    },
+    {
+      "id": "vong_quang_nam",
+      "name": "Vòng quãng năm",
+      "aliases": [
+        "vòng quãng 5",
+        "circle of fifths",
+        "circle of fifth",
+        "vòng tròn quãng năm",
+        "vòng tròn hóa biểu",
+        "vòng tròn giọng"
+      ],
+      "definition": "Vòng quãng năm là sơ đồ biểu diễn mối quan hệ giữa các giọng trưởng và giọng thứ thông qua khoảng cách quãng năm đúng. Sơ đồ giúp nhận biết thứ tự xuất hiện dấu thăng, dấu giáng, số lượng dấu hóa và quan hệ giữa các giọng.",
+      "function": [
+        "Hỗ trợ ghi nhớ thứ tự các hóa biểu.",
+        "Giúp xác định số dấu thăng hoặc dấu giáng của một giọng.",
+        "Thể hiện mối quan hệ giữa các giọng gần nhau.",
+        "Hỗ trợ tìm giọng thứ song song của một giọng trưởng.",
+        "Hỗ trợ phân tích chuyển giọng và quan hệ hòa âm.",
+        "Giúp người học hình dung mối quan hệ giữa các âm chủ."
+      ],
+      "structure": {
+        "sharp_direction": "Theo chiều quãng năm đi lên từ Đô: Đô - Sol - Rê - La - Mi - Si - Fa thăng - Đô thăng.",
+        "flat_direction": "Theo chiều quãng năm đi xuống từ Đô: Đô - Fa - Si giáng - Mi giáng - La giáng - Rê giáng - Sol giáng - Đô giáng.",
+        "sharp_order": "Fa - Đô - Sol - Rê - La - Mi - Si.",
+        "flat_order": "Si - Mi - La - Rê - Sol - Đô - Fa.",
+        "explanation": "Mỗi bước theo chiều quãng năm đi lên trong hệ thống giọng trưởng thông dụng thêm một dấu thăng; mỗi bước theo chiều quãng năm đi xuống thêm một dấu giáng.",
+        "relative_minor": "Mỗi giọng trưởng có một giọng thứ song song có cùng hóa biểu. Âm chủ của giọng thứ song song nằm thấp hơn âm chủ giọng trưởng một quãng ba thứ."
+      },
+      "rules": [
+        "Hai giọng trưởng liền kề trong vòng quãng năm thường khác nhau một dấu hóa.",
+        "Đi theo chiều quãng năm đi lên từ Đô trưởng sẽ lần lượt gặp các giọng có thêm dấu thăng.",
+        "Đi theo chiều quãng năm đi xuống từ Đô trưởng sẽ lần lượt gặp các giọng có thêm dấu giáng.",
+        "Mỗi giọng trưởng có một giọng thứ song song có cùng hóa biểu.",
+        "Các giọng nằm gần nhau trên vòng quãng năm thường có quan hệ gần gũi về hòa âm.",
+        "Vòng quãng năm thể hiện quan hệ giữa các âm chủ, không phải sơ đồ mô tả thứ tự các nốt trong một gam.",
+        "Các vị trí ở cuối vòng có thể có cách viết trùng âm khác nhau, chẳng hạn Fa thăng trưởng và Sol giáng trưởng."
+      ],
+      "examples": [
+        {
+          "name": "Theo chiều dấu thăng",
+          "sequence": [
+            "Đô trưởng: 0 dấu thăng",
+            "Sol trưởng: 1 dấu thăng",
+            "Rê trưởng: 2 dấu thăng",
+            "La trưởng: 3 dấu thăng",
+            "Mi trưởng: 4 dấu thăng",
+            "Si trưởng: 5 dấu thăng",
+            "Fa thăng trưởng: 6 dấu thăng",
+            "Đô thăng trưởng: 7 dấu thăng"
+          ],
+          "explanation": "Mỗi giọng tiếp theo cách giọng trước một quãng năm đúng đi lên và có thêm một dấu thăng."
+        },
+        {
+          "name": "Theo chiều dấu giáng",
+          "sequence": [
+            "Đô trưởng: 0 dấu giáng",
+            "Fa trưởng: 1 dấu giáng",
+            "Si giáng trưởng: 2 dấu giáng",
+            "Mi giáng trưởng: 3 dấu giáng",
+            "La giáng trưởng: 4 dấu giáng",
+            "Rê giáng trưởng: 5 dấu giáng",
+            "Sol giáng trưởng: 6 dấu giáng",
+            "Đô giáng trưởng: 7 dấu giáng"
+          ],
+          "explanation": "Mỗi giọng tiếp theo cách giọng trước một quãng năm đúng đi xuống và có thêm một dấu giáng."
+        }
+      ],
+      "application": [
+        "Tra cứu hóa biểu của các giọng trưởng.",
+        "Tìm giọng thứ song song.",
+        "Nhận biết những giọng có quan hệ gần nhau.",
+        "Hỗ trợ học chuyển giọng và phân tích hòa âm.",
+        "Ghi nhớ thứ tự dấu thăng và dấu giáng."
+      ],
+      "common_mistakes": [
+        "Nhầm chiều quãng năm đi lên và đi xuống.",
+        "Nhớ sai thứ tự dấu thăng và dấu giáng.",
+        "Nhầm vòng quãng năm với vòng quãng bốn.",
+        "Không phân biệt giọng trưởng và giọng thứ có cùng hóa biểu.",
+        "Cho rằng hai giọng liền kề trên vòng luôn có cùng âm chủ hoặc cùng tính chất trưởng thứ."
+      ],
+      "related_terms": [
+        "hoa_bieu",
+        "giong_song_song",
+        "giong_cung_ten",
+        "gam_truong",
+        "xac_dinh_giong_tu_hoa_bieu"
+      ]
+    },
+    {
+      "id": "giong_song_song",
+      "name": "Giọng song song",
+      "aliases": [
+        "giọng trưởng thứ song song",
+        "relative keys",
+        "relative major and minor",
+        "giọng tương đối",
+        "giọng song hành",
+        "giọng có cùng hóa biểu"
+      ],
+      "definition": "Hai giọng song song là một giọng trưởng và một giọng thứ có cùng hóa biểu, tức có cùng số lượng và loại dấu thăng hoặc dấu giáng. Hai giọng có âm chủ khác nhau. Trong hệ thống trưởng - thứ thông dụng, âm chủ của giọng thứ song song nằm thấp hơn âm chủ của giọng trưởng một quãng ba thứ.",
+      "function": [
+        "Giúp nhận biết mối quan hệ giữa giọng trưởng và giọng thứ.",
+        "Hỗ trợ xác định giọng thứ từ giọng trưởng và ngược lại.",
+        "Giúp phân tích những đoạn nhạc có sự thay đổi màu sắc giữa trưởng và thứ.",
+        "Là kiến thức quan trọng khi học hóa biểu.",
+        "Hỗ trợ tìm các giọng gần nhau trong vòng quãng năm."
+      ],
+      "structure": {
+        "relationship": "Âm chủ của giọng thứ song song nằm thấp hơn âm chủ của giọng trưởng một quãng ba thứ.",
+        "reverse_relationship": "Âm chủ của giọng trưởng song song nằm cao hơn âm chủ của giọng thứ một quãng ba thứ.",
+        "key_signature": "Hai giọng song song có cùng hóa biểu.",
+        "examples": [
+          {
+            "major_key": "Đô trưởng (C major)",
+            "minor_key": "La thứ (A minor)",
+            "shared_key_signature": "Không có dấu hóa."
+          },
+          {
+            "major_key": "Sol trưởng (G major)",
+            "minor_key": "Mi thứ (E minor)",
+            "shared_key_signature": "Một dấu thăng ở Fa."
+          },
+          {
+            "major_key": "Fa trưởng (F major)",
+            "minor_key": "Rê thứ (D minor)",
+            "shared_key_signature": "Một dấu giáng ở Si."
+          }
+        ]
+      },
+      "rules": [
+        "Hai giọng song song có cùng hóa biểu.",
+        "Hai giọng song song có âm chủ khác nhau.",
+        "Âm chủ của giọng thứ thấp hơn âm chủ của giọng trưởng một quãng ba thứ.",
+        "Giọng trưởng và giọng thứ song song có thể sử dụng cùng tập hợp các nốt cơ bản.",
+        "Cách tổ chức các âm và chức năng hòa âm trong hai giọng khác nhau vì âm chủ khác nhau.",
+        "Để phân biệt hai giọng song song, cần xem xét giai điệu, hợp âm, âm chủ và điểm kết thúc.",
+        "Không nên chỉ dựa vào hóa biểu để kết luận bản nhạc thuộc giọng trưởng hay thứ."
+      ],
+      "examples": [
+        {
+          "name": "Đô trưởng và La thứ",
+          "major_scale": "C - D - E - F - G - A - B - C",
+          "minor_scale": "A - B - C - D - E - F - G - A",
+          "explanation": "Hai gam có cùng các nốt tự nhiên nhưng khác âm chủ. Đô là âm chủ của Đô trưởng, còn La là âm chủ của La thứ."
+        },
+        {
+          "name": "Sol trưởng và Mi thứ",
+          "major_scale": "G - A - B - C - D - E - F# - G",
+          "minor_scale": "E - F# - G - A - B - C - D - E",
+          "explanation": "Cả hai giọng đều có một dấu thăng là Fa thăng."
+        },
+        {
+          "name": "Fa trưởng và Rê thứ",
+          "major_scale": "F - G - A - Bb - C - D - E - F",
+          "minor_scale": "D - E - F - G - A - Bb - C - D",
+          "explanation": "Cả hai giọng đều có một dấu giáng là Si giáng."
+        }
+      ],
+      "application": [
+        "Tìm giọng thứ song song từ một giọng trưởng đã biết.",
+        "Tìm giọng trưởng song song từ một giọng thứ đã biết.",
+        "Phân tích hóa biểu và âm chủ của bản nhạc.",
+        "Nhận biết sự chuyển đổi giữa hai giọng có cùng hóa biểu.",
+        "Hỗ trợ phân tích mối quan hệ giữa các đoạn nhạc."
+      ],
+      "common_mistakes": [
+        "Nhầm giọng song song với giọng cùng tên.",
+        "Cho rằng hai giọng song song có cùng âm chủ.",
+        "Cho rằng hai giọng song song luôn có cùng tính chất âm nhạc.",
+        "Chỉ dựa vào hóa biểu mà không xác định âm chủ.",
+        "Nhầm quãng ba thứ giữa hai âm chủ."
+      ],
+      "related_terms": [
+        "giong_khai_niem",
+        "giong_cung_ten",
+        "hoa_bieu",
+        "vong_quang_nam",
+        "xac_dinh_giong_tu_hoa_bieu"
+      ]
+    },
+    {
+      "id": "giong_cung_ten",
+      "name": "Giọng cùng tên",
+      "aliases": [
+        "giọng trưởng thứ cùng tên",
+        "parallel keys",
+        "parallel major and minor",
+        "giọng song hành cùng âm chủ",
+        "giọng Đô trưởng và Đô thứ"
+      ],
+      "definition": "Hai giọng cùng tên là một giọng trưởng và một giọng thứ có cùng âm chủ nhưng khác tính chất trưởng hoặc thứ. Vì cấu trúc gam trưởng và gam thứ khác nhau nên hóa biểu của hai giọng thường không giống nhau.",
+      "function": [
+        "Giúp so sánh sự khác biệt giữa giọng trưởng và giọng thứ có cùng âm chủ.",
+        "Hỗ trợ phân tích sự thay đổi màu sắc âm nhạc.",
+        "Giúp người học phân biệt rõ quan hệ giữa các giọng.",
+        "Hỗ trợ phân tích những đoạn nhạc chuyển từ trưởng sang thứ hoặc ngược lại trên cùng âm chủ."
+      ],
+      "structure": {
+        "relationship": "Hai giọng có cùng tên âm chủ nhưng một giọng là trưởng, giọng còn lại là thứ.",
+        "key_signature": "Hóa biểu thường khác nhau vì cấu trúc gam trưởng và gam thứ khác nhau.",
+        "examples": [
+          {
+            "major_key": "Đô trưởng",
+            "minor_key": "Đô thứ",
+            "major_scale": "C - D - E - F - G - A - B - C",
+            "natural_minor_scale": "C - D - Eb - F - G - Ab - Bb - C"
+          },
+          {
+            "major_key": "Sol trưởng",
+            "minor_key": "Sol thứ",
+            "major_scale": "G - A - B - C - D - E - F# - G",
+            "natural_minor_scale": "G - A - Bb - C - D - Eb - F - G"
+          }
+        ]
+      },
+      "rules": [
+        "Hai giọng cùng tên có cùng âm chủ.",
+        "Một giọng có tính chất trưởng, giọng còn lại có tính chất thứ.",
+        "Hai giọng thường có hóa biểu khác nhau.",
+        "Trong gam trưởng và gam thứ tự nhiên cùng tên, bậc III, VI và VII có cao độ khác nhau.",
+        "Cần phân biệt giọng cùng tên với giọng song song: giọng song song có cùng hóa biểu nhưng khác âm chủ.",
+        "Khi phân tích thực tế, cần xem xét các dấu hóa bất thường và dạng gam thứ đang được sử dụng."
+      ],
+      "examples": [
+        {
+          "name": "Đô trưởng và Đô thứ",
+          "major_scale": "C - D - E - F - G - A - B - C",
+          "minor_scale": "C - D - Eb - F - G - Ab - Bb - C",
+          "explanation": "Cả hai đều có âm chủ là Đô nhưng cấu trúc gam và hóa biểu khác nhau."
+        },
+        {
+          "name": "Sol trưởng và Sol thứ",
+          "major_scale": "G - A - B - C - D - E - F# - G",
+          "minor_scale": "G - A - Bb - C - D - Eb - F - G",
+          "explanation": "Cả hai có âm chủ Sol nhưng Sol thứ tự nhiên có Si giáng, Mi giáng và Fa tự nhiên."
+        }
+      ],
+      "application": [
+        "So sánh màu sắc giữa giọng trưởng và giọng thứ.",
+        "Phân tích những đoạn nhạc chuyển từ trưởng sang thứ cùng âm chủ.",
+        "Nhận biết sự khác nhau giữa các hệ thống giọng.",
+        "Học cách xây dựng gam trưởng và gam thứ từ cùng một âm chủ."
+      ],
+      "common_mistakes": [
+        "Nhầm giọng cùng tên với giọng song song.",
+        "Cho rằng hai giọng cùng tên có cùng hóa biểu.",
+        "Không nhận ra sự thay đổi cao độ ở bậc III, VI và VII giữa hai dạng gam.",
+        "Nhầm lẫn âm chủ với các nốt khác trong gam."
+      ],
+      "related_terms": [
+        "giong_song_song",
+        "giong_khai_niem",
+        "gam_truong",
+        "gam_thu_tu_nhien",
+        "hoa_bieu"
+      ]
+    },
+    {
+      "id": "xac_dinh_gam_giong",
+      "name": "Cách xác định gam và giọng",
+      "aliases": [
+        "xác định giọng bản nhạc",
+        "xác định hóa biểu",
+        "nhận biết giọng trưởng thứ",
+        "identify key",
+        "how to identify key signature",
+        "xác định gam",
+        "tìm giọng của bản nhạc",
+        "cách tìm âm chủ"
+      ],
+      "definition": "Xác định gam và giọng là quá trình phân tích hóa biểu, âm chủ, các nốt xuất hiện và quan hệ giai điệu - hòa âm để nhận biết hệ thống cao độ mà bản nhạc sử dụng. Việc xác định chính xác cần kết hợp nhiều dấu hiệu thay vì chỉ dựa vào số lượng dấu hóa.",
+      "function": [
+        "Giúp người học hiểu bản nhạc đang được tổ chức theo giọng nào.",
+        "Hỗ trợ đọc đúng cao độ các nốt nhạc.",
+        "Giúp xác định các hợp âm phù hợp với bản nhạc.",
+        "Là cơ sở để phân tích giai điệu, hòa âm và chuyển giọng.",
+        "Giúp phân biệt các giọng có cùng hóa biểu.",
+        "Hỗ trợ lựa chọn gam phù hợp khi luyện tập hoặc sáng tác."
+      ],
+      "structure": {
+        "steps": [
+          {
+            "step": 1,
+            "name": "Quan sát hóa biểu",
+            "explanation": "Đếm số dấu thăng hoặc dấu giáng ở đầu khuông nhạc, đồng thời xác định loại dấu hóa."
+          },
+          {
+            "step": 2,
+            "name": "Tra cứu các giọng có thể có",
+            "explanation": "Dựa vào hóa biểu để tìm giọng trưởng và giọng thứ song song tương ứng."
+          },
+          {
+            "step": 3,
+            "name": "Quan sát âm đầu và âm kết thúc",
+            "explanation": "Xem xét nốt đầu câu, nốt cuối câu hoặc nốt kết thúc tác phẩm. Những vị trí này có thể cung cấp manh mối về âm chủ nhưng không phải lúc nào cũng trùng với âm chủ."
+          },
+          {
+            "step": 4,
+            "name": "Phân tích giai điệu",
+            "explanation": "Quan sát những nốt thường xuất hiện, các nốt có dấu hóa bất thường, bậc III và bậc VII, đồng thời xem xét xu hướng chuyển động của giai điệu."
+          },
+          {
+            "step": 5,
+            "name": "Phân tích hòa âm",
+            "explanation": "Nếu có hợp âm, xem xét hợp âm chủ, hợp âm át và cách kết thúc hòa âm để xác định trung tâm giọng."
+          },
+          {
+            "step": 6,
+            "name": "Kiểm tra các dấu hóa bất thường",
+            "explanation": "Xem các dấu hóa bất thường có thể xuất phát từ gam thứ hòa thanh, thứ giai điệu, vay mượn âm hoặc chuyển giọng hay không."
+          },
+          {
+            "step": 7,
+            "name": "Kết luận",
+            "explanation": "Kết hợp hóa biểu, âm chủ, giai điệu và hòa âm để xác định giọng phù hợp."
+          }
+        ],
+        "important_note": "Hóa biểu chỉ cung cấp những giọng có khả năng phù hợp. Muốn kết luận chính xác cần phân tích thêm âm chủ, giai điệu, hòa âm và ngữ cảnh âm nhạc."
+      },
+      "rules": [
+        "Không nên xác định giọng chỉ bằng một nốt đầu tiên của bản nhạc.",
+        "Không nên chỉ dựa vào hóa biểu mà bỏ qua giai điệu và hòa âm.",
+        "Cần phân biệt hai giọng song song khi chúng có cùng hóa biểu.",
+        "Các dấu hóa bất thường có thể cho thấy sự thay đổi gam, sự vay mượn âm hoặc chuyển giọng.",
+        "Nếu bản nhạc có dấu hiệu chuyển giọng, cần phân tích từng đoạn thay vì áp dụng một kết luận cho toàn bộ tác phẩm.",
+        "Âm kết thúc hoặc hợp âm kết thúc thường là dấu hiệu quan trọng nhưng không phải lúc nào cũng đủ để xác định giọng.",
+        "Cần phân biệt nốt thuộc gam với nốt ngoài gam được sử dụng có chủ ý."
+      ],
+      "examples": [
+        {
+          "name": "Xác định giọng từ một dấu thăng",
+          "key_signature": "Fa thăng",
+          "possible_keys": [
+            "Sol trưởng",
+            "Mi thứ"
+          ],
+          "explanation": "Hóa biểu có một dấu thăng. Nếu giai điệu và hòa âm tập trung quanh Sol thì bản nhạc có khả năng ở Sol trưởng. Nếu tập trung quanh Mi thì bản nhạc có khả năng ở Mi thứ."
+        },
+        {
+          "name": "Xác định giọng từ hai dấu giáng",
+          "key_signature": "Si giáng và Mi giáng",
+          "possible_keys": [
+            "Si giáng trưởng",
+            "Sol thứ"
+          ],
+          "explanation": "Hai giọng có cùng hóa biểu. Cần quan sát âm chủ và quan hệ hòa âm để phân biệt."
+        },
+        {
+          "name": "Xác định giọng Đô trưởng",
+          "key_signature": "Không có dấu hóa",
+          "notes": "C - D - E - F - G - A - B",
+          "explanation": "Nếu bản nhạc tập trung quanh Đô, thường kết thúc ổn định ở Đô và có quan hệ hòa âm hướng về Đô thì có cơ sở xác định giọng Đô trưởng."
+        },
+        {
+          "name": "Xác định giọng La thứ",
+          "key_signature": "Không có dấu hóa",
+          "notes": "A - B - C - D - E - F - G",
+          "explanation": "Nếu giai điệu và hòa âm tập trung quanh La, có cảm giác ổn định ở La và các hợp âm hướng về La thứ thì có cơ sở xác định giọng La thứ."
+        }
+      ],
+      "application": [
+        "Xác định giọng của bản nhạc khi đọc tổng phổ.",
+        "Phân tích bản nhạc trong học tập và biểu diễn.",
+        "Lựa chọn hợp âm đệm phù hợp.",
+        "Nhận biết sự chuyển giọng trong một tác phẩm.",
+        "Phân biệt giọng trưởng và giọng thứ có cùng hóa biểu."
+      ],
+      "common_mistakes": [
+        "Xác định giọng chỉ bằng hóa biểu.",
+        "Nhầm giọng trưởng với giọng thứ song song.",
+        "Cho rằng nốt đầu tiên luôn là âm chủ.",
+        "Bỏ qua dấu hóa bất thường.",
+        "Không xem xét hợp âm kết thúc và chức năng hòa âm.",
+        "Nhầm việc xuất hiện một nốt ngoài gam với sự chuyển giọng."
+      ],
+      "related_terms": [
+        "hoa_bieu",
+        "vong_quang_nam",
+        "giong_song_song",
+        "giong_cung_ten",
+        "bac_trong_gam",
+        "chuyen_giong",
+        "xac_dinh_giong_tu_hoa_bieu"
+      ]
+    },
+    {
+      "id": "cong_thuc_gam_truong",
+      "name": "Công thức cấu tạo gam trưởng",
+      "aliases": [
+        "công thức gam trưởng",
+        "cấu tạo gam trưởng",
+        "khoảng cách gam trưởng",
+        "major scale formula",
+        "cung nửa cung gam trưởng",
+        "cách xây dựng gam trưởng"
+      ],
+      "definition": "Công thức cấu tạo gam trưởng là quy luật về khoảng cách cung và nửa cung giữa bảy bậc của gam trưởng. Công thức này cho phép xây dựng gam trưởng từ bất kỳ âm chủ nào bằng cách lựa chọn các nốt và dấu hóa phù hợp.",
+      "function": [
+        "Giúp xây dựng gam trưởng bắt đầu từ bất kỳ nốt chủ nào.",
+        "Giúp xác định những nốt cần sử dụng dấu thăng hoặc dấu giáng.",
+        "Là cơ sở để xác định cấu tạo của các giọng trưởng.",
+        "Giúp phân biệt gam trưởng với các dạng gam thứ.",
+        "Hỗ trợ kiểm tra tính chính xác của một gam đã được viết."
+      ],
+      "structure": {
+        "formula": "1 - 1 - 1/2 - 1 - 1 - 1 - 1/2",
+        "explanation": [
+          "Bậc I đến bậc II: một cung.",
+          "Bậc II đến bậc III: một cung.",
+          "Bậc III đến bậc IV: nửa cung.",
+          "Bậc IV đến bậc V: một cung.",
+          "Bậc V đến bậc VI: một cung.",
+          "Bậc VI đến bậc VII: một cung.",
+          "Bậc VII đến bậc I tiếp theo: nửa cung."
+        ],
+        "construction_method": [
+          "Bước 1: Xác định âm chủ của gam cần xây dựng.",
+          "Bước 2: Viết lần lượt bảy tên nốt liên tiếp bắt đầu từ âm chủ.",
+          "Bước 3: So sánh khoảng cách giữa các nốt với công thức gam trưởng.",
+          "Bước 4: Thêm dấu thăng hoặc dấu giáng khi cần để tạo đúng khoảng cách.",
+          "Bước 5: Kiểm tra lại toàn bộ khoảng cách từ bậc I đến bậc I tiếp theo."
+        ],
+        "example": {
+          "name": "Gam Đô trưởng",
+          "notes": "Đô - Rê - Mi - Fa - Sol - La - Si - Đô",
+          "letter_names": "C - D - E - F - G - A - B - C",
+          "intervals": "1 - 1 - 1/2 - 1 - 1 - 1 - 1/2"
+        }
+      },
+      "rules": [
+        "Gam trưởng có bảy bậc cơ bản và âm thứ tám lặp lại tên âm chủ ở cao độ cao hơn một quãng tám.",
+        "Khoảng cách nửa cung nằm giữa bậc III và IV, đồng thời giữa bậc VII và I tiếp theo.",
+        "Khi xây dựng gam trưởng từ một âm chủ khác Đô, cần kiểm tra khoảng cách giữa các âm và bổ sung dấu hóa nếu cần.",
+        "Tên các bậc phải được viết theo thứ tự liên tiếp của bảy tên nốt.",
+        "Không được thay đổi tên nốt tùy tiện chỉ để tạo đúng âm thanh nếu cách viết đó làm sai cấu trúc bậc.",
+        "Sau khi thêm dấu hóa, phải kiểm tra lại từng khoảng cách."
+      ],
+      "examples": [
+        {
+          "name": "Gam Sol trưởng",
+          "notes": "Sol - La - Si - Đô - Rê - Mi - Fa thăng - Sol",
+          "explanation": "Fa được nâng thành Fa thăng để tạo một cung giữa Mi và Fa thăng, đồng thời tạo nửa cung giữa Fa thăng và Sol."
+        },
+        {
+          "name": "Gam Fa trưởng",
+          "notes": "Fa - Sol - La - Si giáng - Đô - Rê - Mi - Fa",
+          "explanation": "Si được hạ thành Si giáng để bảo đảm khoảng cách giữa La và Si giáng là nửa cung."
+        },
+        {
+          "name": "Gam Rê trưởng",
+          "notes": "Rê - Mi - Fa thăng - Sol - La - Si - Đô thăng - Rê",
+          "explanation": "Fa và Đô phải được nâng thành Fa thăng và Đô thăng để giữ đúng công thức gam trưởng."
+        }
+      ],
+      "application": [
+        "Tự xây dựng gam trưởng từ một nốt bất kỳ.",
+        "Kiểm tra các dấu hóa trong một gam.",
+        "Luyện tập đọc, hát và chơi gam trưởng.",
+        "Phân tích cao độ của một giai điệu thuộc giọng trưởng.",
+        "Xác định hóa biểu của các giọng trưởng."
+      ],
+      "common_mistakes": [
+        "Nhớ sai thứ tự cung và nửa cung.",
+        "Cho rằng mọi gam trưởng đều không có dấu hóa.",
+        "Quên kiểm tra khoảng cách giữa bậc VII và bậc I tiếp theo.",
+        "Nhầm khoảng cách nửa cung với khoảng cách giữa hai nốt liền tên.",
+        "Viết sai tên bậc khi xây dựng gam.",
+        "Chỉ kiểm tra các nốt mà không kiểm tra khoảng cách giữa chúng."
+      ],
+      "related_terms": [
+        "gam_truong",
+        "bac_trong_gam",
+        "hoa_bieu",
+        "giong_khai_niem",
+        "cong_thuc_gam_thu"
+      ]
+    },
+    {
+      "id": "cong_thuc_gam_thu",
+      "name": "Công thức cấu tạo các dạng gam thứ",
+      "aliases": [
+        "công thức gam thứ",
+        "cấu tạo gam thứ",
+        "khoảng cách gam thứ",
+        "natural minor formula",
+        "harmonic minor formula",
+        "melodic minor formula",
+        "ba dạng gam thứ"
+      ],
+      "definition": "Gam thứ có ba dạng thường được nghiên cứu trong nhạc lý cổ điển: thứ tự nhiên, thứ hòa thanh và thứ giai điệu. Ba dạng có cấu trúc khoảng cách khác nhau do sự thay đổi cao độ của bậc VI hoặc bậc VII.",
+      "function": [
+        "Giúp phân biệt ba dạng gam thứ.",
+        "Giải thích vì sao cùng một giọng thứ có thể xuất hiện những nốt khác nhau.",
+        "Hỗ trợ phân tích giai điệu và hòa âm trong giọng thứ.",
+        "Giúp người học xây dựng gam thứ từ các âm chủ khác nhau.",
+        "Giúp nhận biết dấu hóa bất thường xuất hiện trong giọng thứ."
+      ],
+      "structure": {
+        "natural_minor": {
+          "formula": "1 - 1/2 - 1 - 1 - 1/2 - 1 - 1",
+          "characteristic": "Nửa cung nằm giữa bậc II - III và V - VI. Bậc VII giữ nguyên."
+        },
+        "harmonic_minor": {
+          "formula": "1 - 1/2 - 1 - 1 - 1/2 - 1.5 - 1/2",
+          "characteristic": "Nâng bậc VII lên nửa cung so với thứ tự nhiên. Xuất hiện khoảng cách một cung rưỡi giữa bậc VI và VII."
+        },
+        "melodic_minor_ascending": {
+          "formula": "1 - 1/2 - 1 - 1 - 1 - 1 - 1/2",
+          "characteristic": "Nâng cả bậc VI và VII khi đi lên theo cách trình bày cổ điển."
+        },
+        "melodic_minor_descending": {
+          "formula": "1 - 1 - 1 - 1/2 - 1 - 1/2 - 1",
+          "characteristic": "Theo chiều đi xuống từ âm cao về âm chủ, gam trở về dạng thứ tự nhiên theo cách trình bày cổ điển."
+        },
+        "construction_method": [
+          "Bước 1: Xác định âm chủ.",
+          "Bước 2: Xây dựng gam thứ tự nhiên theo công thức cơ bản.",
+          "Bước 3: Nếu cần gam thứ hòa thanh, nâng bậc VII lên nửa cung.",
+          "Bước 4: Nếu cần gam thứ giai điệu đi lên, nâng cả bậc VI và VII lên nửa cung.",
+          "Bước 5: Với gam thứ giai điệu đi xuống theo cách cổ điển, trở về các nốt của gam thứ tự nhiên."
+        ]
+      },
+      "rules": [
+        "Thứ tự nhiên giữ nguyên các bậc cơ bản của gam thứ.",
+        "Thứ hòa thanh chỉ nâng bậc VII so với thứ tự nhiên.",
+        "Thứ giai điệu cổ điển nâng bậc VI và VII khi đi lên.",
+        "Khi đi xuống, thứ giai điệu cổ điển thường trở về thứ tự nhiên.",
+        "Cần phân biệt quy ước cổ điển với một số hệ thống nhạc hiện đại sử dụng dạng melodic minor đi lên ở cả hai chiều.",
+        "Không được nhầm việc nâng bậc VI và VII với thay đổi âm chủ.",
+        "Cần kiểm tra chiều đi lên hoặc đi xuống trước khi áp dụng công thức."
+      ],
+      "examples": [
+        {
+          "name": "La thứ tự nhiên",
+          "notes": "La - Si - Đô - Rê - Mi - Fa - Sol - La",
+          "explanation": "Không có nốt nào được nâng so với cấu trúc cơ bản."
+        },
+        {
+          "name": "La thứ hòa thanh",
+          "notes": "La - Si - Đô - Rê - Mi - Fa - Sol thăng - La",
+          "explanation": "Sol được nâng thành Sol thăng."
+        },
+        {
+          "name": "La thứ giai điệu đi lên",
+          "notes": "La - Si - Đô - Rê - Mi - Fa thăng - Sol thăng - La",
+          "explanation": "Fa và Sol được nâng lên nửa cung."
+        },
+        {
+          "name": "La thứ giai điệu đi xuống",
+          "notes": "La - Sol - Fa - Mi - Rê - Đô - Si - La",
+          "explanation": "Các nốt trở về dạng La thứ tự nhiên."
+        }
+      ],
+      "application": [
+        "So sánh ba dạng gam thứ.",
+        "Xác định những nốt bị biến đổi trong một giai điệu thứ.",
+        "Phân tích vai trò của bậc VII trong hòa âm.",
+        "Luyện tập gam thứ theo chiều đi lên và đi xuống.",
+        "Giải thích sự xuất hiện của dấu hóa bất thường trong giọng thứ."
+      ],
+      "common_mistakes": [
+        "Nhầm thứ hòa thanh với thứ giai điệu.",
+        "Nâng cả bậc VI và VII trong thứ hòa thanh.",
+        "Chỉ nâng bậc VII trong thứ giai điệu đi lên.",
+        "Không phân biệt cách trình bày cổ điển và hiện đại.",
+        "Áp dụng sai công thức khi gam chuyển từ đi lên sang đi xuống.",
+        "Nhầm công thức gam với hóa biểu cố định của giọng."
+      ],
+      "related_terms": [
+        "gam_thu_tu_nhien",
+        "gam_thu_hoa_thanh",
+        "gam_thu_giai_dieu",
+        "bac_trong_gam",
+        "hoa_bieu"
+      ]
+    },
+    {
+      "id": "hoa_bieu_va_dau_hoa",
+      "name": "Mối quan hệ giữa hóa biểu và dấu hóa",
+      "aliases": [
+        "dấu hóa trong hóa biểu",
+        "dấu thăng và dấu giáng",
+        "accidentals",
+        "key signature and accidentals",
+        "dấu hóa bất thường",
+        "dấu bình",
+        "hiệu lực dấu hóa"
+      ],
+      "definition": "Hóa biểu là tập hợp các dấu thăng hoặc dấu giáng được ghi sau khóa nhạc ở đầu khuông nhạc. Dấu hóa là những ký hiệu làm thay đổi cao độ của nốt nhạc. Cần phân biệt dấu hóa thuộc hóa biểu với dấu hóa bất thường được ghi trực tiếp trước nốt nhạc trong quá trình bản nhạc diễn ra.",
+      "function": [
+        "Giải thích cách dấu thăng, dấu giáng và dấu bình làm thay đổi cao độ.",
+        "Giúp người đọc nhạc xác định đúng cao độ các nốt.",
+        "Phân biệt dấu hóa cố định trong hóa biểu và dấu hóa xuất hiện trong quá trình bản nhạc diễn ra.",
+        "Hỗ trợ xác định gam và giọng.",
+        "Giúp hiểu cách thay đổi cao độ trong gam thứ hòa thanh và thứ giai điệu."
+      ],
+      "structure": {
+        "sharp": {
+          "symbol": "♯",
+          "name": "Dấu thăng",
+          "function": "Nâng cao độ của nốt nhạc lên một nửa cung."
+        },
+        "flat": {
+          "symbol": "♭",
+          "name": "Dấu giáng",
+          "function": "Hạ cao độ của nốt nhạc xuống một nửa cung."
+        },
+        "natural": {
+          "symbol": "♮",
+          "name": "Dấu bình",
+          "function": "Hủy tác dụng của dấu thăng hoặc dấu giáng đang có hiệu lực đối với nốt được chỉ định, đưa nốt về cao độ tự nhiên."
+        },
+        "sharp_order": "Fa - Đô - Sol - Rê - La - Mi - Si",
+        "flat_order": "Si - Mi - La - Rê - Sol - Đô - Fa",
+        "types_of_accidentals": [
+          {
+            "type": "Dấu hóa thuộc hóa biểu",
+            "explanation": "Được ghi ở đầu khuông nhạc và áp dụng cho các nốt cùng tên ở mọi quãng tám theo quy tắc ký âm thông dụng."
+          },
+          {
+            "type": "Dấu hóa bất thường",
+            "explanation": "Được ghi trực tiếp trước nốt nhạc cần thay đổi cao độ, có hiệu lực trong phạm vi quy định của ô nhịp."
+          }
+        ]
+      },
+      "rules": [
+        "Hóa biểu được ghi sau khóa nhạc và trước chỉ số nhịp.",
+        "Dấu thăng trong hóa biểu được ghi theo thứ tự Fa, Đô, Sol, Rê, La, Mi, Si.",
+        "Dấu giáng trong hóa biểu được ghi theo thứ tự Si, Mi, La, Rê, Sol, Đô, Fa.",
+        "Dấu hóa trong hóa biểu áp dụng cho các nốt cùng tên ở mọi quãng tám trong khuông nhạc.",
+        "Dấu hóa bất thường được ghi ngay trước nốt nhạc cần thay đổi.",
+        "Theo quy tắc ký âm thông dụng, dấu hóa bất thường có hiệu lực đến hết ô nhịp đối với cùng tên nốt và cùng cao độ quãng tám, trừ khi có quy ước hoặc chỉ dẫn khác.",
+        "Dấu bình có thể hủy hiệu lực của dấu thăng hoặc dấu giáng đang áp dụng.",
+        "Dấu hóa bất thường không tự động làm thay đổi hóa biểu của toàn bộ bản nhạc.",
+        "Khi chuyển sang ô nhịp mới, hiệu lực của dấu hóa bất thường thường kết thúc và nốt trở lại theo hóa biểu, trừ khi có dấu hóa mới.",
+        "Khi xuất hiện hóa biểu mới do chuyển giọng, hệ thống dấu hóa cố định được điều chỉnh theo hóa biểu mới."
+      ],
+      "examples": [
+        {
+          "name": "Hóa biểu một dấu thăng",
+          "symbol": "Fa thăng",
+          "explanation": "Các nốt Fa trong bản nhạc được đọc thành Fa thăng, trừ khi có dấu hóa bất thường thay đổi."
+        },
+        {
+          "name": "Hóa biểu hai dấu giáng",
+          "symbol": "Si giáng và Mi giáng",
+          "explanation": "Các nốt Si và Mi được hạ xuống nửa cung theo hóa biểu."
+        },
+        {
+          "name": "Dấu bình",
+          "symbol": "♮",
+          "explanation": "Nếu hóa biểu có Fa thăng nhưng trước một nốt Fa xuất hiện dấu bình, nốt đó được đọc là Fa tự nhiên theo hiệu lực của dấu bình."
+        },
+        {
+          "name": "Dấu thăng bất thường",
+          "symbol": "G#",
+          "explanation": "Trong giọng La thứ tự nhiên, nếu xuất hiện Sol thăng trước một nốt Sol, nốt đó được nâng cao một nửa cung. Đây có thể là cách tạo bậc VII dẫn về La trong La thứ hòa thanh."
+        }
+      ],
+      "application": [
+        "Đọc chính xác cao độ các nốt trong bản nhạc.",
+        "Nhận biết các dấu hóa cố định.",
+        "Phân tích các nốt bị biến đổi bất thường.",
+        "Xác định sự thay đổi cao độ trong giai điệu.",
+        "Phân tích các dạng gam thứ và hiện tượng chuyển giọng."
+      ],
+      "common_mistakes": [
+        "Nhầm hóa biểu với dấu hóa bất thường.",
+        "Cho rằng dấu hóa bất thường làm thay đổi hóa biểu.",
+        "Nhầm chức năng của dấu thăng và dấu giáng.",
+        "Không sử dụng dấu bình khi cần hủy dấu hóa đang có hiệu lực.",
+        "Cho rằng dấu hóa bất thường luôn có hiệu lực sang mọi ô nhịp tiếp theo.",
+        "Nhầm dấu hóa bất thường với dấu hóa của một giọng mới."
+      ],
+      "related_terms": [
+        "hoa_bieu",
+        "gam_truong",
+        "gam_thu_tu_nhien",
+        "xac_dinh_gam_giong",
+        "dau_thang",
+        "dau_giang",
+        "dau_binh",
+        "chuyen_giong"
+      ]
+    },
+
+    {
+      "id": "dau_thang",
+      "name": "Dấu thăng",
+      "aliases": [
+        "dấu thăng là gì",
+        "nốt thăng là gì",
+        "ký hiệu dấu thăng",
+        "dấu thăng trong âm nhạc",
+        "nốt được nâng cao",
+        "sharp",
+        "sharp sign",
+        "sharp accidental"
+      ],
+      "definition": "Dấu thăng (♯) là ký hiệu âm nhạc dùng để nâng cao độ của nốt nhạc được chỉ định lên một nửa cung so với cao độ tự nhiên của nốt đó.",
+      "function": [
+        "Nâng cao độ của nốt nhạc lên một nửa cung.",
+        "Thay đổi cao độ của nốt nhạc theo yêu cầu của gam, giọng hoặc giai điệu.",
+        "Giúp hình thành cấu trúc các gam trưởng và gam thứ.",
+        "Tạo ra các nốt biến đổi cao độ trong quá trình tiến hành giai điệu và hòa âm.",
+        "Thể hiện hệ thống dấu hóa cố định hoặc dấu hóa bất thường trong bản nhạc."
+      ],
+      "structure": {
+        "symbol": "♯",
+        "name": "Dấu thăng",
+        "pitch_change": "Nâng cao độ lên một nửa cung.",
+        "notation_contexts": [
+          {
+            "type": "Dấu thăng thuộc hóa biểu",
+            "explanation": "Được ghi ở đầu khuông nhạc sau khóa nhạc, biểu thị những nốt cùng tên cần được nâng cao độ theo hóa biểu."
+          },
+          {
+            "type": "Dấu thăng bất thường",
+            "explanation": "Được ghi trực tiếp trước nốt nhạc cần nâng cao độ và có hiệu lực theo quy tắc của dấu hóa bất thường."
+          }
+        ],
+        "examples": [
+          {
+            "original_note": "Fa",
+            "altered_note": "Fa thăng",
+            "explanation": "Khi có dấu thăng, nốt Fa được nâng cao độ lên một nửa cung và trở thành Fa thăng."
+          },
+          {
+            "original_note": "Sol",
+            "altered_note": "Sol thăng",
+            "explanation": "Nốt Sol khi được thêm dấu thăng sẽ trở thành Sol thăng, cao hơn Sol tự nhiên một nửa cung."
+          },
+          {
+            "original_note": "Fa",
+            "altered_note": "Fa thăng trong giọng Sol trưởng",
+            "explanation": "Giọng Sol trưởng có một dấu thăng ở Fa trong hóa biểu. Các nốt Fa được đọc thành Fa thăng theo quy tắc của hóa biểu."
+          }
+        ]
+      },
+      "rules": [
+        "Dấu thăng có ký hiệu là ♯.",
+        "Dấu thăng làm cao độ của nốt nhạc được chỉ định tăng lên một nửa cung.",
+        "Dấu thăng có thể xuất hiện trong hóa biểu hoặc dưới dạng dấu hóa bất thường.",
+        "Dấu thăng trong hóa biểu được ghi theo thứ tự Fa - Đô - Sol - Rê - La - Mi - Si.",
+        "Dấu thăng bất thường được ghi trực tiếp trước nốt nhạc cần thay đổi cao độ.",
+        "Theo quy tắc ký âm thông dụng, dấu thăng bất thường có hiệu lực đến hết ô nhịp đối với cùng tên nốt và cùng cao độ quãng tám, trừ khi có chỉ dẫn khác.",
+        "Dấu thăng bất thường không tự động làm thay đổi hóa biểu của toàn bộ bản nhạc.",
+        "Dấu bình có thể hủy hiệu lực của dấu thăng đang áp dụng đối với nốt được chỉ định."
+      ],
+      "examples": [
+        {
+          "question": "Dấu thăng là gì?",
+          "answer": "Dấu thăng (♯) là ký hiệu âm nhạc dùng để nâng cao độ của nốt nhạc lên một nửa cung so với cao độ tự nhiên của nốt đó."
+        },
+        {
+          "question": "Dấu thăng có tác dụng gì?",
+          "answer": "Dấu thăng dùng để nâng cao độ của nốt nhạc được chỉ định lên một nửa cung."
+        },
+        {
+          "question": "Nốt Fa có dấu thăng được gọi là gì?",
+          "answer": "Nốt Fa khi có dấu thăng được gọi là Fa thăng."
+        },
+        {
+          "question": "Ký hiệu dấu thăng là gì?",
+          "answer": "Ký hiệu của dấu thăng là ♯."
+        }
+      ],
+      "application": [
+        "Xác định các nốt được nâng cao độ trong bản nhạc.",
+        "Đọc và thực hành các gam có dấu thăng.",
+        "Nhận biết hóa biểu thăng của các giọng.",
+        "Phân biệt dấu thăng thuộc hóa biểu với dấu thăng bất thường.",
+        "Phân tích sự thay đổi cao độ trong giai điệu và hòa âm."
+      ],
+      "common_mistakes": [
+        "Nhầm dấu thăng với dấu giáng.",
+        "Cho rằng dấu thăng làm nốt nhạc tăng lên một cung thay vì một nửa cung.",
+        "Nhầm dấu thăng trong hóa biểu với dấu thăng bất thường.",
+        "Cho rằng dấu thăng bất thường làm thay đổi hóa biểu của toàn bộ bản nhạc.",
+        "Không phân biệt dấu thăng với tên nốt đã được biến đổi cao độ."
+      ],
+      "related_terms": [
+        "dau_giang",
+        "dau_binh",
+        "hoa_bieu",
+        "hoa_bieu_va_dau_hoa",
+        "gam_truong",
+        "gam_thu_hoa_thanh"
+      ]
+    },
+    {
+      "id": "dau_giang",
+      "name": "Dấu giáng",
+      "aliases": [
+        "dấu giáng là gì",
+        "nốt giáng là gì",
+        "ký hiệu dấu giáng",
+        "dấu giáng trong âm nhạc",
+        "nốt được hạ thấp",
+        "flat",
+        "flat sign",
+        "flat accidental"
+      ],
+      "definition": "Dấu giáng (♭) là ký hiệu âm nhạc dùng để hạ thấp cao độ của nốt nhạc được chỉ định xuống một nửa cung so với cao độ tự nhiên của nốt đó.",
+      "function": [
+        "Hạ thấp cao độ của nốt nhạc xuống một nửa cung.",
+        "Thay đổi cao độ của nốt nhạc theo yêu cầu của gam, giọng hoặc giai điệu.",
+        "Giúp hình thành cấu trúc các gam trưởng và gam thứ.",
+        "Tạo ra các nốt biến đổi cao độ trong quá trình tiến hành giai điệu và hòa âm.",
+        "Thể hiện hệ thống dấu hóa cố định hoặc dấu hóa bất thường trong bản nhạc."
+      ],
+      "structure": {
+        "symbol": "♭",
+        "name": "Dấu giáng",
+        "pitch_change": "Hạ thấp cao độ xuống một nửa cung.",
+        "notation_contexts": [
+          {
+            "type": "Dấu giáng thuộc hóa biểu",
+            "explanation": "Được ghi ở đầu khuông nhạc sau khóa nhạc, biểu thị những nốt cùng tên cần được hạ thấp cao độ theo hóa biểu."
+          },
+          {
+            "type": "Dấu giáng bất thường",
+            "explanation": "Được ghi trực tiếp trước nốt nhạc cần hạ thấp cao độ và có hiệu lực theo quy tắc của dấu hóa bất thường."
+          }
+        ],
+        "examples": [
+          {
+            "original_note": "Si",
+            "altered_note": "Si giáng",
+            "explanation": "Khi có dấu giáng, nốt Si được hạ thấp cao độ xuống một nửa cung và trở thành Si giáng."
+          },
+          {
+            "original_note": "Mi",
+            "altered_note": "Mi giáng",
+            "explanation": "Nốt Mi khi được thêm dấu giáng sẽ trở thành Mi giáng, thấp hơn Mi tự nhiên một nửa cung."
+          },
+          {
+            "original_note": "Si",
+            "altered_note": "Si giáng trong giọng Fa trưởng",
+            "explanation": "Giọng Fa trưởng có một dấu giáng ở Si trong hóa biểu. Các nốt Si được đọc thành Si giáng theo quy tắc của hóa biểu."
+          }
+        ]
+      },
+      "rules": [
+        "Dấu giáng có ký hiệu là ♭.",
+        "Dấu giáng làm cao độ của nốt nhạc được chỉ định giảm xuống một nửa cung.",
+        "Dấu giáng có thể xuất hiện trong hóa biểu hoặc dưới dạng dấu hóa bất thường.",
+        "Dấu giáng trong hóa biểu được ghi theo thứ tự Si - Mi - La - Rê - Sol - Đô - Fa.",
+        "Dấu giáng bất thường được ghi trực tiếp trước nốt nhạc cần thay đổi cao độ.",
+        "Theo quy tắc ký âm thông dụng, dấu giáng bất thường có hiệu lực đến hết ô nhịp đối với cùng tên nốt và cùng cao độ quãng tám, trừ khi có chỉ dẫn khác.",
+        "Dấu giáng bất thường không tự động làm thay đổi hóa biểu của toàn bộ bản nhạc.",
+        "Dấu bình có thể hủy hiệu lực của dấu giáng đang áp dụng đối với nốt được chỉ định."
+      ],
+      "examples": [
+        {
+          "question": "Dấu giáng là gì?",
+          "answer": "Dấu giáng (♭) là ký hiệu âm nhạc dùng để hạ thấp cao độ của nốt nhạc xuống một nửa cung so với cao độ tự nhiên của nốt đó."
+        },
+        {
+          "question": "Dấu giáng có tác dụng gì?",
+          "answer": "Dấu giáng dùng để hạ thấp cao độ của nốt nhạc được chỉ định xuống một nửa cung."
+        },
+        {
+          "question": "Nốt Si có dấu giáng được gọi là gì?",
+          "answer": "Nốt Si khi có dấu giáng được gọi là Si giáng."
+        },
+        {
+          "question": "Ký hiệu dấu giáng là gì?",
+          "answer": "Ký hiệu của dấu giáng là ♭."
+        }
+      ],
+      "application": [
+        "Xác định các nốt được hạ thấp cao độ trong bản nhạc.",
+        "Đọc và thực hành các gam có dấu giáng.",
+        "Nhận biết hóa biểu giáng của các giọng.",
+        "Phân biệt dấu giáng thuộc hóa biểu với dấu giáng bất thường.",
+        "Phân tích sự thay đổi cao độ trong giai điệu và hòa âm."
+      ],
+      "common_mistakes": [
+        "Nhầm dấu giáng với dấu thăng.",
+        "Cho rằng dấu giáng làm nốt nhạc giảm xuống một cung thay vì một nửa cung.",
+        "Nhầm dấu giáng trong hóa biểu với dấu giáng bất thường.",
+        "Cho rằng dấu giáng bất thường làm thay đổi hóa biểu của toàn bộ bản nhạc.",
+        "Không phân biệt dấu giáng với tên nốt đã được biến đổi cao độ."
+      ],
+      "related_terms": [
+        "dau_thang",
+        "dau_binh",
+        "hoa_bieu",
+        "hoa_bieu_va_dau_hoa",
+        "gam_truong",
+        "gam_thu_tu_nhien"
+      ]
+    },
+    {
+      "id": "xac_dinh_giong_tu_hoa_bieu",
+      "name": "Xác định giọng trưởng và thứ từ hóa biểu",
+      "aliases": [
+        "xác định giọng bằng hóa biểu",
+        "số dấu thăng xác định giọng",
+        "số dấu giáng xác định giọng",
+        "key signature chart",
+        "nhận biết giọng từ hóa biểu",
+        "bảng hóa biểu",
+        "bảng xác định giọng"
+      ],
+      "definition": "Xác định giọng từ hóa biểu là cách tìm những giọng trưởng và giọng thứ có khả năng tương ứng với số lượng dấu thăng hoặc dấu giáng được ghi ở đầu khuông nhạc. Trong hệ thống giọng trưởng và thứ thông dụng, mỗi hóa biểu tương ứng với một cặp giọng song song gồm một giọng trưởng và một giọng thứ.",
+      "function": [
+        "Giúp xác định nhanh các giọng có thể có của bản nhạc.",
+        "Hỗ trợ đọc và phân tích hóa biểu.",
+        "Giúp tìm giọng thứ song song của một giọng trưởng.",
+        "Là bước đầu trong quá trình xác định giọng.",
+        "Hỗ trợ kiểm tra số lượng dấu hóa khi xây dựng gam."
+      ],
+      "structure": {
+        "sharp_keys": [
+          {
+            "count": 0,
+            "major": "Đô trưởng",
+            "minor": "La thứ",
+            "sharps": "Không có dấu thăng."
+          },
+          {
+            "count": 1,
+            "major": "Sol trưởng",
+            "minor": "Mi thứ",
+            "sharps": "Fa thăng."
+          },
+          {
+            "count": 2,
+            "major": "Rê trưởng",
+            "minor": "Si thứ",
+            "sharps": "Fa thăng, Đô thăng."
+          },
+          {
+            "count": 3,
+            "major": "La trưởng",
+            "minor": "Fa thăng thứ",
+            "sharps": "Fa thăng, Đô thăng, Sol thăng."
+          },
+          {
+            "count": 4,
+            "major": "Mi trưởng",
+            "minor": "Đô thăng thứ",
+            "sharps": "Fa thăng, Đô thăng, Sol thăng, Rê thăng."
+          },
+          {
+            "count": 5,
+            "major": "Si trưởng",
+            "minor": "Sol thăng thứ",
+            "sharps": "Fa thăng, Đô thăng, Sol thăng, Rê thăng, La thăng."
+          },
+          {
+            "count": 6,
+            "major": "Fa thăng trưởng",
+            "minor": "Rê thăng thứ",
+            "sharps": "Fa thăng, Đô thăng, Sol thăng, Rê thăng, La thăng, Mi thăng."
+          },
+          {
+            "count": 7,
+            "major": "Đô thăng trưởng",
+            "minor": "La thăng thứ",
+            "sharps": "Fa thăng, Đô thăng, Sol thăng, Rê thăng, La thăng, Mi thăng, Si thăng."
+          }
+        ],
+        "flat_keys": [
+          {
+            "count": 0,
+            "major": "Đô trưởng",
+            "minor": "La thứ",
+            "flats": "Không có dấu giáng."
+          },
+          {
+            "count": 1,
+            "major": "Fa trưởng",
+            "minor": "Rê thứ",
+            "flats": "Si giáng."
+          },
+          {
+            "count": 2,
+            "major": "Si giáng trưởng",
+            "minor": "Sol thứ",
+            "flats": "Si giáng, Mi giáng."
+          },
+          {
+            "count": 3,
+            "major": "Mi giáng trưởng",
+            "minor": "Đô thứ",
+            "flats": "Si giáng, Mi giáng, La giáng."
+          },
+          {
+            "count": 4,
+            "major": "La giáng trưởng",
+            "minor": "Fa thứ",
+            "flats": "Si giáng, Mi giáng, La giáng, Rê giáng."
+          },
+          {
+            "count": 5,
+            "major": "Rê giáng trưởng",
+            "minor": "Si giáng thứ",
+            "flats": "Si giáng, Mi giáng, La giáng, Rê giáng, Sol giáng."
+          },
+          {
+            "count": 6,
+            "major": "Sol giáng trưởng",
+            "minor": "Mi giáng thứ",
+            "flats": "Si giáng, Mi giáng, La giáng, Rê giáng, Sol giáng, Đô giáng."
+          },
+          {
+            "count": 7,
+            "major": "Đô giáng trưởng",
+            "minor": "La giáng thứ",
+            "flats": "Si giáng, Mi giáng, La giáng, Rê giáng, Sol giáng, Đô giáng, Fa giáng."
+          }
+        ],
+        "quick_identification": {
+          "sharp_rule": "Với hóa biểu có dấu thăng, nốt thăng cuối cùng thường cao hơn âm chủ của giọng trưởng một nửa cung. Ví dụ: Fa thăng là dấu thăng cuối cùng trong hóa biểu một dấu thăng, âm chủ giọng trưởng là Sol.",
+          "flat_rule": "Với hóa biểu có từ hai dấu giáng trở lên, dấu giáng đứng trước dấu giáng cuối cùng thường chính là tên âm chủ của giọng trưởng. Ví dụ: hóa biểu Si giáng, Mi giáng có âm chủ giọng trưởng là Si giáng.",
+          "exception": "Với hóa biểu không có dấu hóa, hai khả năng thông dụng là Đô trưởng và La thứ. Với một dấu giáng, giọng trưởng là Fa trưởng và giọng thứ song song là Rê thứ."
+        }
+      },
+      "rules": [
+        "Trước tiên phải đếm chính xác số dấu thăng hoặc dấu giáng trong hóa biểu.",
+        "Một hóa biểu có thể tương ứng với hai giọng song song.",
+        "Để phân biệt trưởng và thứ, cần tìm âm chủ thông qua giai điệu, hợp âm và điểm kết thúc.",
+        "Với hóa biểu có dấu thăng, nốt thăng cuối cùng thường cao hơn âm chủ của giọng trưởng một nửa cung.",
+        "Với hóa biểu có từ hai dấu giáng trở lên, dấu giáng đứng trước dấu giáng cuối cùng thường là tên âm chủ của giọng trưởng.",
+        "Mẹo xác định nhanh chỉ giúp tìm giọng trưởng có khả năng phù hợp; vẫn cần xác định giọng thứ song song.",
+        "Các mẹo xác định nhanh áp dụng cho hệ thống hóa biểu trưởng và thứ thông dụng.",
+        "Cần kiểm tra lại bằng giai điệu, hợp âm và trung tâm âm nhạc của bản nhạc."
+      ],
+      "examples": [
+        {
+          "name": "Hai dấu thăng",
+          "key_signature": "Fa thăng và Đô thăng",
+          "possible_keys": [
+            "Rê trưởng",
+            "Si thứ"
+          ],
+          "explanation": "Hóa biểu có hai dấu thăng. Dấu thăng cuối cùng là Đô thăng, cao hơn âm chủ Rê một nửa cung. Giọng trưởng có khả năng là Rê trưởng; giọng thứ song song là Si thứ."
+        },
+        {
+          "name": "Ba dấu giáng",
+          "key_signature": "Si giáng, Mi giáng và La giáng",
+          "possible_keys": [
+            "Mi giáng trưởng",
+            "Đô thứ"
+          ],
+          "explanation": "Dấu giáng đứng trước dấu giáng cuối cùng là Mi giáng, tương ứng với âm chủ của Mi giáng trưởng."
+        },
+        {
+          "name": "Một dấu thăng",
+          "key_signature": "Fa thăng",
+          "possible_keys": [
+            "Sol trưởng",
+            "Mi thứ"
+          ],
+          "explanation": "Fa thăng là dấu thăng cuối cùng, cao hơn Sol một nửa cung. Hai giọng có thể có là Sol trưởng và Mi thứ."
+        },
+        {
+          "name": "Một dấu giáng",
+          "key_signature": "Si giáng",
+          "possible_keys": [
+            "Fa trưởng",
+            "Rê thứ"
+          ],
+          "explanation": "Đây là trường hợp đặc biệt khi chỉ có một dấu giáng. Hai giọng tương ứng là Fa trưởng và Rê thứ."
+        }
+      ],
+      "application": [
+        "Tra cứu nhanh giọng từ hóa biểu.",
+        "Phân tích bản nhạc có dấu thăng hoặc dấu giáng.",
+        "Tìm giọng song song tương ứng.",
+        "Hỗ trợ xác định giọng trước khi phân tích hòa âm.",
+        "Kiểm tra tính chính xác của hóa biểu khi xây dựng gam."
+      ],
+      "common_mistakes": [
+        "Chỉ đếm dấu hóa mà kết luận ngay giọng.",
+        "Nhầm giọng trưởng với giọng thứ song song.",
+        "Nhầm thứ tự dấu thăng và dấu giáng.",
+        "Không kiểm tra âm chủ trong giai điệu và hòa âm.",
+        "Áp dụng sai mẹo dấu giáng áp chót khi hóa biểu chỉ có một dấu giáng.",
+        "Không phân biệt tên âm chủ với tên dấu hóa cuối cùng."
+      ],
+      "related_terms": [
+        "hoa_bieu",
+        "giong_song_song",
+        "giong_cung_ten",
+        "vong_quang_nam",
+        "xac_dinh_gam_giong"
+      ]
+    },
+    {
+      "id": "bac_am_va_chuc_nang",
+      "name": "Chức năng các bậc trong gam",
+      "aliases": [
+        "chức năng bậc âm",
+        "chủ âm",
+        "át âm",
+        "hạ át âm",
+        "âm dẫn",
+        "tonic dominant subdominant",
+        "scale degree functions",
+        "vai trò các bậc trong gam"
+      ],
+      "definition": "Mỗi bậc trong gam có vị trí và vai trò riêng đối với âm chủ. Một số bậc tạo cảm giác ổn định, một số bậc tạo cảm giác căng thẳng hoặc có xu hướng chuyển động về bậc khác. Trong hòa âm điệu tính, các bậc I, IV và V có vai trò đặc biệt quan trọng vì chúng tạo nên ba nhóm chức năng chính: chủ, hạ át và át.",
+      "function": [
+        "Giải thích vai trò của từng âm trong hệ thống giọng.",
+        "Giúp người học hiểu vì sao một số âm tạo cảm giác kết thúc hoặc cần được giải quyết.",
+        "Làm cơ sở để hiểu chức năng của hợp âm chủ, hợp âm hạ át và hợp âm át.",
+        "Hỗ trợ phân tích giai điệu và tiến hành hòa âm.",
+        "Giúp xác định xu hướng chuyển động của các bậc âm.",
+        "Hỗ trợ phân biệt chức năng giai điệu với chức năng hòa âm."
+      ],
+      "structure": [
+        {
+          "degree": "I",
+          "name": "Chủ âm",
+          "english": "Tonic",
+          "function": "Là trung tâm của giọng, tạo cảm giác ổn định và thường là điểm kết thúc quan trọng."
+        },
+        {
+          "degree": "II",
+          "name": "Thượng chủ âm",
+          "english": "Supertonic",
+          "function": "Có thể tham gia tạo chuyển động hướng về các bậc khác, thường xuất hiện trong nhóm chức năng tiền át."
+        },
+        {
+          "degree": "III",
+          "name": "Trung âm",
+          "english": "Mediant",
+          "function": "Góp phần thể hiện tính chất trưởng hoặc thứ của giọng và có thể tham gia mở rộng chức năng chủ."
+        },
+        {
+          "degree": "IV",
+          "name": "Hạ át âm",
+          "english": "Subdominant",
+          "function": "Có quan hệ chức năng với chủ âm và át âm, thường tạo chuyển động rời khỏi trạng thái ổn định của chủ âm."
+        },
+        {
+          "degree": "V",
+          "name": "Át âm",
+          "english": "Dominant",
+          "function": "Tạo sức căng hòa âm và thường hướng về hợp âm chủ."
+        },
+        {
+          "degree": "VI",
+          "name": "Thượng át âm",
+          "english": "Submediant",
+          "function": "Có thể tham gia thay thế hoặc mở rộng chức năng chủ trong một số tiến hành hòa âm."
+        },
+        {
+          "degree": "VII",
+          "name": "Bậc VII",
+          "english": "Leading tone or subtonic",
+          "function": "Trong gam trưởng và gam thứ hòa thanh, bậc VII cách chủ âm tiếp theo nửa cung và thường có xu hướng đi lên chủ âm. Trong gam thứ tự nhiên, bậc VII cách chủ âm tiếp theo một cung và thường được gọi là âm dưới chủ."
+        }
+      ],
+      "rules": [
+        "Bậc I luôn là chủ âm của gam.",
+        "Bậc IV thường được gọi là hạ át âm và bậc V là át âm.",
+        "Trong giọng trưởng, bậc VII cách chủ âm tiếp theo nửa cung.",
+        "Trong gam thứ tự nhiên, bậc VII cách chủ âm tiếp theo một cung.",
+        "Trong gam thứ hòa thanh, bậc VII được nâng lên để tạo khoảng cách nửa cung với chủ âm.",
+        "Chức năng thực tế của một bậc còn phụ thuộc vào giai điệu, hợp âm và ngữ cảnh âm nhạc.",
+        "Cần phân biệt tên gọi bậc âm với chức năng của hợp âm được xây dựng trên bậc đó.",
+        "Các bậc I, IV và V thường được xem là những bậc quan trọng trong hòa âm điệu tính."
+      ],
+      "examples": [
+        {
+          "name": "Các bậc trong Đô trưởng",
+          "notes": "I: Đô; II: Rê; III: Mi; IV: Fa; V: Sol; VI: La; VII: Si",
+          "explanation": "Đô là chủ âm, Fa là hạ át âm, Sol là át âm và Si là âm dẫn."
+        },
+        {
+          "name": "Các bậc trong La thứ tự nhiên",
+          "notes": "I: La; II: Si; III: Đô; IV: Rê; V: Mi; VI: Fa; VII: Sol",
+          "explanation": "Sol cách La tiếp theo một cung nên không có sức dẫn mạnh như Sol thăng trong La thứ hòa thanh."
+        },
+        {
+          "name": "Các bậc trong La thứ hòa thanh",
+          "notes": "I: La; II: Si; III: Đô; IV: Rê; V: Mi; VI: Fa; VII: Sol thăng",
+          "explanation": "Sol thăng cách La tiếp theo nửa cung và có xu hướng dẫn về La."
+        }
+      ],
+      "application": [
+        "Xác định chủ âm và các bậc quan trọng trong gam.",
+        "Phân tích xu hướng chuyển động của giai điệu.",
+        "Giải thích chức năng của các hợp âm được xây dựng trên từng bậc.",
+        "Phân tích cảm giác ổn định và căng thẳng trong bản nhạc.",
+        "Nhận biết vai trò của bậc VII trong giọng trưởng và giọng thứ."
+      ],
+      "common_mistakes": [
+        "Nhầm tên bậc với tên nốt cố định.",
+        "Cho rằng bậc VII của mọi gam thứ đều cách chủ âm nửa cung.",
+        "Cho rằng các bậc luôn có một hướng chuyển động duy nhất.",
+        "Nhầm chức năng của bậc âm với chức năng của hợp âm xây dựng trên bậc đó.",
+        "Cho rằng chỉ có bậc I, IV và V mới có vai trò trong âm nhạc."
+      ],
+      "related_terms": [
+        "bac_trong_gam",
+        "gam_truong",
+        "gam_thu_tu_nhien",
+        "gam_thu_hoa_thanh",
+        "chuc_nang_hoa_am",
+        "hop_am_ba"
+      ]
+    },
+    {
+      "id": "chuyen_giong",
+      "name": "Chuyển giọng",
+      "aliases": [
+        "đổi giọng",
+        "modulation",
+        "chuyển điệu",
+        "chuyển từ giọng này sang giọng khác",
+        "nhận biết chuyển giọng",
+        "đổi âm chủ",
+        "chuyển giọng trong âm nhạc"
+      ],
+      "definition": "Chuyển giọng là quá trình thay đổi trung tâm âm nhạc từ một giọng ban đầu sang một giọng mới trong quá trình diễn tiến của tác phẩm. Khi chuyển giọng, các mối quan hệ giữa chủ âm, át âm và những bậc khác được tổ chức lại quanh âm chủ mới. Chuyển giọng có thể diễn ra trong thời gian ngắn hoặc được xác lập ổn định trong một đoạn nhạc dài hơn.",
+      "function": [
+        "Tạo sự thay đổi về màu sắc và cảm xúc âm nhạc.",
+        "Giúp tác phẩm phát triển về mặt giai điệu và hòa âm.",
+        "Tạo sự tương phản giữa các đoạn nhạc.",
+        "Mở rộng phạm vi biểu đạt của tác phẩm.",
+        "Tạo liên kết giữa các phần khác nhau của bản nhạc.",
+        "Giúp tác phẩm tránh sự đơn điệu khi duy trì một giọng trong thời gian dài."
+      ],
+      "structure": {
+        "types": [
+          {
+            "name": "Chuyển đến giọng gần",
+            "description": "Chuyển sang giọng có quan hệ gần gũi với giọng ban đầu, thường có nhiều âm chung hoặc hóa biểu gần nhau."
+          },
+          {
+            "name": "Chuyển đến giọng xa",
+            "description": "Chuyển sang giọng có quan hệ xa hơn, thường tạo sự thay đổi rõ rệt về hệ thống cao độ và màu sắc hòa âm."
+          },
+          {
+            "name": "Chuyển giọng tạm thời",
+            "description": "Một đoạn nhạc tạm thời hướng đến trung tâm âm thanh khác nhưng chưa nhất thiết hình thành một giọng mới ổn định trong thời gian dài."
+          },
+          {
+            "name": "Chuyển giọng ổn định",
+            "description": "Giọng mới được xác lập rõ ràng thông qua giai điệu, hòa âm và sự xuất hiện của trung tâm âm mới trong một khoảng thời gian đáng kể."
+          }
+        ],
+        "methods": [
+          "Sử dụng hợp âm chung giữa hai giọng làm cầu nối.",
+          "Sử dụng hợp âm át của giọng mới để hướng đến chủ âm mới.",
+          "Sử dụng dấu hóa mới để thể hiện sự thay đổi cao độ.",
+          "Sử dụng giai điệu và tiến hành hòa âm để củng cố trung tâm âm mới.",
+          "Sử dụng một đoạn nhạc có chức năng chuyển tiếp để dẫn từ giọng cũ sang giọng mới."
+        ],
+        "identification_signs": [
+          "Xuất hiện các dấu hóa mới phù hợp với giọng khác.",
+          "Giai điệu bắt đầu tập trung quanh một âm chủ mới.",
+          "Hợp âm át của giọng mới xuất hiện và hướng về hợp âm chủ mới.",
+          "Cách kết thúc câu nhạc hoặc đoạn nhạc cho thấy một trung tâm âm mới.",
+          "Các dấu hiệu về giai điệu và hòa âm cùng củng cố sự thay đổi giọng."
+        ]
+      },
+      "rules": [
+        "Một dấu hóa bất thường đơn lẻ chưa đủ để kết luận bản nhạc đã chuyển giọng.",
+        "Cần quan sát sự xuất hiện và duy trì của các dấu hóa mới.",
+        "Cần xác định xem giai điệu và hòa âm có bắt đầu xoay quanh một âm chủ mới hay không.",
+        "Hợp âm át và hợp âm chủ của giọng mới thường giúp củng cố cảm giác chuyển giọng.",
+        "Cần phân biệt chuyển giọng với hiện tượng sử dụng nốt ngoài gam hoặc vay mượn hợp âm.",
+        "Chuyển giọng tạm thời có thể xuất hiện trong một đoạn ngắn mà không làm thay đổi giọng chính của toàn bộ tác phẩm.",
+        "Chuyển giọng ổn định thường có nhiều dấu hiệu xác nhận hơn về giai điệu, hòa âm và âm chủ.",
+        "Khi chuyển giọng, hóa biểu mới có thể được ghi để thể hiện hệ thống dấu hóa mới, nhưng không phải mọi trường hợp chuyển giọng đều bắt buộc phải ghi hóa biểu mới ngay lập tức."
+      ],
+      "examples": [
+        {
+          "name": "Từ Đô trưởng sang Sol trưởng",
+          "starting_key": "Đô trưởng",
+          "new_key": "Sol trưởng",
+          "explanation": "Hai giọng có nhiều nốt chung. Hợp âm Rê trưởng hoặc Rê bảy có thể đóng vai trò hợp âm át của Sol trưởng, tạo xu hướng chuyển về hợp âm Sol trưởng."
+        },
+        {
+          "name": "Từ Đô trưởng sang La thứ",
+          "starting_key": "Đô trưởng",
+          "new_key": "La thứ",
+          "explanation": "Đô trưởng và La thứ là hai giọng song song. Dù có cùng hóa biểu, tác phẩm có thể chuyển trung tâm âm nhạc từ Đô sang La."
+        },
+        {
+          "name": "Dấu hóa bất thường không nhất thiết là chuyển giọng",
+          "starting_key": "Đô trưởng",
+          "new_key": "Chưa xác định",
+          "explanation": "Nếu một nốt Fa thăng chỉ xuất hiện một lần trong giai điệu Đô trưởng, điều đó chưa đủ để kết luận tác phẩm đã chuyển sang Sol trưởng. Cần xem xét thêm giai điệu và hòa âm."
+        }
+      ],
+      "application": [
+        "Nhận biết sự thay đổi giọng trong một tác phẩm.",
+        "Phân tích mối quan hệ giữa các phần của bản nhạc.",
+        "Tìm hiểu vai trò của hợp âm chung và hợp âm át trong chuyển giọng.",
+        "Giải thích sự thay đổi màu sắc hòa âm.",
+        "Phân biệt chuyển giọng tạm thời với chuyển giọng ổn định."
+      ],
+      "common_mistakes": [
+        "Nhầm một dấu hóa bất thường với chuyển giọng.",
+        "Cho rằng thay đổi một hợp âm đồng nghĩa với chuyển giọng.",
+        "Chỉ nhìn hóa biểu mà không phân tích âm chủ mới.",
+        "Không phân biệt chuyển giọng ổn định với chuyển giọng tạm thời.",
+        "Cho rằng chuyển giọng luôn phải có hóa biểu mới ngay lập tức.",
+        "Không phân tích quan hệ giữa hợp âm át và hợp âm chủ của giọng mới."
+      ],
+      "related_terms": [
+        "giong_khai_niem",
+        "hoa_bieu",
+        "giong_song_song",
+        "giong_cung_ten",
+        "vong_quang_nam",
+        "chuc_nang_hoa_am",
+        "xac_dinh_gam_giong"
+      ]
+    }
+  ]
+}

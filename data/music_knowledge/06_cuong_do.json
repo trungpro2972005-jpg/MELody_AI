@@ -1,0 +1,424 @@
+
+{
+  "category_id": "cuong_do",
+  "category_name": "Cường độ",
+  "description": "Kiến thức nhạc lý cơ bản về cường độ âm thanh, các mức độ mạnh nhẹ, hệ thống ký hiệu cường độ và cách đọc, thể hiện ký hiệu cường độ trong bản nhạc.",
+  "version": "1.0",
+  "language": "vi",
+  "knowledge_units": [
+    {
+      "id": "cuong_do_khai_niem",
+      "name": "Khái niệm cường độ âm thanh trong âm nhạc",
+      "aliases": [
+        "cường độ âm thanh",
+        "cường độ trong âm nhạc",
+        "độ mạnh yếu của âm thanh",
+        "dynamics",
+        "musical dynamics"
+      ],
+      "definition": "Cường độ âm thanh trong âm nhạc là mức độ mạnh hoặc nhẹ của âm thanh khi được phát ra. Cường độ là một trong những yếu tố biểu hiện quan trọng của âm nhạc, góp phần tạo nên sắc thái, cảm xúc và sự tương phản trong quá trình trình diễn tác phẩm. Trong bản nhạc, cường độ thường được biểu thị bằng các ký hiệu chữ cái có nguồn gốc từ tiếng Ý như p, f, pp, ff, mp và mf.",
+      "function": [
+        "Thể hiện sắc thái và cảm xúc của tác phẩm âm nhạc.",
+        "Tạo sự tương phản giữa những đoạn nhạc mạnh và nhẹ.",
+        "Giúp người biểu diễn xác định mức độ mạnh nhẹ cần thể hiện.",
+        "Góp phần làm nổi bật giai điệu, chủ đề và những đoạn nhạc quan trọng.",
+        "Tạo sự đa dạng và sinh động cho quá trình biểu diễn."
+      ],
+      "structure": {
+        "main_characteristic": "Mức độ mạnh hoặc nhẹ của âm thanh.",
+        "notation": "Thường được biểu thị bằng các chữ viết tắt có nguồn gốc từ tiếng Ý.",
+        "relative_nature": "Các ký hiệu cường độ mang tính tương đối, không quy định một mức âm lượng tuyệt đối áp dụng cho mọi nhạc cụ và hoàn cảnh biểu diễn.",
+        "examples": [
+          {
+            "situation": "Một đoạn nhạc được yêu cầu thể hiện nhẹ nhàng.",
+            "meaning": "Người biểu diễn cần điều chỉnh âm lượng nhỏ và mềm mại hơn."
+          },
+          {
+            "situation": "Một đoạn nhạc được yêu cầu thể hiện mạnh mẽ.",
+            "meaning": "Người biểu diễn cần tạo âm thanh có cường độ lớn và rõ nét hơn."
+          }
+        ]
+      },
+      "rules": [
+        "Cường độ cho biết âm thanh cần được thể hiện mạnh hay nhẹ, không cho biết nốt nhạc cao hay thấp.",
+        "Cường độ khác với cao độ: cao độ biểu thị độ cao thấp của âm thanh, còn cường độ biểu thị mức độ mạnh nhẹ.",
+        "Cường độ khác với trường độ: trường độ biểu thị độ dài ngắn của âm thanh.",
+        "Cường độ khác với âm sắc: âm sắc giúp phân biệt màu sắc âm thanh giữa các nhạc cụ hoặc giọng hát.",
+        "Ký hiệu cường độ cần được thể hiện phù hợp với yêu cầu của bản nhạc và đặc điểm của nhạc cụ.",
+        "Không thể quy đổi các ký hiệu như p hoặc f thành một giá trị decibel cố định cho mọi trường hợp."
+      ],
+      "examples": [
+        {
+          "question": "Cường độ âm thanh trong âm nhạc là gì?",
+          "answer": "Là mức độ mạnh hoặc nhẹ của âm thanh khi được phát ra."
+        },
+        {
+          "question": "Cường độ có quyết định nốt nhạc cao hay thấp không?",
+          "answer": "Không. Cao độ quyết định âm thanh cao hay thấp, còn cường độ quyết định âm thanh mạnh hay nhẹ."
+        },
+        {
+          "question": "Tại sao cường độ lại quan trọng trong âm nhạc?",
+          "answer": "Vì cường độ giúp thể hiện cảm xúc, tạo sự tương phản và làm cho bản nhạc trở nên sinh động hơn."
+        }
+      ],
+      "application": [
+        "Khi đọc bản nhạc, người học cần chú ý các ký hiệu cường độ để biết đoạn nhạc cần thể hiện mạnh hay nhẹ.",
+        "Khi hát, người học có thể điều chỉnh âm lượng giọng hát theo yêu cầu của tác phẩm.",
+        "Khi chơi nhạc cụ, người biểu diễn cần điều chỉnh lực tác động phù hợp để tạo ra mức cường độ mong muốn."
+      ],
+      "common_mistakes": [
+        "Nhầm lẫn cường độ với cao độ.",
+        "Cho rằng ký hiệu cường độ quy định một mức âm lượng chính xác giống nhau trong mọi trường hợp.",
+        "Không chú ý đến ký hiệu cường độ khi đọc và biểu diễn bản nhạc.",
+        "Cho rằng âm thanh mạnh luôn đồng nghĩa với biểu diễn hay hơn âm thanh nhẹ."
+      ],
+      "related_terms": [
+        "cuong_do_manh_nhe",
+        "he_thong_ky_hieu_cuong_do",
+        "doc_va_the_hien_cuong_do"
+      ]
+    },
+    {
+      "id": "cuong_do_manh_nhe",
+      "name": "Cường độ mạnh và nhẹ",
+      "aliases": [
+        "âm thanh mạnh",
+        "âm thanh nhẹ",
+        "mạnh nhẹ trong âm nhạc",
+        "độ mạnh yếu",
+        "loud and soft",
+        "loudness"
+      ],
+      "definition": "Cường độ mạnh và nhẹ là hai trạng thái cơ bản của cường độ âm thanh trong âm nhạc. Âm thanh mạnh có mức cường độ lớn hơn, trong khi âm thanh nhẹ có mức cường độ nhỏ hơn. Sự thay đổi giữa hai trạng thái này giúp tạo nên sắc thái, cảm xúc và sự tương phản trong tác phẩm.",
+      "function": [
+        "Âm thanh mạnh giúp thể hiện sự mạnh mẽ, sôi nổi, quyết liệt hoặc nhấn mạnh một ý nhạc.",
+        "Âm thanh nhẹ giúp thể hiện sự êm dịu, nhẹ nhàng, mềm mại hoặc sâu lắng.",
+        "Sự kết hợp giữa âm thanh mạnh và nhẹ giúp tạo nên sự tương phản và làm rõ cấu trúc biểu cảm của tác phẩm.",
+        "Giúp người biểu diễn truyền tải ý đồ nghệ thuật của người sáng tác."
+      ],
+      "structure": {
+        "am_thanh_nhe": {
+          "definition": "Âm thanh có cường độ nhỏ, thường tạo cảm giác nhẹ nhàng, êm dịu.",
+          "characteristics": [
+            "Âm lượng được thể hiện nhỏ hơn so với mức mạnh.",
+            "Cách biểu diễn thường cần sự kiểm soát và mềm mại.",
+            "Có thể tạo cảm giác yên tĩnh, dịu dàng hoặc sâu lắng."
+          ],
+          "example": "Một đoạn nhạc ru nhẹ nhàng thường sử dụng cách thể hiện âm thanh nhỏ và mềm mại."
+        },
+        "am_thanh_manh": {
+          "definition": "Âm thanh có cường độ lớn, thường tạo cảm giác nổi bật, mạnh mẽ.",
+          "characteristics": [
+            "Âm lượng được thể hiện lớn hơn so với mức nhẹ.",
+            "Cần kiểm soát lực phát âm hoặc lực tác động lên nhạc cụ.",
+            "Có thể tạo cảm giác sôi nổi, hào hùng hoặc quyết liệt."
+          ],
+          "example": "Một đoạn nhạc cao trào thường có thể sử dụng cách thể hiện âm thanh mạnh mẽ."
+        },
+        "comparison": [
+          {
+            "criterion": "Mức độ âm thanh",
+            "am_thanh_nhe": "Nhỏ hơn.",
+            "am_thanh_manh": "Lớn hơn."
+          },
+          {
+            "criterion": "Sắc thái thường gặp",
+            "am_thanh_nhe": "Êm dịu, nhẹ nhàng, sâu lắng.",
+            "am_thanh_manh": "Mạnh mẽ, sôi nổi, nổi bật."
+          },
+          {
+            "criterion": "Cách thể hiện",
+            "am_thanh_nhe": "Điều chỉnh để âm thanh phát ra nhẹ và mềm mại.",
+            "am_thanh_manh": "Điều chỉnh để âm thanh phát ra rõ và có cường độ lớn hơn."
+          }
+        ]
+      },
+      "rules": [
+        "Âm thanh mạnh và nhẹ được xác định dựa trên mức cường độ tương đối trong ngữ cảnh âm nhạc.",
+        "Âm thanh mạnh không nhất thiết phải thể hiện bằng cách gồng sức hoặc tạo âm thanh chói gắt.",
+        "Âm thanh nhẹ vẫn cần rõ ràng, ổn định và có kiểm soát.",
+        "Người biểu diễn cần chú ý đến sắc thái chung của tác phẩm, không chỉ tập trung vào việc tạo ra âm thanh lớn hoặc nhỏ.",
+        "Sự tương phản giữa mạnh và nhẹ cần phù hợp với nội dung và ý đồ biểu cảm của bản nhạc."
+      ],
+      "examples": [
+        {
+          "question": "Âm thanh mạnh và âm thanh nhẹ khác nhau như thế nào?",
+          "answer": "Âm thanh mạnh có cường độ lớn hơn, còn âm thanh nhẹ có cường độ nhỏ hơn."
+        },
+        {
+          "question": "Âm thanh nhẹ thường tạo cảm giác gì?",
+          "answer": "Thường tạo cảm giác êm dịu, nhẹ nhàng hoặc sâu lắng."
+        },
+        {
+          "question": "Âm thanh mạnh thường được sử dụng trong trường hợp nào?",
+          "answer": "Có thể được sử dụng ở những đoạn nhạc sôi nổi, cao trào hoặc cần nhấn mạnh."
+        },
+        {
+          "question": "Tại sao cần kết hợp âm thanh mạnh và nhẹ?",
+          "answer": "Để tạo sự tương phản, làm nổi bật sắc thái và tăng tính biểu cảm cho tác phẩm."
+        }
+      ],
+      "application": [
+        "Luyện hát một câu nhạc ở mức nhẹ và sau đó thể hiện ở mức mạnh để cảm nhận sự khác biệt.",
+        "Nghe một bản nhạc và nhận biết những đoạn có cường độ mạnh hoặc nhẹ.",
+        "Thực hành điều chỉnh lực khi chơi nhạc cụ để tạo ra âm thanh mạnh nhẹ theo yêu cầu."
+      ],
+      "common_mistakes": [
+        "Đồng nhất âm thanh mạnh với âm thanh bị gào hoặc chói.",
+        "Khi hát nhẹ thường làm âm thanh thiếu rõ ràng và không ổn định.",
+        "Không tạo được sự khác biệt giữa những đoạn nhạc có yêu cầu mạnh và nhẹ.",
+        "Chỉ chú ý đến âm lượng mà quên mất sắc thái biểu cảm."
+      ],
+      "related_terms": [
+        "cuong_do_khai_niem",
+        "he_thong_ky_hieu_cuong_do",
+        "doc_va_the_hien_cuong_do"
+      ]
+    },
+    {
+      "id": "he_thong_ky_hieu_cuong_do",
+      "name": "Hệ thống ký hiệu cường độ cơ bản",
+      "aliases": [
+        "ký hiệu cường độ",
+        "ký hiệu mạnh nhẹ",
+        "các ký hiệu cường độ trong âm nhạc",
+        "p f pp ff mp mf",
+        "dynamic markings"
+      ],
+      "definition": "Trong bản nhạc, cường độ thường được biểu thị bằng các chữ cái viết tắt có nguồn gốc từ tiếng Ý. Những ký hiệu này hướng dẫn người biểu diễn thể hiện âm thanh ở mức độ mạnh hoặc nhẹ tương ứng. Các ký hiệu cơ bản thường gặp gồm p, pp, f, ff, mp và mf.",
+      "function": [
+        "Cho người biểu diễn biết mức độ mạnh nhẹ cần thể hiện.",
+        "Giúp thống nhất cách thể hiện sắc thái giữa các phần của bản nhạc.",
+        "Tạo sự khác biệt về cường độ giữa các đoạn nhạc."
+      ],
+      "structure": {
+        "notation_system": "Các ký hiệu được hình thành từ những thuật ngữ âm nhạc tiếng Ý. Chữ p bắt nguồn từ piano, biểu thị nhẹ; chữ f bắt nguồn từ forte, biểu thị mạnh. Khi thêm chữ p hoặc f, mức độ nhẹ hoặc mạnh được tăng lên.",
+        "symbols": [
+          {
+            "symbol": "pp",
+            "italian_name": "Pianissimo",
+            "vietnamese_meaning": "Rất nhẹ",
+            "explanation": "Âm thanh cần được thể hiện rất nhẹ, nhẹ hơn mức p."
+          },
+          {
+            "symbol": "p",
+            "italian_name": "Piano",
+            "vietnamese_meaning": "Nhẹ",
+            "explanation": "Âm thanh cần được thể hiện nhẹ nhàng."
+          },
+          {
+            "symbol": "mp",
+            "italian_name": "Mezzo piano",
+            "vietnamese_meaning": "Hơi nhẹ",
+            "explanation": "Âm thanh được thể hiện ở mức tương đối nhẹ, nhưng không nhẹ bằng p."
+          },
+          {
+            "symbol": "mf",
+            "italian_name": "Mezzo forte",
+            "vietnamese_meaning": "Hơi mạnh",
+            "explanation": "Âm thanh được thể hiện ở mức tương đối mạnh, nhưng chưa mạnh bằng f."
+          },
+          {
+            "symbol": "f",
+            "italian_name": "Forte",
+            "vietnamese_meaning": "Mạnh",
+            "explanation": "Âm thanh cần được thể hiện mạnh mẽ."
+          },
+          {
+            "symbol": "ff",
+            "italian_name": "Fortissimo",
+            "vietnamese_meaning": "Rất mạnh",
+            "explanation": "Âm thanh cần được thể hiện rất mạnh, mạnh hơn mức f."
+          }
+        ],
+        "relative_order": [
+          "pp",
+          "p",
+          "mp",
+          "mf",
+          "f",
+          "ff"
+        ],
+        "interpretation": "Thứ tự trên được sắp xếp từ nhẹ nhất đến mạnh nhất trong nhóm ký hiệu cơ bản đang xét."
+      },
+      "rules": [
+        "p là ký hiệu piano, có nghĩa là nhẹ.",
+        "f là ký hiệu forte, có nghĩa là mạnh.",
+        "pp biểu thị mức rất nhẹ, nhẹ hơn p.",
+        "ff biểu thị mức rất mạnh, mạnh hơn f.",
+        "mp có nghĩa là mezzo piano, biểu thị mức hơi nhẹ.",
+        "mf có nghĩa là mezzo forte, biểu thị mức hơi mạnh.",
+        "Thứ tự tương đối từ nhẹ đến mạnh là pp, p, mp, mf, f, ff.",
+        "Các ký hiệu cường độ không phải là giá trị âm lượng tuyệt đối và cần được hiểu trong ngữ cảnh của tác phẩm."
+      ],
+      "examples": [
+        {
+          "symbol": "p",
+          "question": "Ký hiệu p trong bản nhạc có nghĩa là gì?",
+          "answer": "p là viết tắt của piano, có nghĩa là nhẹ."
+        },
+        {
+          "symbol": "f",
+          "question": "Ký hiệu f có nghĩa là gì?",
+          "answer": "f là viết tắt của forte, có nghĩa là mạnh."
+        },
+        {
+          "symbol": "pp",
+          "question": "pp khác p như thế nào?",
+          "answer": "pp có nghĩa là rất nhẹ, nhẹ hơn mức p."
+        },
+        {
+          "symbol": "ff",
+          "question": "ff khác f như thế nào?",
+          "answer": "ff có nghĩa là rất mạnh, mạnh hơn mức f."
+        },
+        {
+          "symbol": "mp",
+          "question": "mp có nghĩa là gì?",
+          "answer": "mp là viết tắt của mezzo piano, có nghĩa là hơi nhẹ."
+        },
+        {
+          "symbol": "mf",
+          "question": "mf có nghĩa là gì?",
+          "answer": "mf là viết tắt của mezzo forte, có nghĩa là hơi mạnh."
+        },
+        {
+          "question": "Sắp xếp các ký hiệu pp, p, mp, mf, f, ff theo thứ tự từ nhẹ đến mạnh.",
+          "answer": "pp → p → mp → mf → f → ff."
+        }
+      ],
+      "application": [
+        "Nhận biết các ký hiệu cường độ khi đọc bản nhạc.",
+        "Ghi nhớ ý nghĩa tiếng Việt và tên tiếng Ý của từng ký hiệu.",
+        "Thực hành hát hoặc chơi một đoạn nhạc theo các mức pp, p, mp, mf, f và ff.",
+        "So sánh sự khác biệt giữa p và pp, giữa f và ff."
+      ],
+      "common_mistakes": [
+        "Nhầm lẫn p là mạnh vì liên tưởng đến một thuật ngữ khác.",
+        "Nhầm lẫn f với ký hiệu chỉ tốc độ hoặc cao độ.",
+        "Không phân biệt được p và pp.",
+        "Không phân biệt được f và ff.",
+        "Cho rằng mp là mức mạnh hơn mf, trong khi mp nhẹ hơn mf.",
+        "Cho rằng các ký hiệu cường độ có mức âm lượng cố định trong mọi bản nhạc."
+      ],
+      "related_terms": [
+        "cuong_do_khai_niem",
+        "cuong_do_manh_nhe",
+        "doc_va_the_hien_cuong_do"
+      ]
+    },
+    {
+      "id": "doc_va_the_hien_cuong_do",
+      "name": "Cách đọc và thể hiện ký hiệu cường độ trong bản nhạc",
+      "aliases": [
+        "cách đọc ký hiệu cường độ",
+        "cách thể hiện cường độ",
+        "đọc ký hiệu mạnh nhẹ",
+        "thực hành cường độ",
+        "how to read dynamic markings"
+      ],
+      "definition": "Đọc và thể hiện ký hiệu cường độ là quá trình nhận biết ký hiệu mạnh nhẹ trên bản nhạc, hiểu yêu cầu của ký hiệu và điều chỉnh cách hát hoặc chơi nhạc cụ cho phù hợp. Người biểu diễn cần quan sát ký hiệu, xác định mức cường độ được yêu cầu và duy trì cách thể hiện đó trong phạm vi đoạn nhạc tương ứng.",
+      "function": [
+        "Giúp người học chuyển các ký hiệu trên bản nhạc thành cách thể hiện âm thanh cụ thể.",
+        "Đảm bảo người biểu diễn thực hiện đúng sắc thái mà bản nhạc yêu cầu.",
+        "Giúp bản nhạc được trình diễn có sự phân biệt rõ ràng giữa các mức cường độ.",
+        "Rèn luyện khả năng đọc bản nhạc và kiểm soát âm lượng khi biểu diễn."
+      ],
+      "structure": {
+        "reading_steps": [
+          {
+            "step": 1,
+            "name": "Quan sát ký hiệu",
+            "description": "Tìm các ký hiệu cường độ như pp, p, mp, mf, f và ff trên bản nhạc."
+          },
+          {
+            "step": 2,
+            "name": "Xác định ý nghĩa",
+            "description": "Đối chiếu ký hiệu với ý nghĩa mạnh nhẹ tương ứng."
+          },
+          {
+            "step": 3,
+            "name": "Xác định vị trí áp dụng",
+            "description": "Quan sát vị trí ký hiệu để xác định đoạn nhạc hoặc phần nhạc cần thể hiện theo yêu cầu đó."
+          },
+          {
+            "step": 4,
+            "name": "Thể hiện khi biểu diễn",
+            "description": "Điều chỉnh âm lượng giọng hát hoặc lực tác động lên nhạc cụ sao cho phù hợp với ký hiệu."
+          },
+          {
+            "step": 5,
+            "name": "Duy trì và kiểm soát",
+            "description": "Giữ mức cường độ tương đối ổn định cho đến khi xuất hiện ký hiệu mới hoặc có chỉ dẫn khác."
+          }
+        ],
+        "notation_position": "Ký hiệu cường độ thường được đặt bên dưới khuông nhạc trong bản nhạc dành cho nhạc cụ hoặc bên dưới phần lời trong bản nhạc thanh nhạc. Vị trí cụ thể có thể thay đổi tùy cách trình bày và loại bản nhạc.",
+        "performance_methods": {
+          "singing": [
+            "Khi gặp p hoặc pp, hát nhẹ nhàng nhưng vẫn cần phát âm rõ và giữ hơi ổn định.",
+            "Khi gặp mp, hát ở mức hơi nhẹ.",
+            "Khi gặp mf, hát ở mức hơi mạnh.",
+            "Khi gặp f hoặc ff, hát mạnh mẽ hơn nhưng không nên gào hoặc làm căng giọng."
+          ],
+          "instrument": [
+            "Khi gặp p hoặc pp, điều chỉnh lực tác động để tạo âm thanh nhẹ hơn.",
+            "Khi gặp mp hoặc mf, điều chỉnh âm lượng ở mức trung gian tương ứng.",
+            "Khi gặp f hoặc ff, tạo âm thanh mạnh hơn nhưng vẫn phải kiểm soát kỹ thuật và chất lượng âm thanh.",
+            "Cách tạo cường độ phụ thuộc vào đặc điểm của từng nhạc cụ."
+          ]
+        }
+      },
+      "rules": [
+        "Cần đọc đúng ký hiệu cường độ trước khi biểu diễn.",
+        "Ký hiệu cường độ thường áp dụng từ vị trí xuất hiện trở đi cho đến khi có chỉ dẫn cường độ khác hoặc có chỉ dẫn kết thúc phạm vi áp dụng.",
+        "Khi xuất hiện ký hiệu cường độ mới, người biểu diễn cần điều chỉnh cách thể hiện theo ký hiệu mới.",
+        "Cần phân biệt ký hiệu cường độ với ký hiệu tốc độ, nhịp điệu và cách diễn tấu.",
+        "Không nên thể hiện mức f bằng cách gào hoặc tạo âm thanh mất kiểm soát.",
+        "Không nên thể hiện mức p bằng cách làm âm thanh quá yếu đến mức không nghe rõ giai điệu.",
+        "Khi biểu diễn trong nhóm hoặc dàn nhạc, cần chú ý sự cân bằng âm lượng giữa các bè và nhạc cụ."
+      ],
+      "examples": [
+        {
+          "question": "Nếu bản nhạc có ký hiệu p ở đầu đoạn thì cần thể hiện như thế nào?",
+          "answer": "Người biểu diễn cần thể hiện đoạn nhạc nhẹ nhàng, với âm lượng nhỏ hơn mức thông thường trong ngữ cảnh biểu diễn."
+        },
+        {
+          "question": "Nếu ký hiệu f xuất hiện sau một đoạn p thì cần làm gì?",
+          "answer": "Cần chuyển sang thể hiện mạnh hơn tại vị trí ký hiệu f."
+        },
+        {
+          "question": "Nếu bản nhạc có ký hiệu pp thì người hát cần làm gì?",
+          "answer": "Cần hát rất nhẹ nhưng vẫn phải giữ giọng ổn định, rõ lời và đảm bảo giai điệu."
+        },
+        {
+          "question": "Khi chơi nhạc cụ, làm thế nào để thể hiện ký hiệu f?",
+          "answer": "Người chơi cần điều chỉnh kỹ thuật và lực tác động phù hợp với nhạc cụ để tạo âm thanh mạnh hơn nhưng vẫn đảm bảo chất lượng âm thanh."
+        },
+        {
+          "question": "Các ký hiệu cường độ có áp dụng cho toàn bộ bản nhạc không?",
+          "answer": "Không nhất thiết. Cần căn cứ vào vị trí xuất hiện, cách trình bày và các chỉ dẫn khác trong bản nhạc để xác định phạm vi áp dụng."
+        }
+      ],
+      "application": [
+        "Luyện đọc các ký hiệu cường độ trong một đoạn nhạc ngắn.",
+        "Thực hành hát cùng một câu nhạc ở hai mức p và f để cảm nhận sự khác biệt.",
+        "Quan sát bản nhạc và đánh dấu những vị trí cần thay đổi cường độ.",
+        "Nghe bản thu âm và thử nhận biết những đoạn được thể hiện mạnh hoặc nhẹ.",
+        "Kết hợp đọc ký hiệu và thực hành biểu diễn để hình thành khả năng kiểm soát cường độ."
+      ],
+      "common_mistakes": [
+        "Bỏ qua ký hiệu cường độ khi đọc bản nhạc.",
+        "Thể hiện tất cả các đoạn nhạc ở cùng một mức âm lượng.",
+        "Không thay đổi cường độ khi xuất hiện ký hiệu mới.",
+        "Hát quá lớn dẫn đến gào hoặc mất kiểm soát giọng hát.",
+        "Hát quá nhẹ khiến âm thanh không rõ ràng.",
+        "Không chú ý đến sự cân bằng cường độ giữa các nhạc cụ khi biểu diễn nhóm."
+      ],
+      "related_terms": [
+        "cuong_do_khai_niem",
+        "cuong_do_manh_nhe",
+        "he_thong_ky_hieu_cuong_do"
+      ]
+    }
+  ]
+}

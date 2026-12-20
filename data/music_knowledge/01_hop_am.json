@@ -1,0 +1,1679 @@
+
+{
+  "category_id": "hop_am",
+  "category_name": "Hợp âm",
+  "description": "Học liệu nhạc lý cơ bản về khái niệm, cấu tạo, phân loại, ký hiệu, chức năng, thể đảo và ứng dụng của hợp âm.",
+  "version": "2.0",
+  "language": "vi",
+  "knowledge_units": [
+
+{
+  "id": "quy_uoc_ten_not_nhac",
+  "name": "Quy ước tên nốt nhạc theo chữ cái",
+  "aliases": [
+    "tên nốt nhạc",
+    "ký hiệu chữ cái",
+    "hệ thống chữ cái âm nhạc",
+    "C D E F G A B",
+    "Đô Rê Mi Fa Sol La Si",
+    "nốt C",
+    "nốt D",
+    "nốt E"
+  ],
+  "definition": "Trong hệ thống ký hiệu âm nhạc phổ biến quốc tế, bảy tên nốt cơ bản được biểu diễn bằng bảy chữ cái Latin: C, D, E, F, G, A, B. Chúng tương ứng lần lượt với Đô, Rê, Mi, Fa, Sol, La, Si trong cách gọi nốt nhạc bằng tiếng Việt.",
+  "structure": {
+    "note_mapping": [
+      {"letter": "C", "vietnamese": "Đô", "solfege": "Do"},
+      {"letter": "D", "vietnamese": "Rê", "solfege": "Re"},
+      {"letter": "E", "vietnamese": "Mi", "solfege": "Mi"},
+      {"letter": "F", "vietnamese": "Fa", "solfege": "Fa"},
+      {"letter": "G", "vietnamese": "Sol", "solfege": "Sol"},
+      {"letter": "A", "vietnamese": "La", "solfege": "La"},
+      {"letter": "B", "vietnamese": "Si", "solfege": "Si"}
+    ],
+    "order": ["C", "D", "E", "F", "G", "A", "B"],
+    "next_note_after_B": "C",
+    "explanation": "Sau nốt B (Si), chu kỳ tên nốt quay lại C (Đô) ở quãng tám tiếp theo."
+  },
+  "rules": [
+    "C luôn tương ứng với tên nốt Đô trong hệ thống chữ cái.",
+    "D tương ứng với Rê; E tương ứng với Mi; F tương ứng với Fa.",
+    "G tương ứng với Sol; A tương ứng với La; B tương ứng với Si.",
+    "Thứ tự bảy tên nốt cơ bản lặp lại ở các quãng tám khác nhau.",
+    "Chữ cái chỉ tên nốt, còn cao độ cụ thể còn phụ thuộc vào quãng tám và dấu hóa.",
+    "Cần phân biệt tên nốt với tên hợp âm: C có thể chỉ nốt Đô hoặc hợp âm Đô trưởng tùy ngữ cảnh."
+  ],
+  "examples": [
+    {
+      "question": "Nốt C là nốt gì?",
+      "answer": "C là nốt Đô."
+    },
+    {
+      "question": "Nốt E là nốt gì?",
+      "answer": "E là nốt Mi."
+    },
+    {
+      "question": "Nốt G là nốt gì?",
+      "answer": "G là nốt Sol."
+    },
+    {
+      "question": "Nốt B là nốt gì?",
+      "answer": "B là nốt Si."
+    },
+    {
+      "question": "Sau nốt B là nốt nào?",
+      "answer": "Sau B (Si) là C (Đô) ở quãng tám tiếp theo."
+    }
+  ],
+  "application": [
+    "Đọc tên nốt trong bản nhạc sử dụng ký hiệu chữ cái.",
+    "Đọc ký hiệu hợp âm.",
+    "Chuyển đổi giữa tên nốt tiếng Việt và ký hiệu quốc tế."
+  ],
+  "common_mistakes": [
+    "Nhầm B (Si) với H trong một số hệ thống ký hiệu của Đức.",
+    "Nhầm chữ C chỉ nốt Đô với ký hiệu hợp âm C trưởng.",
+    "Cho rằng C luôn có cùng cao độ ở mọi quãng tám.",
+    "Nhầm tên nốt với cao độ tuyệt đối của nốt."
+  ],
+  "related_terms": [
+    "dau_thang",
+    "dau_giang",
+    "dau_binh",
+    "quang_tam"
+  ]
+  },
+
+    {
+      "id": "hop_am_khai_niem",
+      "name": "Khái niệm hợp âm",
+      "aliases": [
+        "hợp âm",
+        "chord",
+        "cấu tạo hợp âm",
+        "nốt hợp âm",
+        "chồng âm"
+      ],
+      "definition": "Hợp âm là sự kết hợp của từ ba âm thanh khác nhau về cao độ được vang lên đồng thời hoặc được trình bày lần lượt theo một trật tự nhất định. Trong nhạc lý cơ bản, hợp âm thường được xây dựng bằng cách xếp chồng các quãng ba.",
+      "function": [
+        "Tạo nền hòa thanh cho giai điệu.",
+        "Làm rõ tính chất trưởng, thứ hoặc màu sắc hòa âm của một đoạn nhạc.",
+        "Tạo cảm giác ổn định, căng thẳng, chờ đợi hoặc kết thúc.",
+        "Hỗ trợ việc đệm hát và đệm nhạc cụ.",
+        "Liên kết các câu nhạc thông qua sự chuyển đổi giữa các hợp âm."
+      ],
+      "structure": {
+        "basic_components": [
+          {
+            "name": "Nốt gốc",
+            "description": "Nốt làm cơ sở để xác định tên và cấu tạo hợp âm. Ví dụ, trong hợp âm C trưởng, C là nốt gốc."
+          },
+          {
+            "name": "Nốt ba",
+            "description": "Nốt nằm cách nốt gốc một quãng ba. Loại quãng ba trưởng hoặc thứ góp phần quyết định tính chất của hợp âm."
+          },
+          {
+            "name": "Nốt năm",
+            "description": "Nốt nằm cách nốt gốc một quãng năm. Trong hợp âm ba trưởng và thứ thông thường, đây là quãng năm đúng."
+          }
+        ],
+        "formation": "Một hợp âm ba thông dụng được hình thành bằng cách xếp chồng hai quãng ba lên nốt gốc.",
+        "example": {
+          "chord": "C",
+          "notes": ["C", "E", "G"],
+          "vietnamese_notes": ["Đô", "Mi", "Sol"],
+          "explanation": "Từ C lên E là quãng ba trưởng, từ E lên G là quãng ba thứ."
+        }
+      },
+      "rules": [
+        "Tên hợp âm thường được xác định dựa trên nốt gốc và loại hợp âm.",
+        "Hợp âm ba có ba tên nốt khác nhau trong cách viết thông thường.",
+        "Không phải mọi nhóm ba nốt bất kỳ đều là hợp âm ba theo cấu tạo truyền thống.",
+        "Cần phân biệt hợp âm với giai điệu: hợp âm là thành phần hòa thanh, còn giai điệu là chuỗi âm thanh được cảm nhận theo chiều ngang.",
+        "Một hợp âm có thể được trình bày đồng thời hoặc dưới dạng rải."
+      ],
+      "examples": [
+        {
+          "question": "Hợp âm C trưởng gồm những nốt nào?",
+          "answer": "C trưởng gồm C - E - G, tương ứng Đô - Mi - Sol."
+        },
+        {
+          "question": "Hợp âm Am gồm những nốt nào?",
+          "answer": "Am gồm A - C - E, tương ứng La - Đô - Mi."
+        },
+        {
+          "question": "Hợp âm có nhất thiết phải vang lên đồng thời không?",
+          "answer": "Không. Hợp âm có thể được trình bày bằng cách vang lên đồng thời hoặc lần lượt dưới dạng hợp âm rải."
+        }
+      ],
+      "application": [
+        "Dùng để xác định hợp âm đệm cho một giai điệu.",
+        "Dùng để phân tích hòa thanh của bản nhạc.",
+        "Dùng để nhận biết các nốt cấu thành một hợp âm."
+      ],
+      "common_mistakes": [
+        "Nhầm hợp âm với giai điệu.",
+        "Cho rằng hợp âm chỉ có thể gồm đúng ba nốt. Trên thực tế còn có hợp âm bốn, hợp âm mở rộng và các dạng hợp âm khác.",
+        "Nhầm tên nốt gốc với nốt bass trong hợp âm đảo."
+      ],
+      "related_terms": [
+        "hop_am_ba",
+        "hop_am_bay",
+        "hop_am_rai",
+        "the_dao_hop_am",
+        "hoa_thanh"
+      ]
+    },
+    {
+      "id": "hop_am_ba",
+      "name": "Hợp âm ba",
+      "aliases": [
+        "triad",
+        "hợp âm ba nốt",
+        "hợp âm 3",
+        "cấu tạo hợp âm ba"
+      ],
+      "definition": "Hợp âm ba là hợp âm gồm ba âm thanh có tên nốt khác nhau, được sắp xếp theo quan hệ quãng ba. Cấu tạo cơ bản gồm nốt gốc, nốt ba và nốt năm.",
+      "function": [
+        "Là dạng hợp âm cơ bản nhất trong hòa thanh truyền thống.",
+        "Làm nền tảng để hình thành nhiều hợp âm phức tạp hơn.",
+        "Giúp xác định màu sắc trưởng, thứ, giảm hoặc tăng."
+      ],
+      "structure": {
+        "components": ["Nốt gốc", "Nốt ba", "Nốt năm"],
+        "interval_layers": "Hai quãng ba được xếp chồng lên nhau.",
+        "types": [
+          {
+            "type": "Hợp âm trưởng",
+            "formula": "Quãng ba trưởng + quãng ba thứ",
+            "semitones": [0, 4, 7],
+            "example": "C - E - G"
+          },
+          {
+            "type": "Hợp âm thứ",
+            "formula": "Quãng ba thứ + quãng ba trưởng",
+            "semitones": [0, 3, 7],
+            "example": "C - Eb - G"
+          },
+          {
+            "type": "Hợp âm giảm",
+            "formula": "Quãng ba thứ + quãng ba thứ",
+            "semitones": [0, 3, 6],
+            "example": "B - D - F"
+          },
+          {
+            "type": "Hợp âm tăng",
+            "formula": "Quãng ba trưởng + quãng ba trưởng",
+            "semitones": [0, 4, 8],
+            "example": "C - E - G#"
+          }
+        ]
+      },
+      "rules": [
+        "Khi xác định hợp âm ba, cần tìm nốt gốc trước.",
+        "Tiếp theo xác định khoảng cách từ nốt gốc đến nốt ba và từ nốt ba đến nốt năm.",
+        "Hai quãng ba khác nhau sẽ tạo nên các loại hợp âm ba khác nhau.",
+        "Công thức nửa cung giúp kiểm tra khoảng cách cao độ, nhưng cần kết hợp chính tả nốt nhạc để viết tên nốt chính xác."
+      ],
+      "examples": [
+        {
+          "chord": "C",
+          "notes": ["C", "E", "G"],
+          "intervals": ["C-E: quãng ba trưởng", "E-G: quãng ba thứ"]
+        },
+        {
+          "chord": "Cm",
+          "notes": ["C", "Eb", "G"],
+          "intervals": ["C-Eb: quãng ba thứ", "Eb-G: quãng ba trưởng"]
+        },
+        {
+          "chord": "Bdim",
+          "notes": ["B", "D", "F"],
+          "intervals": ["B-D: quãng ba thứ", "D-F: quãng ba thứ"]
+        }
+      ],
+      "application": [
+        "Nhận diện loại hợp âm thông qua cấu tạo quãng.",
+        "Xây dựng hợp âm từ một nốt gốc cho trước.",
+        "Phân tích hợp âm trong một bản nhạc."
+      ],
+      "common_mistakes": [
+        "Chỉ đếm số phím đàn mà không xét tên nốt và cách viết quãng.",
+        "Nhầm hợp âm trưởng với hợp âm thứ.",
+        "Cho rằng hợp âm ba phải luôn được sắp xếp ở thế gốc."
+      ],
+      "related_terms": [
+        "hop_am_truong",
+        "hop_am_thu",
+        "hop_am_giam",
+        "hop_am_tang",
+        "quang_ba"
+      ]
+    },
+    {
+      "id": "hop_am_truong",
+      "name": "Hợp âm trưởng",
+      "aliases": [
+        "major chord",
+        "major triad",
+        "hợp âm major",
+        "hợp âm trưởng ba",
+        "ký hiệu trưởng"
+      ],
+      "definition": "Hợp âm trưởng là hợp âm ba gồm một quãng ba trưởng tính từ nốt gốc đến nốt ba và một quãng ba thứ tính từ nốt ba đến nốt năm. Hợp âm trưởng có cấu tạo theo công thức 0 - 4 - 7 nửa cung tính từ nốt gốc.",
+      "function": [
+        "Tạo màu sắc trưởng trong hòa thanh.",
+        "Hợp âm trưởng ở bậc I thường có chức năng chủ, tạo cảm giác ổn định.",
+        "Hợp âm trưởng ở bậc V thường có chức năng át, tạo xu hướng hướng về hợp âm chủ.",
+        "Hợp âm trưởng có thể xuất hiện ở nhiều bậc khác nhau tùy giọng."
+      ],
+      "structure": {
+        "formula": "Quãng ba trưởng + quãng ba thứ",
+        "semitone_formula": [0, 4, 7],
+        "note_roles": [
+          "Nốt thứ nhất: nốt gốc.",
+          "Nốt thứ hai: nốt ba trưởng.",
+          "Nốt thứ ba: nốt năm đúng."
+        ],
+        "notation": "Tên nốt gốc viết bằng chữ cái, không có hậu tố m. Ví dụ C, D, F, G.",
+        "twelve_roots": [
+          {"chord": "C", "notes": ["C", "E", "G"], "vietnamese": ["Đô", "Mi", "Sol"]},
+          {"chord": "Db", "notes": ["Db", "F", "Ab"], "vietnamese": ["Rê giáng", "Fa", "La giáng"]},
+          {"chord": "D", "notes": ["D", "F#", "A"], "vietnamese": ["Rê", "Fa thăng", "La"]},
+          {"chord": "Eb", "notes": ["Eb", "G", "Bb"], "vietnamese": ["Mi giáng", "Sol", "Si giáng"]},
+          {"chord": "E", "notes": ["E", "G#", "B"], "vietnamese": ["Mi", "Sol thăng", "Si"]},
+          {"chord": "F", "notes": ["F", "A", "C"], "vietnamese": ["Fa", "La", "Đô"]},
+          {"chord": "Gb", "notes": ["Gb", "Bb", "Db"], "vietnamese": ["Sol giáng", "Si giáng", "Rê giáng"]},
+          {"chord": "G", "notes": ["G", "B", "D"], "vietnamese": ["Sol", "Si", "Rê"]},
+          {"chord": "Ab", "notes": ["Ab", "C", "Eb"], "vietnamese": ["La giáng", "Đô", "Mi giáng"]},
+          {"chord": "A", "notes": ["A", "C#", "E"], "vietnamese": ["La", "Đô thăng", "Mi"]},
+          {"chord": "Bb", "notes": ["Bb", "D", "F"], "vietnamese": ["Si giáng", "Rê", "Fa"]},
+          {"chord": "B", "notes": ["B", "D#", "F#"], "vietnamese": ["Si", "Rê thăng", "Fa thăng"]}
+        ]
+      },
+      "rules": [
+        "Từ nốt gốc đi lên 4 nửa cung để tìm nốt ba trưởng.",
+        "Từ nốt gốc đi lên 7 nửa cung để tìm nốt năm đúng.",
+        "Khi viết tên nốt, cần đảm bảo khoảng cách tên chữ giữa nốt gốc và nốt ba là quãng ba.",
+        "Trong ký hiệu hợp âm phổ biến, C không có hậu tố thường được hiểu là C trưởng khi đang ở ngữ cảnh hợp âm.",
+        "Không nên hiểu chữ C đứng riêng trong mọi câu là hợp âm C; nó cũng có thể chỉ tên nốt Đô."
+      ],
+      "examples": [
+        {
+          "question": "Hợp âm C trưởng gồm những nốt nào?",
+          "answer": "C - E - G, tức Đô - Mi - Sol.",
+          "reasoning": "Từ C lên E là 4 nửa cung, từ C lên G là 7 nửa cung."
+        },
+        {
+          "question": "Hợp âm G trưởng gồm những nốt nào?",
+          "answer": "G - B - D, tức Sol - Si - Rê."
+        },
+        {
+          "question": "Hợp âm F trưởng gồm những nốt nào?",
+          "answer": "F - A - C, tức Fa - La - Đô."
+        }
+      ],
+      "application": [
+        "Xác định các hợp âm trưởng trong một giọng nhạc.",
+        "Đệm hát bằng các hợp âm trưởng.",
+        "Phân biệt hợp âm trưởng và thứ dựa vào nốt ba."
+      ],
+      "common_mistakes": [
+        "Nhầm C trưởng C-E-G với C thứ C-Eb-G.",
+        "Quên dấu hóa khi xác định hợp âm D, A, E hoặc B.",
+        "Cho rằng mọi hợp âm trưởng đều có màu sắc vui vẻ trong mọi ngữ cảnh."
+      ],
+      "related_terms": [
+        "hop_am_ba",
+        "hop_am_thu",
+        "hop_am_chu",
+        "gam_truong",
+        "quang_ba_truong"
+      ]
+    },
+    {
+      "id": "hop_am_thu",
+      "name": "Hợp âm thứ",
+      "aliases": [
+        "minor chord",
+        "minor triad",
+        "hợp âm minor",
+        "hợp âm thứ ba"
+      ],
+      "definition": "Hợp âm thứ là hợp âm ba gồm một quãng ba thứ tính từ nốt gốc đến nốt ba và một quãng ba trưởng tính từ nốt ba đến nốt năm. Công thức nửa cung là 0 - 3 - 7.",
+      "function": [
+        "Tạo màu sắc thứ trong hòa thanh.",
+        "Hợp âm thứ ở bậc I thường đóng vai trò hợp âm chủ trong giọng thứ.",
+        "Hợp âm thứ có thể giữ vai trò hạ át hoặc các chức năng khác tùy vị trí trong giọng."
+      ],
+      "structure": {
+        "formula": "Quãng ba thứ + quãng ba trưởng",
+        "semitone_formula": [0, 3, 7],
+        "notation": "Tên nốt gốc kèm chữ m viết thường. Ví dụ Cm, Dm, Am.",
+        "twelve_roots": [
+          {"chord": "Cm", "notes": ["C", "Eb", "G"], "vietnamese": ["Đô", "Mi giáng", "Sol"]},
+          {"chord": "C#m", "notes": ["C#", "E", "G#"], "vietnamese": ["Đô thăng", "Mi", "Sol thăng"]},
+          {"chord": "Dm", "notes": ["D", "F", "A"], "vietnamese": ["Rê", "Fa", "La"]},
+          {"chord": "Ebm", "notes": ["Eb", "Gb", "Bb"], "vietnamese": ["Mi giáng", "Sol giáng", "Si giáng"]},
+          {"chord": "Em", "notes": ["E", "G", "B"], "vietnamese": ["Mi", "Sol", "Si"]},
+          {"chord": "Fm", "notes": ["F", "Ab", "C"], "vietnamese": ["Fa", "La giáng", "Đô"]},
+          {"chord": "F#m", "notes": ["F#", "A", "C#"], "vietnamese": ["Fa thăng", "La", "Đô thăng"]},
+          {"chord": "Gm", "notes": ["G", "Bb", "D"], "vietnamese": ["Sol", "Si giáng", "Rê"]},
+          {"chord": "Abm", "notes": ["Ab", "Cb", "Eb"], "vietnamese": ["La giáng", "Đô giáng", "Mi giáng"]},
+          {"chord": "Am", "notes": ["A", "C", "E"], "vietnamese": ["La", "Đô", "Mi"]},
+          {"chord": "Bbm", "notes": ["Bb", "Db", "F"], "vietnamese": ["Si giáng", "Rê giáng", "Fa"]},
+          {"chord": "Bm", "notes": ["B", "D", "F#"], "vietnamese": ["Si", "Rê", "Fa thăng"]}
+        ],
+        "enharmonic_note": "Abm có thể được viết tương đương về cao độ là G#m gồm G# - B - D#. Cách viết phụ thuộc ngữ cảnh hòa âm."
+      },
+      "rules": [
+        "Từ nốt gốc đi lên 3 nửa cung để tìm nốt ba thứ.",
+        "Từ nốt gốc đi lên 7 nửa cung để tìm nốt năm đúng.",
+        "Ký hiệu m viết thường biểu thị hợp âm thứ.",
+        "Cần phân biệt C và Cm: C có E tự nhiên, Cm có Eb."
+      ],
+      "examples": [
+        {
+          "question": "Hợp âm Am gồm những nốt nào?",
+          "answer": "A - C - E, tức La - Đô - Mi."
+        },
+        {
+          "question": "Hợp âm Dm gồm những nốt nào?",
+          "answer": "D - F - A, tức Rê - Fa - La."
+        },
+        {
+          "question": "Cm khác C ở đâu?",
+          "answer": "Cm có nốt Eb, còn C có nốt E. Hai hợp âm khác nhau ở nốt ba."
+        }
+      ],
+      "application": [
+        "Xác định hợp âm thứ trong một giọng.",
+        "Xây dựng hợp âm đệm cho bài hát ở giọng thứ.",
+        "Phân biệt các màu sắc hòa thanh trưởng và thứ."
+      ],
+      "common_mistakes": [
+        "Nhầm chữ m viết thường với chữ M viết hoa trong một số hệ thống ký hiệu.",
+        "Nhầm Cm với C.",
+        "Quên rằng hợp âm thứ vẫn có nốt năm đúng."
+      ],
+      "related_terms": [
+        "hop_am_truong",
+        "hop_am_ba",
+        "gam_thu",
+        "hop_am_chu"
+      ]
+    },
+    {
+      "id": "hop_am_giam",
+      "name": "Hợp âm giảm",
+      "aliases": [
+        "diminished chord",
+        "diminished triad",
+        "dim",
+        "o",
+        "hợp âm dim"
+      ],
+      "definition": "Hợp âm giảm là hợp âm ba được tạo thành từ hai quãng ba thứ xếp chồng lên nhau. Khoảng cách từ nốt gốc đến nốt năm giảm là 6 nửa cung.",
+      "function": [
+        "Tạo cảm giác căng thẳng và cần được giải quyết trong nhiều ngữ cảnh hòa âm.",
+        "Thường xuất hiện ở bậc VII của giọng trưởng.",
+        "Có thể được sử dụng làm hợp âm chuyển tiếp hoặc tạo màu sắc đặc biệt."
+      ],
+      "structure": {
+        "formula": "Quãng ba thứ + quãng ba thứ",
+        "semitone_formula": [0, 3, 6],
+        "notation": "dim hoặc ký hiệu vòng tròn nhỏ, ví dụ Bdim hoặc B°.",
+        "examples": [
+          {"chord": "Bdim", "notes": ["B", "D", "F"], "vietnamese": ["Si", "Rê", "Fa"]},
+          {"chord": "Cdim", "notes": ["C", "Eb", "Gb"], "vietnamese": ["Đô", "Mi giáng", "Sol giáng"]},
+          {"chord": "Ddim", "notes": ["D", "F", "Ab"], "vietnamese": ["Rê", "Fa", "La giáng"]},
+          {"chord": "F#dim", "notes": ["F#", "A", "C"], "vietnamese": ["Fa thăng", "La", "Đô"]}
+        ]
+      },
+      "rules": [
+        "Từ nốt gốc đi lên 3 nửa cung để tìm nốt ba thứ.",
+        "Từ nốt gốc đi lên 6 nửa cung để tìm nốt năm giảm.",
+        "Ký hiệu dim thường chỉ hợp âm ba giảm.",
+        "Hợp âm giảm không đồng nghĩa với hợp âm thứ."
+      ],
+      "examples": [
+        {
+          "question": "Bdim gồm những nốt nào?",
+          "answer": "B - D - F, tức Si - Rê - Fa."
+        },
+        {
+          "question": "Hợp âm Cdim khác Cm như thế nào?",
+          "answer": "Cdim gồm C - Eb - Gb; Cm gồm C - Eb - G. Hai hợp âm khác nhau ở nốt năm."
+        }
+      ],
+      "application": [
+        "Phân tích hợp âm bậc VII trong giọng trưởng.",
+        "Tạo chuyển động hòa thanh có tính căng thẳng.",
+        "Làm hợp âm chuyển tiếp trong một số tiến hành hòa âm."
+      ],
+      "common_mistakes": [
+        "Nhầm hợp âm giảm với hợp âm thứ.",
+        "Nhầm hợp âm ba giảm với hợp âm bảy giảm.",
+        "Không phân biệt nốt năm giảm với nốt năm đúng."
+      ],
+      "related_terms": [
+        "hop_am_thu",
+        "hop_am_tang",
+        "hop_am_bay_giam",
+        "gam_truong"
+      ]
+    },
+    {
+      "id": "hop_am_tang",
+      "name": "Hợp âm tăng",
+      "aliases": [
+        "augmented chord",
+        "augmented triad",
+        "aug",
+        "plus chord",
+        "hợp âm tăng cường"
+      ],
+      "definition": "Hợp âm tăng là hợp âm ba được tạo thành từ hai quãng ba trưởng xếp chồng lên nhau. Khoảng cách từ nốt gốc đến nốt năm tăng là 8 nửa cung.",
+      "function": [
+        "Tạo màu sắc hòa thanh đặc biệt và cảm giác chưa ổn định.",
+        "Có thể tạo xu hướng chuyển động sang một hợp âm khác.",
+        "Được dùng trong hòa âm để tăng tính biểu cảm."
+      ],
+      "structure": {
+        "formula": "Quãng ba trưởng + quãng ba trưởng",
+        "semitone_formula": [0, 4, 8],
+        "notation": "aug hoặc dấu cộng, ví dụ Caug hoặc C+.",
+        "examples": [
+          {"chord": "Caug", "notes": ["C", "E", "G#"], "vietnamese": ["Đô", "Mi", "Sol thăng"]},
+          {"chord": "Faug", "notes": ["F", "A", "C#"], "vietnamese": ["Fa", "La", "Đô thăng"]},
+          {"chord": "Gaug", "notes": ["G", "B", "D#"], "vietnamese": ["Sol", "Si", "Rê thăng"]}
+        ]
+      },
+      "rules": [
+        "Từ nốt gốc đi lên 4 nửa cung để tìm nốt ba trưởng.",
+        "Từ nốt gốc đi lên 8 nửa cung để tìm nốt năm tăng.",
+        "Ký hiệu aug hoặc dấu cộng thường biểu thị hợp âm tăng.",
+        "Cần phân biệt hợp âm tăng với hợp âm trưởng: hợp âm tăng có nốt năm tăng."
+      ],
+      "examples": [
+        {
+          "question": "Caug gồm những nốt nào?",
+          "answer": "C - E - G#, tức Đô - Mi - Sol thăng."
+        },
+        {
+          "question": "Caug khác C ở đâu?",
+          "answer": "C gồm C - E - G, còn Caug gồm C - E - G#. Nốt năm của Caug được nâng lên một nửa cung."
+        }
+      ],
+      "application": [
+        "Tạo màu sắc hòa thanh khác biệt.",
+        "Sử dụng trong các đoạn chuyển tiếp hòa âm.",
+        "Phân tích các hợp âm có nốt năm tăng."
+      ],
+      "common_mistakes": [
+        "Nhầm G# trong Caug với Ab mà không xét cách viết hòa âm.",
+        "Nhầm hợp âm tăng với hợp âm trưởng.",
+        "Cho rằng hợp âm tăng là hợp âm có âm lượng lớn hơn."
+      ],
+      "related_terms": [
+        "hop_am_truong",
+        "hop_am_giam",
+        "quang_nam_tang"
+      ]
+    },
+    {
+      "id": "hop_am_bay",
+      "name": "Hợp âm bảy",
+      "aliases": [
+        "seventh chord",
+        "hợp âm 7",
+        "chord seventh",
+        "hợp âm bốn nốt"
+      ],
+      "definition": "Hợp âm bảy là hợp âm gồm bốn âm thanh khác nhau được xây dựng bằng cách xếp chồng ba quãng ba lên nhau. Ngoài nốt gốc, nốt ba và nốt năm, hợp âm còn có nốt bảy.",
+      "function": [
+        "Bổ sung màu sắc hòa thanh phong phú hơn hợp âm ba.",
+        "Tạo thêm quan hệ căng thẳng và xu hướng giải quyết.",
+        "Hỗ trợ tạo sự chuyển động giữa các hợp âm."
+      ],
+      "structure": {
+        "components": ["Nốt gốc", "Nốt ba", "Nốt năm", "Nốt bảy"],
+        "examples": [
+          {"type": "Hợp âm bảy át", "formula": "0-4-7-10", "example": "C7 = C-E-G-Bb"},
+          {"type": "Hợp âm bảy trưởng", "formula": "0-4-7-11", "example": "Cmaj7 = C-E-G-B"},
+          {"type": "Hợp âm bảy thứ", "formula": "0-3-7-10", "example": "Cm7 = C-Eb-G-Bb"},
+          {"type": "Hợp âm bảy giảm", "formula": "0-3-6-9", "example": "Cdim7 = C-Eb-Gb-A"}
+        ]
+      },
+      "rules": [
+        "Cần xác định loại hợp âm ba trước khi xác định nốt bảy.",
+        "Cần phân biệt nốt bảy trưởng và nốt bảy thứ.",
+        "Ký hiệu số 7 đứng sau tên hợp âm thường chỉ hợp âm bảy át trong hệ ký hiệu hợp âm phổ biến.",
+        "Hợp âm bảy có thể được đảo như hợp âm ba."
+      ],
+      "examples": [
+        {
+          "question": "C7 gồm những nốt nào?",
+          "answer": "C - E - G - Bb, tức Đô - Mi - Sol - Si giáng."
+        },
+        {
+          "question": "Cm7 gồm những nốt nào?",
+          "answer": "C - Eb - G - Bb, tức Đô - Mi giáng - Sol - Si giáng."
+        },
+        {
+          "question": "Cmaj7 gồm những nốt nào?",
+          "answer": "C - E - G - B, tức Đô - Mi - Sol - Si."
+        }
+      ],
+      "application": [
+        "Đệm hát bằng hợp âm bảy.",
+        "Phân tích hòa thanh trong các bản nhạc.",
+        "Tạo sự liên kết giữa hợp âm át và hợp âm chủ."
+      ],
+      "common_mistakes": [
+        "Nhầm C7 với Cmaj7.",
+        "Cho rằng mọi hợp âm có số 7 đều có cùng cấu tạo.",
+        "Nhầm hợp âm bốn nốt với hợp âm ba có nốt được lặp lại."
+      ],
+      "related_terms": [
+        "hop_am_bay_at",
+        "hop_am_bay_truong",
+        "hop_am_bay_thu",
+        "hop_am_bay_giam"
+      ]
+    },
+    {
+      "id": "hop_am_bay_at",
+      "name": "Hợp âm bảy át",
+      "aliases": [
+        "dominant seventh",
+        "dominant 7",
+        "V7",
+        "hợp âm át bảy",
+        "hợp âm át"
+      ],
+      "definition": "Hợp âm bảy át là hợp âm bảy được hình thành từ hợp âm trưởng có bổ sung nốt bảy thứ tính từ nốt gốc. Công thức nửa cung là 0 - 4 - 7 - 10.",
+      "function": [
+        "Tạo sức căng hòa thanh và thường hướng về hợp âm chủ.",
+        "Giữ vai trò quan trọng trong quan hệ át - chủ.",
+        "Tạo cảm giác cần được giải quyết, đặc biệt khi xuất hiện ở bậc V trong giọng trưởng hoặc giọng thứ hòa thanh."
+      ],
+      "structure": {
+        "formula": "Quãng ba trưởng + quãng ba thứ + quãng ba thứ",
+        "semitone_formula": [0, 4, 7, 10],
+        "notation": "Tên nốt gốc kèm số 7, ví dụ C7, G7, D7.",
+        "example": {
+          "chord": "G7",
+          "notes": ["G", "B", "D", "F"],
+          "vietnamese": ["Sol", "Si", "Rê", "Fa"],
+          "explanation": "G-B-D tạo thành hợp âm G trưởng. Thêm F là nốt bảy thứ, tạo thành G7."
+        }
+      },
+      "rules": [
+        "Hợp âm bảy át có cấu tạo hợp âm trưởng cộng với nốt bảy thứ.",
+        "Trong giọng Đô trưởng, hợp âm G7 là hợp âm bậc V7.",
+        "G7 thường giải quyết về C hoặc Cm tùy ngữ cảnh hòa âm.",
+        "Hai nốt B và F trong G7 tạo thành quãng ba giảm, thường có xu hướng chuyển động về C và E khi giải quyết về C trưởng.",
+        "Không phải mọi hợp âm bảy đều là hợp âm bảy át."
+      ],
+      "examples": [
+        {
+          "question": "G7 gồm những nốt nào?",
+          "answer": "G - B - D - F."
+        },
+        {
+          "question": "Trong giọng Đô trưởng, G7 thường giải quyết về hợp âm nào?",
+          "answer": "G7 thường giải quyết về C trưởng, tức hợp âm chủ của giọng Đô trưởng."
+        },
+        {
+          "question": "Tại sao G7 tạo cảm giác muốn về C?",
+          "answer": "Vì các âm trong G7 có xu hướng chuyển động về các âm ổn định của hợp âm C. Đặc biệt, B thường đi lên C và F thường đi xuống E trong cách giải quyết cơ bản."
+        }
+      ],
+      "application": [
+        "Sử dụng trong tiến hành V7-I.",
+        "Đệm hát và phân tích hòa thanh.",
+        "Tạo điểm nhấn trước khi kết thúc một câu nhạc."
+      ],
+      "common_mistakes": [
+        "Nhầm G7 với Gmaj7.",
+        "Nhầm nốt F với F# trong G7.",
+        "Cho rằng hợp âm bảy át chỉ xuất hiện trong giọng Đô trưởng."
+      ],
+      "related_terms": [
+        "hop_am_bay",
+        "hop_am_bay_truong",
+        "hop_am_chu",
+        "hop_am_at",
+        "tien_hanh_hoa_am"
+      ]
+    },
+    {
+      "id": "hop_am_bay_truong",
+      "name": "Hợp âm bảy trưởng",
+      "aliases": [
+        "major seventh",
+        "major 7",
+        "maj7",
+        "Cmaj7"
+      ],
+      "definition": "Hợp âm bảy trưởng là hợp âm bảy gồm một hợp âm trưởng và một nốt bảy trưởng tính từ nốt gốc. Công thức nửa cung là 0 - 4 - 7 - 11.",
+      "function": [
+        "Tạo màu sắc hòa thanh mềm mại và phong phú.",
+        "Thường được sử dụng trong hòa thanh trưởng và nhiều phong cách âm nhạc hiện đại.",
+        "Có thể đóng vai trò hợp âm chủ hoặc hợp âm màu tùy ngữ cảnh."
+      ],
+      "structure": {
+        "formula": "Quãng ba trưởng + quãng ba thứ + quãng ba trưởng",
+        "semitone_formula": [0, 4, 7, 11],
+        "notation": "maj7 hoặc M7, ví dụ Cmaj7.",
+        "example": {
+          "chord": "Cmaj7",
+          "notes": ["C", "E", "G", "B"],
+          "vietnamese": ["Đô", "Mi", "Sol", "Si"]
+        }
+      },
+      "rules": [
+        "Cmaj7 gồm hợp âm C trưởng cộng thêm nốt B.",
+        "Nốt B là nốt bảy trưởng tính từ C.",
+        "Cmaj7 khác C7 ở nốt thứ tư: Cmaj7 có B, C7 có Bb.",
+        "Ký hiệu maj7 không có nghĩa là hợp âm trưởng chỉ gồm ba nốt."
+      ],
+      "examples": [
+        {
+          "question": "Cmaj7 gồm những nốt nào?",
+          "answer": "C - E - G - B."
+        },
+        {
+          "question": "Cmaj7 khác C7 như thế nào?",
+          "answer": "Cmaj7 gồm C-E-G-B, còn C7 gồm C-E-G-Bb. Khác biệt nằm ở nốt bảy."
+        }
+      ],
+      "application": [
+        "Tạo màu sắc hòa thanh trong nhạc nhẹ, jazz và pop.",
+        "Sử dụng làm hợp âm chủ mở rộng.",
+        "Phân tích các hợp âm có nốt bảy trưởng."
+      ],
+      "common_mistakes": [
+        "Nhầm Cmaj7 với C7.",
+        "Bỏ qua nốt bảy khi xác định cấu tạo hợp âm.",
+        "Nhầm ký hiệu maj7 với ký hiệu m7."
+      ],
+      "related_terms": [
+        "hop_am_bay",
+        "hop_am_bay_at",
+        "hop_am_bay_thu"
+      ]
+    },
+    {
+      "id": "hop_am_bay_thu",
+      "name": "Hợp âm bảy thứ",
+      "aliases": [
+        "minor seventh",
+        "minor 7",
+        "m7",
+        "Cm7"
+      ],
+      "definition": "Hợp âm bảy thứ là hợp âm thứ được bổ sung nốt bảy thứ tính từ nốt gốc. Công thức nửa cung là 0 - 3 - 7 - 10.",
+      "function": [
+        "Tạo màu sắc hòa thanh thứ mở rộng.",
+        "Thường xuất hiện trong nhiều tiến hành hợp âm của nhạc pop, jazz và các thể loại khác.",
+        "Có thể đảm nhiệm nhiều chức năng hòa thanh tùy bậc và ngữ cảnh."
+      ],
+      "structure": {
+        "formula": "Quãng ba thứ + quãng ba trưởng + quãng ba thứ",
+        "semitone_formula": [0, 3, 7, 10],
+        "notation": "m7, ví dụ Cm7, Dm7, Am7.",
+        "example": {
+          "chord": "Cm7",
+          "notes": ["C", "Eb", "G", "Bb"],
+          "vietnamese": ["Đô", "Mi giáng", "Sol", "Si giáng"]
+        }
+      },
+      "rules": [
+        "Cm7 được tạo bằng cách thêm Bb vào hợp âm Cm.",
+        "Nốt thứ ba là Eb, thể hiện tính chất thứ.",
+        "Nốt thứ tư là Bb, tạo quãng bảy thứ với nốt gốc.",
+        "Cm7 khác Cmaj7 ở cả nốt ba và nốt bảy."
+      ],
+      "examples": [
+        {
+          "question": "Cm7 gồm những nốt nào?",
+          "answer": "C - Eb - G - Bb."
+        },
+        {
+          "question": "Am7 gồm những nốt nào?",
+          "answer": "A - C - E - G."
+        },
+        {
+          "question": "Cm7 khác Cm như thế nào?",
+          "answer": "Cm có ba nốt C-Eb-G, còn Cm7 có thêm Bb."
+        }
+      ],
+      "application": [
+        "Đệm hát bằng hợp âm thứ bảy.",
+        "Tạo màu sắc hòa thanh phong phú.",
+        "Phân tích các hợp âm bốn nốt."
+      ],
+      "common_mistakes": [
+        "Nhầm Cm7 với C7.",
+        "Nhầm nốt Eb thành E tự nhiên.",
+        "Nhầm nốt Bb với B tự nhiên."
+      ],
+      "related_terms": [
+        "hop_am_thu",
+        "hop_am_bay",
+        "hop_am_bay_truong",
+        "hop_am_bay_at"
+      ]
+    },
+    {
+      "id": "hop_am_bay_giam",
+      "name": "Hợp âm bảy giảm",
+      "aliases": [
+        "diminished seventh",
+        "dim7",
+        "o7",
+        "hợp âm giảm bảy"
+      ],
+      "definition": "Hợp âm bảy giảm là hợp âm bốn nốt được hình thành bằng cách xếp chồng ba quãng ba thứ. Công thức nửa cung là 0 - 3 - 6 - 9.",
+      "function": [
+        "Tạo sức căng hòa thanh mạnh.",
+        "Thường được sử dụng làm hợp âm dẫn hoặc hợp âm chuyển tiếp.",
+        "Có thể tạo chuyển động hướng về hợp âm chủ."
+      ],
+      "structure": {
+        "formula": "Quãng ba thứ + quãng ba thứ + quãng ba thứ",
+        "semitone_formula": [0, 3, 6, 9],
+        "notation": "dim7 hoặc ký hiệu °7.",
+        "example": {
+          "chord": "Cdim7",
+          "notes": ["C", "Eb", "Gb", "A"],
+          "vietnamese": ["Đô", "Mi giáng", "Sol giáng", "La"]
+        },
+        "note": "Trong cách viết hòa âm, nốt A ở ví dụ Cdim7 có thể được gọi theo chức năng là nốt bảy giảm, dù về cao độ tương đương với nốt Si kép giáng trong một số cách viết lý thuyết."
+      },
+      "rules": [
+        "Không được nhầm dim7 với hợp âm ba giảm dim.",
+        "Hợp âm dim có ba nốt; dim7 có bốn nốt.",
+        "Cần phân biệt dim7 với m7b5, vì hai loại này có cấu tạo khác nhau."
+      ],
+      "examples": [
+        {
+          "question": "Cdim7 gồm những nốt nào?",
+          "answer": "C - Eb - Gb - A."
+        },
+        {
+          "question": "Dim và dim7 khác nhau như thế nào?",
+          "answer": "Dim là hợp âm ba giảm gồm ba nốt; dim7 là hợp âm bảy giảm gồm bốn nốt."
+        }
+      ],
+      "application": [
+        "Phân tích hòa thanh có hợp âm giảm bảy.",
+        "Sử dụng trong các đoạn chuyển tiếp hòa âm.",
+        "Tạo sự căng thẳng trước khi giải quyết về hợp âm ổn định."
+      ],
+      "common_mistakes": [
+        "Nhầm dim7 với m7b5.",
+        "Nhầm hợp âm ba giảm với hợp âm bảy giảm.",
+        "Chỉ đếm số nốt mà không kiểm tra khoảng cách giữa chúng."
+      ],
+      "related_terms": [
+        "hop_am_giam",
+        "hop_am_bay",
+        "hop_am_bay_nua_giam"
+      ]
+    },
+    {
+      "id": "the_dao_hop_am",
+      "name": "Thể đảo của hợp âm",
+      "aliases": [
+        "đảo hợp âm",
+        "chord inversion",
+        "inversion",
+        "thế đảo",
+        "thể gốc",
+        "đảo một",
+        "đảo hai"
+      ],
+      "definition": "Thể đảo của hợp âm là cách sắp xếp lại các nốt của hợp âm sao cho nốt bass không còn là nốt gốc. Các nốt vẫn thuộc cùng một hợp âm nhưng vị trí thấp nhất thay đổi.",
+      "function": [
+        "Giúp đường bass chuyển động mềm mại hơn.",
+        "Hạn chế những bước nhảy quá lớn giữa các hợp âm.",
+        "Tạo sự đa dạng trong cách trình bày hòa thanh.",
+        "Giữ nguyên bản chất hợp âm nhưng thay đổi cách sắp xếp các nốt."
+      ],
+      "structure": {
+        "triad_inversions": [
+          {
+            "name": "Thế gốc",
+            "bass": "Nốt gốc",
+            "example": "C-E-G",
+            "notation": "C"
+          },
+          {
+            "name": "Đảo một",
+            "bass": "Nốt ba",
+            "example": "E-G-C",
+            "notation": "C/E"
+          },
+          {
+            "name": "Đảo hai",
+            "bass": "Nốt năm",
+            "example": "G-C-E",
+            "notation": "C/G"
+          }
+        ],
+        "seventh_chord_inversions": [
+          {
+            "name": "Thế gốc",
+            "bass": "Nốt gốc",
+            "notation_example": "C7"
+          },
+          {
+            "name": "Đảo một",
+            "bass": "Nốt ba",
+            "notation_example": "C7/E"
+          },
+          {
+            "name": "Đảo hai",
+            "bass": "Nốt năm",
+            "notation_example": "C7/G"
+          },
+          {
+            "name": "Đảo ba",
+            "bass": "Nốt bảy",
+            "notation_example": "C7/Bb"
+          }
+        ],
+        "slash_chord": "Ký hiệu dạng C/E nghĩa là hợp âm C được trình bày với nốt E làm bass."
+      },
+      "rules": [
+        "Xác định nốt thấp nhất của hợp âm để nhận biết thể đảo.",
+        "Đối với hợp âm ba, thế gốc có nốt gốc ở bass; đảo một có nốt ba ở bass; đảo hai có nốt năm ở bass.",
+        "Đối với hợp âm bảy, có thêm đảo ba với nốt bảy ở bass.",
+        "Các nốt của hợp âm có thể đổi vị trí hoặc lặp lại ở những quãng tám khác nhau.",
+        "Ký hiệu sau dấu gạch chéo thường cho biết nốt bass, không nhất thiết là nốt gốc của hợp âm."
+      ],
+      "examples": [
+        {
+          "question": "C/E là hợp âm gì?",
+          "answer": "C/E là hợp âm Đô trưởng ở thể đảo một, gồm các nốt C-E-G nhưng E nằm ở bass."
+        },
+        {
+          "question": "C/G là hợp âm gì?",
+          "answer": "C/G là hợp âm Đô trưởng ở thể đảo hai, có G làm nốt bass."
+        },
+        {
+          "question": "Hợp âm C có mấy thể?",
+          "answer": "Hợp âm ba C có ba cách sắp xếp cơ bản: thế gốc, đảo một và đảo hai."
+        }
+      ],
+      "application": [
+        "Phân tích đường bass.",
+        "Chọn cách chuyển hợp âm thuận tiện khi chơi nhạc cụ.",
+        "Viết phần đệm có chuyển động bass liên tục."
+      ],
+      "common_mistakes": [
+        "Nhầm nốt bass với nốt gốc.",
+        "Cho rằng C/E là một hợp âm hoàn toàn khác C.",
+        "Nhầm đảo hợp âm với việc thay đổi loại hợp âm."
+      ],
+      "related_terms": [
+        "hop_am_ba",
+        "hop_am_bay",
+        "bass",
+        "hop_am_rai"
+      ]
+    },
+    {
+      "id": "ky_hieu_hop_am",
+      "name": "Ký hiệu hợp âm",
+      "aliases": [
+        "chord symbols",
+        "ký hiệu chord",
+        "cách đọc tên hợp âm",
+        "ký hiệu C",
+        "ký hiệu Cm",
+        "ký hiệu C7"
+      ],
+      "definition": "Ký hiệu hợp âm là cách viết ngắn gọn tên và cấu tạo cơ bản của hợp âm bằng chữ cái, chữ số và các ký hiệu bổ sung. Chữ cái thường chỉ nốt gốc, còn các ký hiệu phía sau cho biết loại hợp âm hoặc âm được thêm vào.",
+      "function": [
+        "Giúp người chơi đọc hợp âm nhanh chóng.",
+        "Dùng trong bản nhạc, bảng hợp âm và tài liệu đệm hát.",
+        "Thể hiện loại hợp âm mà không cần viết đầy đủ từng nốt."
+      ],
+      "structure": {
+        "notation_system": "Tên hợp âm thường bắt đầu bằng chữ cái A, B, C, D, E, F hoặc G.",
+        "symbols": [
+          {"symbol": "C", "meaning": "Hợp âm C trưởng", "notes": "C-E-G"},
+          {"symbol": "Cm", "meaning": "Hợp âm C thứ", "notes": "C-Eb-G"},
+          {"symbol": "Cdim", "meaning": "Hợp âm C giảm", "notes": "C-Eb-Gb"},
+          {"symbol": "Caug", "meaning": "Hợp âm C tăng", "notes": "C-E-G#"},
+          {"symbol": "C7", "meaning": "Hợp âm C bảy át", "notes": "C-E-G-Bb"},
+          {"symbol": "Cmaj7", "meaning": "Hợp âm C bảy trưởng", "notes": "C-E-G-B"},
+          {"symbol": "Cm7", "meaning": "Hợp âm C bảy thứ", "notes": "C-Eb-G-Bb"},
+          {"symbol": "Cm7b5", "meaning": "Hợp âm C thứ bảy giảm năm hoặc nửa giảm", "notes": "C-Eb-Gb-Bb"},
+          {"symbol": "Cdim7", "meaning": "Hợp âm C bảy giảm", "notes": "C-Eb-Gb-A"},
+          {"symbol": "Csus2", "meaning": "Hợp âm C treo hai", "notes": "C-D-G"},
+          {"symbol": "Csus4", "meaning": "Hợp âm C treo bốn", "notes": "C-F-G"},
+          {"symbol": "Cadd9", "meaning": "Hợp âm C thêm nốt chín", "notes": "C-E-G-D"},
+          {"symbol": "C/E", "meaning": "Hợp âm C có E làm bass", "notes": "C-E-G, bass E"}
+        ]
+      },
+      "rules": [
+        "Chữ cái đầu tiên chỉ nốt gốc của hợp âm.",
+        "Tên hợp âm không có hậu tố thường được hiểu là hợp âm trưởng trong ngữ cảnh ký hiệu hợp âm.",
+        "Chữ m viết thường biểu thị hợp âm thứ.",
+        "Số 7 đứng riêng thường biểu thị hợp âm bảy át.",
+        "maj7 biểu thị hợp âm bảy trưởng.",
+        "m7 biểu thị hợp âm bảy thứ.",
+        "dim biểu thị hợp âm giảm; aug biểu thị hợp âm tăng.",
+        "Dấu gạch chéo cho biết nốt bass được yêu cầu.",
+        "Ký hiệu hợp âm cần được hiểu trong ngữ cảnh âm nhạc, không nên nhận diện một chữ cái đơn lẻ là hợp âm khi chưa có ngữ cảnh."
+      ],
+      "examples": [
+        {
+          "question": "C và Cm khác nhau thế nào?",
+          "answer": "C là C-E-G; Cm là C-Eb-G."
+        },
+        {
+          "question": "C7 và Cmaj7 khác nhau thế nào?",
+          "answer": "C7 có Bb, còn Cmaj7 có B tự nhiên."
+        },
+        {
+          "question": "Dấu gạch chéo trong C/E có ý nghĩa gì?",
+          "answer": "E là nốt bass của hợp âm C."
+        }
+      ],
+      "application": [
+        "Đọc bảng hợp âm của bài hát.",
+        "Tra cứu cấu tạo hợp âm từ ký hiệu.",
+        "Chuyển ký hiệu hợp âm thành tên các nốt."
+      ],
+      "common_mistakes": [
+        "Nhầm C7 với Cmaj7.",
+        "Nhầm m7 với maj7.",
+        "Nhầm C/E là hợp âm E trưởng.",
+        "Nhận diện chữ C trong mọi ngữ cảnh là hợp âm C."
+      ],
+      "related_terms": [
+        "hop_am_truong",
+        "hop_am_thu",
+        "hop_am_bay",
+        "hop_am_sus",
+        "hop_am_add"
+      ]
+    },
+    {
+      "id": "hop_am_trong_giong_truong",
+      "name": "Các hợp âm trong giọng trưởng",
+      "aliases": [
+        "hợp âm trong gam trưởng",
+        "diatonic chords major",
+        "hợp âm bậc I",
+        "hợp âm bậc II",
+        "hợp âm chủ",
+        "hợp âm át",
+        "hợp âm hạ át"
+      ],
+      "definition": "Trong một giọng trưởng, các hợp âm ba cơ bản được hình thành bằng cách lấy các nốt của gam trưởng và xếp chồng các nốt cách nhau một bậc. Những hợp âm này được gọi là hợp âm diatonic của giọng trưởng.",
+      "function": [
+        "Tạo hệ thống hòa thanh cơ bản của một giọng trưởng.",
+        "Giúp xác định các hợp âm phù hợp với giai điệu thuộc giọng.",
+        "Tạo quan hệ chức năng chủ, hạ át và át."
+      ],
+      "structure": {
+        "scale_example": {
+          "key": "C trưởng",
+          "notes": ["C", "D", "E", "F", "G", "A", "B"]
+        },
+        "diatonic_triads": [
+          {"degree": "I", "chord": "C", "notes": ["C", "E", "G"], "type": "Trưởng", "function": "Chủ"},
+          {"degree": "ii", "chord": "Dm", "notes": ["D", "F", "A"], "type": "Thứ", "function": "Hạ át"},
+          {"degree": "iii", "chord": "Em", "notes": ["E", "G", "B"], "type": "Thứ", "function": "Có thể mang chức năng trung gian"},
+          {"degree": "IV", "chord": "F", "notes": ["F", "A", "C"], "type": "Trưởng", "function": "Hạ át"},
+          {"degree": "V", "chord": "G", "notes": ["G", "B", "D"], "type": "Trưởng", "function": "Át"},
+          {"degree": "vi", "chord": "Am", "notes": ["A", "C", "E"], "type": "Thứ", "function": "Chủ thay thế hoặc trung gian"},
+          {"degree": "vii°", "chord": "Bdim", "notes": ["B", "D", "F"], "type": "Giảm", "function": "Dẫn về chủ"}
+        ],
+        "functional_groups": {
+          "tonic": ["I", "vi", "iii"],
+          "predominant_or_subdominant": ["ii", "IV"],
+          "dominant": ["V", "vii°"]
+        }
+      },
+      "rules": [
+        "Trong giọng trưởng, cấu trúc hợp âm ba diatonic cơ bản theo thứ tự là: trưởng - thứ - thứ - trưởng - trưởng - thứ - giảm.",
+        "Bậc I là hợp âm chủ.",
+        "Bậc V là hợp âm át.",
+        "Bậc IV và ii thường có chức năng hạ át.",
+        "Chức năng hòa thanh có thể thay đổi theo ngữ cảnh và cách viết nhạc.",
+        "Khi dùng hợp âm bảy diatonic, cần thêm một nốt cách nốt gốc ba bậc trong gam."
+      ],
+      "examples": [
+        {
+          "question": "Trong giọng C trưởng, hợp âm bậc II là gì?",
+          "answer": "Dm gồm D-F-A."
+        },
+        {
+          "question": "Trong giọng C trưởng, hợp âm bậc V là gì?",
+          "answer": "G trưởng gồm G-B-D."
+        },
+        {
+          "question": "Trong giọng C trưởng, hợp âm bậc VII là gì?",
+          "answer": "Bdim gồm B-D-F."
+        }
+      ],
+      "application": [
+        "Tìm hợp âm đệm cho bài hát trong một giọng trưởng.",
+        "Phân tích tiến hành hòa thanh.",
+        "Nhận biết chức năng của hợp âm trong câu nhạc."
+      ],
+      "common_mistakes": [
+        "Cho rằng mọi hợp âm trong một giọng đều là hợp âm trưởng.",
+        "Nhầm bậc II với hợp âm trưởng.",
+        "Không phân biệt số La Mã viết hoa và viết thường."
+      ],
+      "related_terms": [
+        "gam_truong",
+        "hop_am_chu",
+        "hop_am_at",
+        "hop_am_ha_at",
+        "tien_hanh_hoa_am"
+      ]
+    },
+    {
+      "id": "hop_am_trong_giong_thu",
+      "name": "Các hợp âm trong giọng thứ",
+      "aliases": [
+        "hợp âm trong gam thứ",
+        "diatonic chords minor",
+        "hợp âm giọng thứ",
+        "hợp âm bậc trong giọng thứ"
+      ],
+      "definition": "Các hợp âm trong giọng thứ được hình thành từ những nốt của gam thứ bằng cách xếp chồng các nốt cách nhau một bậc. Cấu tạo cụ thể phụ thuộc vào dạng gam thứ tự nhiên, hòa thanh hoặc giai điệu.",
+      "function": [
+        "Tạo hệ thống hòa thanh của giọng thứ.",
+        "Xác định hợp âm chủ và các hợp âm liên quan.",
+        "Tạo chuyển động hòa thanh đặc trưng của nhạc ở giọng thứ."
+      ],
+      "structure": {
+        "natural_minor_example": {
+          "key": "A thứ tự nhiên",
+          "notes": ["A", "B", "C", "D", "E", "F", "G"],
+          "triads": [
+            {"degree": "i", "chord": "Am", "notes": ["A", "C", "E"], "type": "Thứ"},
+            {"degree": "ii°", "chord": "Bdim", "notes": ["B", "D", "F"], "type": "Giảm"},
+            {"degree": "III", "chord": "C", "notes": ["C", "E", "G"], "type": "Trưởng"},
+            {"degree": "iv", "chord": "Dm", "notes": ["D", "F", "A"], "type": "Thứ"},
+            {"degree": "v", "chord": "Em", "notes": ["E", "G", "B"], "type": "Thứ"},
+            {"degree": "VI", "chord": "F", "notes": ["F", "A", "C"], "type": "Trưởng"},
+            {"degree": "VII", "chord": "G", "notes": ["G", "B", "D"], "type": "Trưởng"}
+          ]
+        },
+        "harmonic_minor_note": "Trong A thứ hòa thanh, nốt G được nâng lên G#. Khi đó hợp âm bậc V trở thành E trưởng gồm E-G#-B, tạo lực hút mạnh hơn về Am.",
+        "melodic_minor_note": "Gam thứ giai điệu có cách nâng bậc VI và VII khi đi lên theo quy tắc lý thuyết truyền thống. Việc xây dựng hợp âm cần xét chính xác dạng gam và chiều chuyển động."
+      },
+      "rules": [
+        "Trong giọng thứ tự nhiên, hợp âm bậc I là hợp âm thứ.",
+        "Hợp âm bậc V trong giọng thứ tự nhiên thường là hợp âm thứ.",
+        "Khi nâng bậc VII trong gam thứ hòa thanh, hợp âm bậc V trở thành hợp âm trưởng.",
+        "Không được áp dụng máy móc một bảng hợp âm duy nhất cho mọi dạng gam thứ.",
+        "Cần xác định giọng thứ tự nhiên, hòa thanh hay giai điệu trước khi phân tích."
+      ],
+      "examples": [
+        {
+          "question": "Trong A thứ tự nhiên, hợp âm bậc I là gì?",
+          "answer": "Am gồm A-C-E."
+        },
+        {
+          "question": "Trong A thứ tự nhiên, hợp âm bậc V là gì?",
+          "answer": "Em gồm E-G-B."
+        },
+        {
+          "question": "Trong A thứ hòa thanh, hợp âm bậc V là gì?",
+          "answer": "E trưởng gồm E-G#-B."
+        }
+      ],
+      "application": [
+        "Phân tích hòa thanh trong giọng thứ.",
+        "Tìm hợp âm đệm cho bài hát giọng thứ.",
+        "So sánh vai trò của hợp âm át trong giọng thứ tự nhiên và hòa thanh."
+      ],
+      "common_mistakes": [
+        "Cho rằng hợp âm bậc V trong mọi dạng gam thứ đều giống nhau.",
+        "Quên nâng bậc VII khi phân tích gam thứ hòa thanh.",
+        "Nhầm hợp âm chủ Am với hợp âm trưởng C."
+      ],
+      "related_terms": [
+        "gam_thu",
+        "gam_thu_tu_nhien",
+        "gam_thu_hoa_thanh",
+        "gam_thu_giai_dieu",
+        "hop_am_at"
+      ]
+    },
+    {
+      "id": "hop_am_rai",
+      "name": "Hợp âm rải",
+      "aliases": [
+        "arpeggio",
+        "rải hợp âm",
+        "đánh hợp âm rải",
+        "chạy nốt hợp âm"
+      ],
+      "definition": "Hợp âm rải là cách trình bày các nốt của một hợp âm lần lượt thay vì vang lên đồng thời. Các nốt thường được chơi theo chiều đi lên, đi xuống hoặc theo một mẫu tiết tấu nhất định.",
+      "function": [
+        "Tạo chuyển động và sự mềm mại trong phần đệm.",
+        "Làm rõ từng nốt cấu thành hợp âm.",
+        "Tạo hình thức biểu diễn đa dạng trên đàn piano, guitar và các nhạc cụ khác."
+      ],
+      "structure": {
+        "simultaneous_chord": "C-E-G được vang lên cùng lúc.",
+        "ascending_arpeggio": "C-E-G-C.",
+        "descending_arpeggio": "C-G-E-C.",
+        "note": "Cách rải có thể lặp lại nốt ở quãng tám khác nhau hoặc thay đổi theo tiết tấu."
+      },
+      "rules": [
+        "Các nốt được sử dụng phải thuộc hợp âm đang trình bày, trừ trường hợp có nốt trang trí hoặc nốt ngoài hợp âm.",
+        "Có thể rải từ thấp lên cao hoặc từ cao xuống thấp.",
+        "Thứ tự rải không làm thay đổi tên hợp âm nếu vẫn sử dụng cùng tập hợp nốt và chức năng hòa thanh.",
+        "Cần phân biệt rải hợp âm với chạy gam."
+      ],
+      "examples": [
+        {
+          "question": "Rải hợp âm C trưởng theo chiều đi lên như thế nào?",
+          "answer": "Có thể chơi C-E-G-C."
+        },
+        {
+          "question": "Rải hợp âm Am gồm những nốt nào?",
+          "answer": "A-C-E, có thể chơi A-C-E-A."
+        },
+        {
+          "question": "Hợp âm rải khác hợp âm đánh đồng thời thế nào?",
+          "answer": "Hợp âm đánh đồng thời làm các nốt vang lên cùng lúc; hợp âm rải làm các nốt vang lên lần lượt."
+        }
+      ],
+      "application": [
+        "Đệm hát bằng đàn guitar hoặc piano.",
+        "Tạo phần đệm có chuyển động.",
+        "Luyện nhận diện cấu tạo hợp âm."
+      ],
+      "common_mistakes": [
+        "Nhầm hợp âm rải với gam.",
+        "Cho rằng rải hợp âm làm thay đổi tên hợp âm.",
+        "Chơi các nốt không thuộc hợp âm mà không nhận biết đó là nốt trang trí hoặc nốt ngoài hợp âm."
+      ],
+      "related_terms": [
+        "hop_am",
+        "hop_am_ba",
+        "the_dao_hop_am",
+        "tiet_tau"
+      ]
+    },
+    {
+      "id": "hop_am_sus",
+      "name": "Hợp âm treo Sus2 và Sus4",
+      "aliases": [
+        "sus chord",
+        "suspended chord",
+        "sus2",
+        "sus4",
+        "hợp âm treo"
+      ],
+      "definition": "Hợp âm sus là hợp âm trong đó nốt ba của hợp âm trưởng hoặc thứ được thay thế bằng nốt hai hoặc nốt bốn tính từ nốt gốc. Vì không có nốt ba, hợp âm sus thường không thể hiện rõ tính trưởng hoặc thứ theo cách thông thường.",
+      "function": [
+        "Tạo màu sắc hòa thanh mở và khác biệt.",
+        "Tạo cảm giác chờ đợi trước khi chuyển về hợp âm trưởng hoặc thứ.",
+        "Được dùng trong phần đệm và sáng tác nhạc."
+      ],
+      "structure": {
+        "sus2": {
+          "formula": "1 - 2 - 5",
+          "semitone_formula": [0, 2, 7],
+          "example": "Csus2 = C-D-G",
+          "explanation": "Nốt E của C trưởng được thay bằng D."
+        },
+        "sus4": {
+          "formula": "1 - 4 - 5",
+          "semitone_formula": [0, 5, 7],
+          "example": "Csus4 = C-F-G",
+          "explanation": "Nốt E của C trưởng được thay bằng F."
+        }
+      },
+      "rules": [
+        "Sus2 sử dụng bậc hai thay cho bậc ba.",
+        "Sus4 sử dụng bậc bốn thay cho bậc ba.",
+        "Hợp âm sus không giống hợp âm add.",
+        "Csus4 không đồng nghĩa với Cadd4 vì cách hiểu và cấu tạo có thể khác nhau."
+      ],
+      "examples": [
+        {
+          "question": "Csus2 gồm những nốt nào?",
+          "answer": "C-D-G."
+        },
+        {
+          "question": "Csus4 gồm những nốt nào?",
+          "answer": "C-F-G."
+        },
+        {
+          "question": "Csus4 khác C trưởng ở đâu?",
+          "answer": "C trưởng có C-E-G, còn Csus4 có C-F-G. Nốt E được thay bằng F."
+        }
+      ],
+      "application": [
+        "Tạo màu sắc hòa thanh trong nhạc hiện đại.",
+        "Tạo chuyển động từ hợp âm sus về hợp âm trưởng.",
+        "Sử dụng trong phần đệm guitar và piano."
+      ],
+      "common_mistakes": [
+        "Cho rằng sus4 có cả nốt ba và nốt bốn.",
+        "Nhầm sus2 với add9.",
+        "Nhầm sus4 với hợp âm trưởng có thêm nốt F."
+      ],
+      "related_terms": [
+        "hop_am_truong",
+        "hop_am_add",
+        "quang_hai",
+        "quang_bon"
+      ]
+    },
+    {
+      "id": "hop_am_add",
+      "name": "Hợp âm thêm nốt Add",
+      "aliases": [
+        "add chord",
+        "add9",
+        "Cadd9",
+        "hợp âm thêm nốt",
+        "hợp âm cộng nốt"
+      ],
+      "definition": "Hợp âm add là hợp âm được bổ sung thêm một nốt vào cấu tạo cơ bản mà không nhất thiết phải bổ sung các nốt mở rộng trung gian. Ví dụ, add9 là hợp âm có thêm nốt bậc chín nhưng vẫn giữ nốt ba của hợp âm.",
+      "function": [
+        "Làm phong phú màu sắc hòa thanh.",
+        "Tạo thêm âm thanh mở rộng nhưng vẫn giữ đặc điểm cơ bản của hợp âm gốc.",
+        "Thường được dùng trong đệm hát và nhạc hiện đại."
+      ],
+      "structure": {
+        "add9": {
+          "formula": "1 - 3 - 5 - 9",
+          "example": "Cadd9 = C-E-G-D",
+          "explanation": "Hợp âm C trưởng C-E-G được thêm nốt D, là bậc hai ở quãng tám cao hơn."
+        },
+        "minor_add9": {
+          "example": "Cm(add9) = C-Eb-G-D",
+          "explanation": "Hợp âm Cm được thêm nốt D nhưng vẫn giữ Eb."
+        },
+        "difference_from_sus2": "Cadd9 gồm C-E-G-D và vẫn giữ nốt E; Csus2 gồm C-D-G và thay nốt E bằng D."
+      },
+      "rules": [
+        "Ký hiệu add9 biểu thị thêm nốt chín.",
+        "Nốt ba của hợp âm vẫn được giữ trong hợp âm add9.",
+        "Không được nhầm add9 với hợp âm 9 đầy đủ.",
+        "Hợp âm 9 đầy đủ thường bao gồm cả nốt bảy và nốt chín, trong khi add9 không bắt buộc có nốt bảy."
+      ],
+      "examples": [
+        {
+          "question": "Cadd9 gồm những nốt nào?",
+          "answer": "C-E-G-D."
+        },
+        {
+          "question": "Cm(add9) gồm những nốt nào?",
+          "answer": "C-Eb-G-D."
+        },
+        {
+          "question": "Cadd9 khác Csus2 như thế nào?",
+          "answer": "Cadd9 có C-E-G-D, còn Csus2 có C-D-G. Cadd9 giữ nốt ba E, Csus2 thay nốt ba bằng D."
+        }
+      ],
+      "application": [
+        "Tạo màu sắc hòa thanh phong phú.",
+        "Sử dụng trong phần đệm guitar và piano.",
+        "Phân biệt các hợp âm mở rộng và hợp âm thay thế nốt."
+      ],
+      "common_mistakes": [
+        "Nhầm add9 với sus2.",
+        "Nhầm add9 với hợp âm 9 có nốt bảy.",
+        "Bỏ nốt ba khi xây dựng hợp âm add9."
+      ],
+      "related_terms": [
+        "hop_am_sus",
+        "hop_am_bay",
+        "hop_am_mo_rong"
+      ]
+    },
+    {
+      "id": "chuc_nang_hoa_am",
+      "name": "Chức năng hòa thanh của hợp âm",
+      "aliases": [
+        "chức năng hợp âm",
+        "chức năng hòa âm",
+        "tonic",
+        "dominant",
+        "subdominant",
+        "hợp âm chủ",
+        "hợp âm át",
+        "hợp âm hạ át"
+      ],
+      "definition": "Chức năng hòa thanh là vai trò của một hợp âm trong mối quan hệ với giọng nhạc và các hợp âm xung quanh. Trong hệ thống hòa thanh cơ bản, ba nhóm chức năng quan trọng là chủ, hạ át và át.",
+      "function": [
+        "Giải thích vai trò của từng hợp âm trong câu nhạc.",
+        "Giúp hiểu vì sao một số hợp âm tạo cảm giác ổn định, còn một số hợp âm tạo cảm giác cần chuyển tiếp.",
+        "Là cơ sở để phân tích và xây dựng tiến hành hòa thanh."
+      ],
+      "structure": {
+        "groups": [
+          {
+            "name": "Chức năng chủ",
+            "english": "Tonic",
+            "roman_numerals": ["I", "vi", "iii"],
+            "description": "Nhóm hợp âm có xu hướng tạo cảm giác ổn định. Hợp âm I là đại diện chính."
+          },
+          {
+            "name": "Chức năng hạ át",
+            "english": "Predominant hoặc Subdominant",
+            "roman_numerals": ["ii", "IV"],
+            "description": "Nhóm hợp âm thường tạo chuyển động hướng tới nhóm át."
+          },
+          {
+            "name": "Chức năng át",
+            "english": "Dominant",
+            "roman_numerals": ["V", "vii°"],
+            "description": "Nhóm hợp âm tạo sức căng và thường hướng về nhóm chủ."
+          }
+        ],
+        "example_in_c_major": [
+          {"chord": "C", "function": "Chủ"},
+          {"chord": "F", "function": "Hạ át"},
+          {"chord": "G7", "function": "Át"},
+          {"chord": "C", "function": "Chủ"}
+        ]
+      },
+      "rules": [
+        "Chức năng hòa thanh phụ thuộc vào giọng và ngữ cảnh, không chỉ phụ thuộc tên hợp âm.",
+        "Một hợp âm có thể đảm nhiệm vai trò khác nhau khi đặt trong các giọng khác nhau.",
+        "Tiến hành hạ át - át - chủ là mô hình quan trọng trong hòa thanh truyền thống.",
+        "Các hợp âm thay thế có thể đảm nhiệm chức năng gần với nhóm chủ, hạ át hoặc át."
+      ],
+      "examples": [
+        {
+          "progression": "C - F - G7 - C",
+          "analysis": "Trong giọng C trưởng, C là hợp âm chủ, F là hạ át, G7 là át và C là chủ khi kết thúc."
+        },
+        {
+          "question": "Hợp âm chủ trong giọng C trưởng là gì?",
+          "answer": "C trưởng, gồm C-E-G."
+        },
+        {
+          "question": "Hợp âm át trong giọng C trưởng là gì?",
+          "answer": "G trưởng hoặc G7 tùy cách hòa âm."
+        }
+      ],
+      "application": [
+        "Phân tích tiến hành hợp âm.",
+        "Xây dựng phần đệm cho bài hát.",
+        "Giải thích cảm giác ổn định và căng thẳng trong âm nhạc."
+      ],
+      "common_mistakes": [
+        "Cho rằng hợp âm chủ luôn là hợp âm đầu tiên xuất hiện trong bản nhạc.",
+        "Cho rằng hợp âm át luôn phải là hợp âm bảy át.",
+        "Xác định chức năng chỉ dựa trên tên hợp âm mà không xác định giọng."
+      ],
+      "related_terms": [
+        "hop_am_trong_giong_truong",
+        "hop_am_trong_giong_thu",
+        "hop_am_chu",
+        "hop_am_at",
+        "tien_hanh_hoa_am"
+      ]
+    },
+    {
+      "id": "tien_hanh_hoa_am",
+      "name": "Tiến hành hợp âm",
+      "aliases": [
+        "chord progression",
+        "vòng hợp âm",
+        "chuỗi hợp âm",
+        "chuyển hợp âm",
+        "tiến hành hòa thanh"
+      ],
+      "definition": "Tiến hành hợp âm là sự nối tiếp của các hợp âm theo một trật tự nhất định trong bản nhạc. Sự thay đổi hợp âm góp phần tạo nên cấu trúc hòa thanh, cảm giác chuyển động và điểm kết thúc của câu nhạc.",
+      "function": [
+        "Tạo nền hòa thanh cho giai điệu.",
+        "Tổ chức sự chuyển động và liên kết giữa các câu nhạc.",
+        "Tạo cảm giác kết thúc, tiếp tục hoặc chờ đợi.",
+        "Làm rõ giọng và trung tâm hòa thanh của bản nhạc."
+      ],
+      "structure": {
+        "common_progressions_in_c_major": [
+          {
+            "progression": "C - F - G - C",
+            "roman_numerals": "I - IV - V - I",
+            "description": "Tiến hành cơ bản từ chủ đến hạ át, át và trở về chủ."
+          },
+          {
+            "progression": "C - Am - F - G",
+            "roman_numerals": "I - vi - IV - V",
+            "description": "Một vòng hợp âm thường gặp trong nhạc phổ thông."
+          },
+          {
+            "progression": "Am - F - C - G",
+            "roman_numerals": "vi - IV - I - V",
+            "description": "Một cách sắp xếp khác của các hợp âm diatonic trong C trưởng."
+          },
+          {
+            "progression": "Dm - G7 - C",
+            "roman_numerals": "ii - V7 - I",
+            "description": "Tiến hành hạ át - át - chủ."
+          }
+        ]
+      },
+      "rules": [
+        "Cần xác định giọng nhạc trước khi phân tích chức năng các hợp âm.",
+        "Không có một vòng hợp âm duy nhất phù hợp với mọi bài hát.",
+        "Việc chọn hợp âm cần xét giai điệu, nhịp điệu, cấu trúc câu nhạc và phong cách.",
+        "Một hợp âm có thể được thay thế bằng hợp âm khác có chức năng tương đồng trong một số ngữ cảnh."
+      ],
+      "examples": [
+        {
+          "question": "Vòng hợp âm C-F-G-C có ý nghĩa gì?",
+          "answer": "Đây là tiến hành I-IV-V-I trong giọng C trưởng."
+        },
+        {
+          "question": "Dm-G7-C thuộc kiểu tiến hành nào?",
+          "answer": "Đây là tiến hành ii-V7-I, thường gặp trong hòa thanh."
+        }
+      ],
+      "application": [
+        "Đệm hát.",
+        "Phân tích cấu trúc hòa thanh.",
+        "Sáng tác và phối khí."
+      ],
+      "common_mistakes": [
+        "Chọn hợp âm chỉ dựa trên cảm tính mà không xét nốt giai điệu.",
+        "Cho rằng mọi bài hát đều phải sử dụng cùng một vòng hợp âm.",
+        "Không xác định giọng trước khi gán số La Mã cho hợp âm."
+      ],
+      "related_terms": [
+        "chuc_nang_hoa_am",
+        "hop_am_chu",
+        "hop_am_at",
+        "gam_giong"
+      ]
+    },
+    {
+      "id": "hop_am_mo_rong",
+      "name": "Hợp âm mở rộng",
+      "aliases": [
+        "extended chords",
+        "hợp âm 9",
+        "hợp âm 11",
+        "hợp âm 13",
+        "ninth chord",
+        "eleventh chord",
+        "thirteenth chord"
+      ],
+      "definition": "Hợp âm mở rộng là hợp âm được phát triển bằng cách tiếp tục xếp chồng các quãng ba lên trên hợp âm bảy để tạo thêm các âm bậc chín, mười một hoặc mười ba.",
+      "function": [
+        "Tạo màu sắc hòa thanh phong phú.",
+        "Bổ sung các âm mở rộng cho hợp âm cơ bản.",
+        "Được sử dụng nhiều trong hòa thanh hiện đại và jazz."
+      ],
+      "structure": {
+        "extensions": [
+          {
+            "name": "Hợp âm 9",
+            "description": "Có thêm bậc 9 bên cạnh các thành phần của hợp âm bảy.",
+            "example": "Cmaj9 có các âm cơ bản C-E-G-B-D."
+          },
+          {
+            "name": "Hợp âm 11",
+            "description": "Mở rộng thêm bậc 11.",
+            "example": "C11 có thể chứa C-E-G-Bb-D-F, nhưng cách lược bỏ hoặc thay đổi nốt phụ thuộc ngữ cảnh."
+          },
+          {
+            "name": "Hợp âm 13",
+            "description": "Mở rộng thêm bậc 13.",
+            "example": "C13 có thể chứa C-E-G-Bb-D-F-A, nhưng khi biểu diễn thực tế thường lược bỏ một số nốt."
+          }
+        ]
+      },
+      "rules": [
+        "Các bậc 9, 11 và 13 là những bậc mở rộng tính từ nốt gốc.",
+        "Cần phân biệt hợp âm add9 với hợp âm 9 đầy đủ.",
+        "Trong thực hành, một số nốt có thể được lược bỏ để hợp âm dễ chơi và tránh âm thanh quá dày.",
+        "Cấu tạo thực tế phụ thuộc loại hợp âm nền và ký hiệu cụ thể."
+      ],
+      "examples": [
+        {
+          "question": "Cadd9 khác Cmaj9 như thế nào?",
+          "answer": "Cadd9 là C-E-G-D, không bắt buộc có nốt bảy. Cmaj9 có các thành phần C-E-G-B-D."
+        },
+        {
+          "question": "C13 có nghĩa là gì?",
+          "answer": "C13 là hợp âm mở rộng đến bậc 13, thường được hiểu là hợp âm bảy át có thêm các âm mở rộng phù hợp."
+        }
+      ],
+      "application": [
+        "Phân tích hòa thanh mở rộng.",
+        "Sáng tác và phối khí.",
+        "Đệm các phong cách âm nhạc hiện đại."
+      ],
+      "common_mistakes": [
+        "Nhầm add9 với hợp âm 9.",
+        "Cho rằng mọi hợp âm 13 phải luôn chơi đủ bảy nốt.",
+        "Không xét loại hợp âm nền khi đọc ký hiệu mở rộng."
+      ],
+      "related_terms": [
+        "hop_am_bay",
+        "hop_am_add",
+        "hop_am_sus",
+        "hoa_thanh_hien_dai"
+      ]
+    },
+    {
+      "id": "nhan_dien_hop_am",
+      "name": "Phương pháp xác định và nhận diện hợp âm",
+      "aliases": [
+        "cách xác định hợp âm",
+        "cách tìm hợp âm",
+        "nhận diện hợp âm",
+        "xác định các nốt trong hợp âm",
+        "phân tích hợp âm"
+      ],
+      "definition": "Xác định hợp âm là quá trình phân tích các nốt nhạc để tìm nốt gốc, loại quãng và cấu tạo hợp âm. Có thể thực hiện bằng cách xét khoảng cách giữa các nốt hoặc đối chiếu với công thức của các loại hợp âm.",
+      "function": [
+        "Giúp người học tự xây dựng hợp âm từ một nốt gốc.",
+        "Giúp nhận biết tên hợp âm khi biết các nốt cấu thành.",
+        "Hỗ trợ phân tích hòa thanh và đọc bản nhạc."
+      ],
+      "structure": {
+        "procedure": [
+          {
+            "step": 1,
+            "name": "Xác định các nốt",
+            "description": "Đọc chính xác tên các nốt và dấu hóa của chúng."
+          },
+          {
+            "step": 2,
+            "name": "Sắp xếp về dạng cơ bản",
+            "description": "Nếu cần, sắp xếp các nốt theo thứ tự gần nhau để nhận biết cấu trúc quãng."
+          },
+          {
+            "step": 3,
+            "name": "Tìm nốt gốc",
+            "description": "Xét cách các nốt có thể được xếp chồng thành các quãng ba."
+          },
+          {
+            "step": 4,
+            "name": "Xác định các quãng",
+            "description": "Kiểm tra quãng ba trưởng, thứ và quãng năm."
+          },
+          {
+            "step": 5,
+            "name": "Đối chiếu công thức",
+            "description": "So sánh với công thức trưởng, thứ, giảm, tăng hoặc hợp âm bảy."
+          },
+          {
+            "step": 6,
+            "name": "Xác định thể đảo",
+            "description": "Nếu nốt bass không phải nốt gốc, xác định đó là thể đảo phù hợp."
+          }
+        ],
+        "formula_reference": [
+          {"type": "Trưởng", "formula": "0-4-7"},
+          {"type": "Thứ", "formula": "0-3-7"},
+          {"type": "Giảm", "formula": "0-3-6"},
+          {"type": "Tăng", "formula": "0-4-8"},
+          {"type": "Bảy át", "formula": "0-4-7-10"},
+          {"type": "Bảy trưởng", "formula": "0-4-7-11"},
+          {"type": "Bảy thứ", "formula": "0-3-7-10"}
+        ]
+      },
+      "rules": [
+        "Không được chỉ dựa vào số lượng nốt để xác định hợp âm.",
+        "Cần xét quan hệ giữa các nốt và cách viết tên nốt.",
+        "Một tập hợp cao độ có thể được diễn giải khác nhau tùy nốt gốc và ngữ cảnh hòa âm.",
+        "Khi gặp hợp âm đảo, cần sắp xếp lại các nốt để tìm cấu trúc gốc.",
+        "Cần xét dấu hóa trước khi tính khoảng cách nửa cung."
+      ],
+      "examples": [
+        {
+          "question": "Các nốt C-E-G tạo thành hợp âm gì?",
+          "answer": "C trưởng vì có công thức 0-4-7."
+        },
+        {
+          "question": "Các nốt A-C-E tạo thành hợp âm gì?",
+          "answer": "A thứ vì có công thức 0-3-7."
+        },
+        {
+          "question": "Các nốt B-D-F tạo thành hợp âm gì?",
+          "answer": "B giảm vì có công thức 0-3-6."
+        },
+        {
+          "question": "Các nốt E-G-C có thể là hợp âm gì?",
+          "answer": "Đây có thể là hợp âm C trưởng ở thể đảo một vì các nốt vẫn là C-E-G và E nằm ở bass."
+        }
+      ],
+      "application": [
+        "Giải bài tập nhận diện hợp âm.",
+        "Phân tích các hợp âm trong bản nhạc.",
+        "Xây dựng công cụ tra cứu hợp âm cho MELody AI."
+      ],
+      "common_mistakes": [
+        "Bỏ qua dấu thăng và dấu giáng.",
+        "Không nhận ra hợp âm đảo.",
+        "Chỉ xét khoảng cách nửa cung mà không xét cách viết tên nốt.",
+        "Nhầm một tập hợp nốt với một hợp âm duy nhất mà không xét ngữ cảnh."
+      ],
+      "related_terms": [
+        "hop_am_ba",
+        "hop_am_truong",
+        "hop_am_thu",
+        "the_dao_hop_am",
+        "ky_hieu_hop_am"
+      ]
+    }
+  ]
+}

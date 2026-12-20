@@ -1,0 +1,779 @@
+
+{
+  "category_id": "ky_hieu_dieu_huong",
+  "category_name": "Ký hiệu điều hướng bản nhạc",
+  "description": "Kiến thức về các ký hiệu và chỉ dẫn điều hướng trong bản nhạc, giúp người biểu diễn xác định thứ tự trình bày các đoạn nhạc, vị trí lặp lại, vị trí quay về, đoạn kết và cách thực hiện các chỉ dẫn đặc biệt trong quá trình đọc bản nhạc.",
+  "version": "1.0",
+  "language": "vi",
+  "knowledge_units": [
+    {
+      "id": "dieu_huong_khai_niem",
+      "name": "Khái niệm ký hiệu điều hướng bản nhạc",
+      "aliases": [
+        "ký hiệu điều hướng",
+        "ký hiệu chỉ dẫn bản nhạc",
+        "music navigation symbols",
+        "navigation signs"
+      ],
+      "definition": "Ký hiệu điều hướng bản nhạc là các dấu hiệu hoặc chỉ dẫn được ghi trong bản nhạc nhằm quy định thứ tự trình bày các đoạn nhạc. Chúng cho biết người biểu diễn cần lặp lại đoạn nào, quay về vị trí nào, bỏ qua đoạn nào, chuyển đến đoạn kết hoặc dừng tại vị trí xác định. Nhờ các ký hiệu này, bản nhạc có thể được trình bày theo một cấu trúc linh hoạt mà không cần viết lại toàn bộ những đoạn nhạc bị lặp.",
+      "function": [
+        "Quy định thứ tự trình bày các phần của bản nhạc.",
+        "Giảm việc phải ghi lại nhiều lần những đoạn nhạc giống nhau.",
+        "Hướng dẫn người biểu diễn quay lại hoặc chuyển tiếp giữa các phần.",
+        "Xác định vị trí kết thúc của tác phẩm hoặc một đoạn nhạc.",
+        "Giúp bản nhạc có cấu trúc rõ ràng và tiết kiệm không gian ký âm."
+      ],
+      "structure": {
+        "repeat_symbols": "Các dấu lặp lại, yêu cầu trình bày lại một đoạn nhạc.",
+        "return_instructions": "Các chỉ dẫn quay về vị trí trước đó, chẳng hạn D.C. và D.S.",
+        "ending_instructions": "Các chỉ dẫn kết thúc hoặc chuyển đến đoạn kết, chẳng hạn Fine và Coda.",
+        "special_instructions": "Các ký hiệu đặc biệt như Fermata, có ảnh hưởng đến cách thực hiện âm nhạc nhưng không nhất thiết làm thay đổi thứ tự các ô nhịp."
+      },
+      "rules": [
+        "Phải đọc các ký hiệu điều hướng theo đúng thứ tự xuất hiện và quan hệ giữa chúng.",
+        "Không phải mọi ký hiệu điều hướng đều yêu cầu lặp lại toàn bộ bản nhạc.",
+        "Một chỉ dẫn có thể yêu cầu người biểu diễn bỏ qua một đoạn đã được trình bày ở lần trước.",
+        "Cần phân biệt ký hiệu điều hướng với ký hiệu biểu thị sắc thái, tốc độ hoặc kỹ thuật biểu diễn."
+      ],
+      "examples": [
+        "Một đoạn nhạc có dấu lặp ở đầu và cuối sẽ được trình bày lại theo chỉ dẫn của dấu lặp.",
+        "Một bản nhạc có chỉ dẫn D.C. al Fine yêu cầu quay về đầu bản nhạc và chơi đến vị trí Fine.",
+        "Một bản nhạc có chỉ dẫn D.S. al Coda yêu cầu quay về dấu Segno, sau đó chuyển đến Coda tại vị trí được chỉ định."
+      ],
+      "application": [
+        "Đọc và biểu diễn bản nhạc có nhiều đoạn lặp.",
+        "Xác định thứ tự trình bày các phần trong một tác phẩm.",
+        "Phân tích cấu trúc hình thức của bản nhạc.",
+        "Giải thích ý nghĩa của các chỉ dẫn điều hướng trong bản nhạc."
+      ],
+      "common_mistakes": [
+        "Cho rằng tất cả các dấu điều hướng đều có chức năng lặp lại.",
+        "Nhầm lẫn giữa dấu lặp và chỉ dẫn quay về đầu bản nhạc.",
+        "Không chú ý đến điều kiện chuyển sang Coda hoặc kết thúc tại Fine.",
+        "Đọc bản nhạc theo thứ tự từ đầu đến cuối mà không thực hiện các chỉ dẫn điều hướng."
+      ],
+      "related_terms": [
+        "dau_lap_lai",
+        "da_capo",
+        "dal_segno",
+        "coda",
+        "fine"
+      ]
+    },
+    {
+      "id": "dau_lap_lai",
+      "name": "Dấu lặp lại (Repeat)",
+      "aliases": [
+        "repeat",
+        "dấu repeat",
+        "dấu nhắc lại",
+        "dấu hồi",
+        "repeat sign"
+      ],
+      "definition": "Dấu lặp lại là ký hiệu yêu cầu người biểu diễn trình bày lại một đoạn nhạc đã được xác định. Ký hiệu này thường được tạo bởi hai dấu chấm đặt cạnh một vạch nhịp kép. Dấu lặp giúp tránh phải viết lại những đoạn nhạc có nội dung giống nhau.",
+      "function": [
+        "Yêu cầu trình bày lại một đoạn nhạc.",
+        "Xác định ranh giới bắt đầu và kết thúc của đoạn cần lặp.",
+        "Giúp bản nhạc ngắn gọn hơn khi có những phần âm nhạc được nhắc lại."
+      ],
+      "structure": {
+        "start_repeat": {
+          "name": "Dấu bắt đầu lặp",
+          "symbol_description": "Vạch nhịp kép có hai dấu chấm nằm về phía bên phải của vạch nhịp.",
+          "meaning": "Đánh dấu vị trí bắt đầu của đoạn nhạc cần được lặp lại."
+        },
+        "end_repeat": {
+          "name": "Dấu kết thúc lặp",
+          "symbol_description": "Vạch nhịp kép có hai dấu chấm nằm về phía bên trái của vạch nhịp.",
+          "meaning": "Đánh dấu vị trí kết thúc của đoạn nhạc cần được lặp lại."
+        }
+      },
+      "rules": [
+        "Khi gặp dấu kết thúc lặp mà chưa có dấu bắt đầu lặp tương ứng ở phía trước, thông thường người biểu diễn quay về đầu bản nhạc hoặc đầu phần nhạc đang được quy định để lặp.",
+        "Khi có cả dấu bắt đầu lặp và dấu kết thúc lặp, người biểu diễn chơi từ vị trí bắt đầu lặp đến vị trí kết thúc lặp, sau đó quay lại bắt đầu lặp theo quy định.",
+        "Thông thường đoạn nhạc được chơi hai lần tổng cộng: lần đầu và lần lặp lại.",
+        "Nếu bản nhạc có chỉ dẫn số lần lặp cụ thể, phải tuân theo chỉ dẫn đó.",
+        "Sau khi hoàn thành lần lặp, người biểu diễn tiếp tục đến phần tiếp theo của bản nhạc."
+      ],
+      "examples": [
+        "Một đoạn nhạc từ ô nhịp 1 đến ô nhịp 4 có dấu bắt đầu lặp ở ô nhịp 1 và dấu kết thúc lặp ở ô nhịp 4. Người biểu diễn chơi lần lượt 1, 2, 3, 4 rồi quay lại chơi 1, 2, 3, 4.",
+        "Nếu chỉ có dấu kết thúc lặp ở cuối đoạn nhạc, người biểu diễn thường quay lại đầu bản nhạc để trình bày lại."
+      ],
+      "application": [
+        "Sử dụng trong các bài hát có điệp khúc hoặc câu nhạc lặp lại.",
+        "Giúp trình bày những đoạn nhạc giống nhau mà không cần ghi lại.",
+        "Xác định các phần được lặp trong bản nhạc."
+      ],
+      "common_mistakes": [
+        "Nhầm vị trí hai dấu chấm của dấu bắt đầu lặp và dấu kết thúc lặp.",
+        "Cho rằng dấu lặp chỉ yêu cầu chơi lại một ô nhịp.",
+        "Không quay lại đúng vị trí bắt đầu lặp.",
+        "Tiếp tục lặp vô hạn thay vì chỉ thực hiện số lần được quy định."
+      ],
+      "related_terms": [
+        "khung_thay_doi",
+        "dau_lap_dau_va_cuoi",
+        "dieu_huong_khai_niem"
+      ]
+    },
+    {
+      "id": "khung_thay_doi",
+      "name": "Khung thay đổi lần 1 và lần 2 (Volta)",
+      "aliases": [
+        "volta",
+        "first and second endings",
+        "khung lần một lần hai",
+        "ending brackets",
+        "khung thay đổi"
+      ],
+      "definition": "Khung thay đổi là ký hiệu dùng để quy định những đoạn kết khác nhau khi một đoạn nhạc được lặp lại. Khung thường được đánh số 1, 2 hoặc các số thứ tự khác. Ở lần trình bày đầu tiên, người biểu diễn chơi đoạn nằm trong khung số 1. Khi quay lại lặp, người biểu diễn bỏ qua khung số 1 và chuyển sang khung số 2.",
+      "function": [
+        "Tạo ra phần kết khác nhau cho những lần trình bày một đoạn nhạc.",
+        "Giúp thay đổi phần kết mà không phải viết lại toàn bộ đoạn nhạc.",
+        "Hỗ trợ xây dựng cấu trúc âm nhạc có sự biến đổi giữa các lần lặp."
+      ],
+      "structure": {
+        "first_ending": "Khung số 1, thường được chơi ở lần trình bày đầu tiên.",
+        "second_ending": "Khung số 2, thường được chơi sau khi quay lại lặp và bỏ qua khung số 1.",
+        "numbering": "Các khung có thể được đánh số 1, 2 hoặc những số khác tùy số lần trình bày."
+      },
+      "rules": [
+        "Ở lần trình bày đầu tiên, chơi phần nhạc chung và khung số 1.",
+        "Khi gặp dấu lặp, quay lại vị trí bắt đầu lặp.",
+        "Ở lần trình bày tiếp theo, bỏ qua phần nằm trong khung số 1 và chuyển đến khung số 2.",
+        "Nếu có nhiều khung đánh số khác nhau, phải thực hiện theo đúng số lần lặp và chỉ dẫn của bản nhạc.",
+        "Khung thay đổi thường kết hợp với dấu lặp kết thúc."
+      ],
+      "examples": [
+        "Giả sử bản nhạc có phần chung A, khung 1 là B và khung 2 là C. Lần đầu trình bày A-B; sau khi quay lại, trình bày A-C.",
+        "Nếu các ô nhịp 1 đến 4 là phần chung, ô nhịp 5 thuộc khung 1 và ô nhịp 6 thuộc khung 2, trình tự là 1-2-3-4-5, sau đó quay lại 1-2-3-4-6."
+      ],
+      "application": [
+        "Đọc các bản nhạc có hai hoặc nhiều phần kết.",
+        "Trình bày các câu nhạc có biến đổi ở lần lặp.",
+        "Phân tích cấu trúc đoạn nhạc và cách tổ chức các lần trình bày."
+      ],
+      "common_mistakes": [
+        "Chơi cả khung số 1 và khung số 2 trong cùng một lần trình bày.",
+        "Không bỏ qua khung số 1 ở lần lặp tiếp theo.",
+        "Nhầm khung thay đổi với dấu lặp thông thường.",
+        "Không xác định đúng vị trí bắt đầu và kết thúc của từng khung."
+      ],
+      "related_terms": [
+        "dau_lap_lai",
+        "dau_lap_dau_va_cuoi"
+      ]
+    },
+    {
+      "id": "da_capo",
+      "name": "D.C. – Da Capo",
+      "aliases": [
+        "da capo",
+        "D.C.",
+        "quay về đầu",
+        "return to beginning",
+        "from the beginning"
+      ],
+      "definition": "Da Capo là thuật ngữ tiếng Ý có nghĩa là từ đầu. Ký hiệu D.C. trong bản nhạc yêu cầu người biểu diễn quay trở lại vị trí bắt đầu của bản nhạc hoặc phần nhạc được quy định và tiếp tục trình bày từ đó.",
+      "function": [
+        "Yêu cầu quay về đầu bản nhạc.",
+        "Tạo sự lặp lại một phần hoặc toàn bộ tác phẩm theo chỉ dẫn.",
+        "Kết hợp với Fine hoặc Coda để xác định điểm kết thúc."
+      ],
+      "structure": {
+        "symbol": "D.C.",
+        "full_name": "Da Capo",
+        "language": "Tiếng Ý",
+        "meaning": "Từ đầu"
+      },
+      "rules": [
+        "Khi gặp D.C., người biểu diễn quay về đầu bản nhạc.",
+        "Nếu chỉ có D.C. mà không kèm chỉ dẫn khác, người biểu diễn quay về đầu và tiếp tục theo cấu trúc bản nhạc.",
+        "Nếu có D.C. al Fine, quay về đầu và dừng tại Fine.",
+        "Nếu có D.C. al Coda, quay về đầu và chuyển đến Coda tại vị trí được chỉ định.",
+        "Khi quay về đầu, cần chú ý các chỉ dẫn lặp và các ký hiệu điều hướng khác để tránh thực hiện sai thứ tự."
+      ],
+      "examples": [
+        "Một bản nhạc có chỉ dẫn D.C. ở cuối yêu cầu người biểu diễn quay về ô nhịp đầu tiên.",
+        "Một bản nhạc có D.C. al Fine yêu cầu quay lại đầu, sau đó chơi đến vị trí Fine và kết thúc."
+      ],
+      "application": [
+        "Đọc bản nhạc có cấu trúc lặp lại từ đầu.",
+        "Xác định điểm quay về trong tác phẩm.",
+        "Thực hiện các chỉ dẫn kết hợp với Fine hoặc Coda."
+      ],
+      "common_mistakes": [
+        "Nhầm D.C. với D.S.",
+        "Cho rằng D.C. chỉ yêu cầu quay lại ô nhịp gần nhất.",
+        "Không chú ý đến phần chỉ dẫn đi kèm như al Fine hoặc al Coda.",
+        "Không xác định được điểm kết thúc sau khi quay về đầu."
+      ],
+      "related_terms": [
+        "dal_segno",
+        "fine",
+        "coda",
+        "to_coda"
+      ]
+    },
+    {
+      "id": "dal_segno",
+      "name": "D.S. – Dal Segno",
+      "aliases": [
+        "dal segno",
+        "D.S.",
+        "quay về dấu Segno",
+        "from the sign",
+        "return to segno"
+      ],
+      "definition": "Dal Segno là thuật ngữ tiếng Ý có nghĩa là từ dấu. Ký hiệu D.S. yêu cầu người biểu diễn quay trở lại vị trí có ký hiệu Segno và tiếp tục trình bày từ đó.",
+      "function": [
+        "Yêu cầu quay về một vị trí được đánh dấu trong bản nhạc.",
+        "Tạo sự lặp lại một đoạn nhạc mà không cần viết lại.",
+        "Kết hợp với Fine hoặc Coda để xác định phần kết."
+      ],
+      "structure": {
+        "symbol": "D.S.",
+        "full_name": "Dal Segno",
+        "language": "Tiếng Ý",
+        "meaning": "Từ dấu"
+      },
+      "rules": [
+        "Khi gặp D.S., người biểu diễn quay lại vị trí có ký hiệu Segno.",
+        "Sau khi quay lại Segno, tiếp tục đọc bản nhạc theo thứ tự.",
+        "Nếu có D.S. al Fine, dừng tại vị trí Fine sau khi quay lại Segno.",
+        "Nếu có D.S. al Coda, chuyển đến Coda tại vị trí được chỉ định khi gặp chỉ dẫn To Coda sau khi quay lại Segno.",
+        "Phải phân biệt vị trí Segno với vị trí bắt đầu bản nhạc."
+      ],
+      "examples": [
+        "Một bản nhạc có Segno ở ô nhịp 3 và D.S. ở ô nhịp cuối. Khi gặp D.S., người biểu diễn quay lại ô nhịp 3.",
+        "Với D.S. al Fine, sau khi quay về Segno, người biểu diễn tiếp tục đến Fine và kết thúc."
+      ],
+      "application": [
+        "Đọc bản nhạc có đoạn cần quay lại từ một vị trí giữa tác phẩm.",
+        "Thực hiện các chỉ dẫn D.S. al Fine và D.S. al Coda.",
+        "Phân tích thứ tự trình bày các phần trong tác phẩm."
+      ],
+      "common_mistakes": [
+        "Nhầm D.S. với D.C.",
+        "Quay về đầu bản nhạc thay vì vị trí Segno.",
+        "Không phân biệt D.S. thông thường với D.S. al Fine hoặc D.S. al Coda.",
+        "Bỏ qua chỉ dẫn chuyển đến Coda khi bản nhạc yêu cầu."
+      ],
+      "related_terms": [
+        "segno",
+        "da_capo",
+        "fine",
+        "coda",
+        "to_coda"
+      ]
+    },
+    {
+      "id": "segno",
+      "name": "Segno – Ký hiệu điểm quay lại",
+      "aliases": [
+        "segno sign",
+        "dấu segno",
+        "ký hiệu segno",
+        "dấu quay lại"
+      ],
+      "definition": "Segno là ký hiệu được đặt tại một vị trí cụ thể trong bản nhạc để đánh dấu điểm mà người biểu diễn sẽ quay lại khi gặp chỉ dẫn Dal Segno (D.S.). Ký hiệu thường có hình dạng giống chữ S cách điệu, có hai dấu chấm và một số nét trang trí.",
+      "function": [
+        "Đánh dấu vị trí quay lại trong bản nhạc.",
+        "Làm mốc cho chỉ dẫn D.S.",
+        "Giúp người biểu diễn xác định chính xác đoạn nhạc cần trình bày lại."
+      ],
+      "structure": {
+        "symbol_name": "Segno",
+        "common_appearance": "Ký hiệu hình chữ S cách điệu có các dấu chấm và nét trang trí.",
+        "associated_instruction": "D.S. – Dal Segno"
+      },
+      "rules": [
+        "Segno thường được đặt tại đầu một ô nhịp hoặc vị trí bắt đầu của một đoạn nhạc.",
+        "Khi gặp D.S., người biểu diễn quay về vị trí Segno tương ứng.",
+        "Segno tự nó chỉ đánh dấu vị trí, không tự động yêu cầu người biểu diễn quay lại.",
+        "Chỉ dẫn quay lại được thực hiện khi bản nhạc có D.S. hoặc một chỉ dẫn liên quan."
+      ],
+      "examples": [
+        "Segno được đặt ở ô nhịp 5. Khi gặp D.S. ở cuối đoạn nhạc, người biểu diễn quay về ô nhịp 5.",
+        "Nếu bản nhạc có ký hiệu Segno nhưng không có chỉ dẫn D.S., không mặc nhiên phải quay lại vị trí đó."
+      ],
+      "application": [
+        "Xác định điểm quay lại khi đọc bản nhạc.",
+        "Kết hợp với D.S. để thực hiện cấu trúc lặp.",
+        "Phân biệt vị trí đánh dấu với lệnh điều hướng."
+      ],
+      "common_mistakes": [
+        "Cho rằng Segno tự động yêu cầu lặp lại.",
+        "Nhầm Segno với dấu Coda.",
+        "Không tìm đúng vị trí Segno tương ứng với chỉ dẫn D.S."
+      ],
+      "related_terms": [
+        "dal_segno",
+        "coda",
+        "to_coda"
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda – Đoạn kết",
+      "aliases": [
+        "coda",
+        "đoạn coda",
+        "đuôi kết",
+        "coda section"
+      ],
+      "definition": "Coda là đoạn nhạc kết thúc được bổ sung ở cuối tác phẩm hoặc một phần của tác phẩm. Coda thường được đánh dấu bằng ký hiệu Coda, có hình dạng giống một vòng tròn có dấu cộng hoặc dấu thập ở giữa. Trong các bản nhạc có chỉ dẫn điều hướng, Coda thường là phần mà người biểu diễn chuyển đến sau khi thực hiện chỉ dẫn To Coda.",
+      "function": [
+        "Tạo phần kết riêng cho tác phẩm.",
+        "Bổ sung nội dung âm nhạc sau phần chính.",
+        "Giúp cấu trúc bản nhạc có phần kết rõ ràng.",
+        "Làm đích đến cho chỉ dẫn To Coda."
+      ],
+      "structure": {
+        "symbol_name": "Coda",
+        "common_appearance": "Ký hiệu vòng tròn có dấu thập hoặc dấu cộng ở giữa.",
+        "associated_instruction": "To Coda",
+        "position": "Thường nằm ở phần cuối tác phẩm."
+      },
+      "rules": [
+        "Coda thường được trình bày khi người biểu diễn gặp chỉ dẫn To Coda sau khi đã thực hiện một chỉ dẫn quay lại phù hợp.",
+        "Khi chuyển đến Coda, người biểu diễn tìm ký hiệu Coda tương ứng và tiếp tục từ đó.",
+        "Không phải mọi bản nhạc đều có Coda.",
+        "Ký hiệu Coda dùng để đánh dấu vị trí của đoạn kết, không tự nó là lệnh chuyển đến đoạn đó."
+      ],
+      "examples": [
+        "Một bản nhạc có D.S. al Coda ở cuối phần chính và To Coda ở giữa bản nhạc. Sau khi quay về Segno, người biểu diễn chơi đến To Coda rồi chuyển đến đoạn được đánh dấu Coda.",
+        "Một tác phẩm có đoạn kết bổ sung sau phần nhạc chính có thể sử dụng Coda để đánh dấu phần này."
+      ],
+      "application": [
+        "Đọc bản nhạc có phần kết bổ sung.",
+        "Thực hiện chỉ dẫn chuyển đến Coda.",
+        "Phân tích cấu trúc phần kết của tác phẩm."
+      ],
+      "common_mistakes": [
+        "Nhầm Coda với To Coda.",
+        "Chuyển đến Coda ngay khi nhìn thấy ký hiệu mà không có chỉ dẫn yêu cầu.",
+        "Không phân biệt đoạn Coda với phần kết thông thường của tác phẩm."
+      ],
+      "related_terms": [
+        "to_coda",
+        "da_capo",
+        "dal_segno",
+        "fine"
+      ]
+    },
+    {
+      "id": "to_coda",
+      "name": "To Coda – Chỉ dẫn chuyển đến Coda",
+      "aliases": [
+        "to coda",
+        "đến coda",
+        "chuyển đến coda",
+        "go to coda"
+      ],
+      "definition": "To Coda là chỉ dẫn yêu cầu người biểu diễn bỏ qua phần tiếp theo của bản nhạc và chuyển đến đoạn được đánh dấu Coda. Chỉ dẫn này thường được sử dụng sau khi người biểu diễn đã thực hiện D.C. al Coda hoặc D.S. al Coda.",
+      "function": [
+        "Chỉ định vị trí chuyển đến đoạn kết.",
+        "Giúp người biểu diễn bỏ qua một phần nhạc trong lần trình bày sau.",
+        "Kết nối phần chính của tác phẩm với đoạn Coda."
+      ],
+      "structure": {
+        "instruction": "To Coda",
+        "destination": "Vị trí có ký hiệu Coda",
+        "commonly_associated_with": [
+          "D.C. al Coda",
+          "D.S. al Coda"
+        ]
+      },
+      "rules": [
+        "To Coda thường chỉ được thực hiện sau khi người biểu diễn đã quay lại theo chỉ dẫn D.C. hoặc D.S. al Coda.",
+        "Khi đến To Coda ở lần trình bày được chỉ định, người biểu diễn bỏ qua phần nhạc ở giữa và chuyển đến vị trí Coda.",
+        "Không tự động chuyển đến Coda ngay ở lần trình bày đầu tiên nếu chỉ dẫn điều hướng chưa yêu cầu.",
+        "Sau khi chuyển đến Coda, tiếp tục trình bày đoạn kết theo thứ tự."
+      ],
+      "examples": [
+        "Bản nhạc có D.C. al Coda ở cuối và To Coda tại ô nhịp 8. Sau khi quay về đầu, người biểu diễn chơi đến ô nhịp 8, sau đó chuyển đến đoạn Coda.",
+        "Bản nhạc có D.S. al Coda yêu cầu quay về Segno trước, sau đó mới thực hiện To Coda khi gặp lại."
+      ],
+      "application": [
+        "Thực hiện các cấu trúc điều hướng có đoạn kết riêng.",
+        "Xác định thời điểm bỏ qua một phần nhạc.",
+        "Đọc chính xác các chỉ dẫn D.C. al Coda và D.S. al Coda."
+      ],
+      "common_mistakes": [
+        "Chuyển đến Coda ngay từ lần chơi đầu tiên.",
+        "Nhầm To Coda với ký hiệu đánh dấu Coda.",
+        "Không xác định được vị trí Coda tương ứng.",
+        "Bỏ qua điều kiện thực hiện của D.C. al Coda hoặc D.S. al Coda."
+      ],
+      "related_terms": [
+        "coda",
+        "da_capo",
+        "dal_segno"
+      ]
+    },
+    {
+      "id": "fine",
+      "name": "Fine – Kết thúc",
+      "aliases": [
+        "fine",
+        "dấu fine",
+        "kết thúc tại fine",
+        "end"
+      ],
+      "definition": "Fine là thuật ngữ tiếng Ý có nghĩa là kết thúc. Trong bản nhạc, Fine đánh dấu vị trí kết thúc của phần trình diễn khi người biểu diễn thực hiện một chỉ dẫn như D.C. al Fine hoặc D.S. al Fine.",
+      "function": [
+        "Đánh dấu vị trí dừng của tác phẩm hoặc đoạn nhạc.",
+        "Xác định điểm kết thúc sau khi quay lại theo D.C. hoặc D.S.",
+        "Giúp người biểu diễn biết vị trí cần dừng thay vì chơi hết bản nhạc."
+      ],
+      "structure": {
+        "symbol": "Fine",
+        "language": "Tiếng Ý",
+        "meaning": "Kết thúc",
+        "associated_instructions": [
+          "D.C. al Fine",
+          "D.S. al Fine"
+        ]
+      },
+      "rules": [
+        "Fine thường được thực hiện khi bản nhạc có chỉ dẫn D.C. al Fine hoặc D.S. al Fine.",
+        "Khi quay về theo chỉ dẫn tương ứng, người biểu diễn dừng tại vị trí Fine.",
+        "Trong một số bản nhạc, Fine có thể được ghi ở vị trí không phải ô nhịp cuối cùng của bản nhạc.",
+        "Không nhầm Fine với Coda: Fine là điểm dừng, còn Coda là một đoạn nhạc kết thúc."
+      ],
+      "examples": [
+        "Một bản nhạc có D.C. al Fine ở cuối và Fine tại ô nhịp 6. Người biểu diễn chơi đến cuối, quay về đầu rồi dừng ở ô nhịp 6.",
+        "Một bản nhạc có D.S. al Fine yêu cầu quay về Segno và kết thúc khi gặp Fine."
+      ],
+      "application": [
+        "Xác định vị trí kết thúc khi đọc bản nhạc.",
+        "Thực hiện các chỉ dẫn D.C. al Fine và D.S. al Fine.",
+        "Phân biệt điểm kết thúc với đoạn kết Coda."
+      ],
+      "common_mistakes": [
+        "Chơi tiếp sau khi đã đến Fine trong lần quay lại được chỉ định.",
+        "Nhầm Fine với dấu kết thúc lặp.",
+        "Cho rằng Fine luôn phải nằm ở ô nhịp cuối cùng được in trên trang nhạc."
+      ],
+      "related_terms": [
+        "da_capo",
+        "dal_segno",
+        "coda",
+        "to_coda"
+      ]
+    },
+    {
+      "id": "da_capo_al_fine",
+      "name": "D.C. al Fine",
+      "aliases": [
+        "D.C. al Fine",
+        "da capo al fine",
+        "quay về đầu và kết thúc tại Fine"
+      ],
+      "definition": "D.C. al Fine là chỉ dẫn yêu cầu người biểu diễn quay về đầu bản nhạc và tiếp tục trình bày cho đến khi gặp vị trí Fine, tại đó tác phẩm kết thúc. Cụm từ al Fine có nghĩa là đến Fine.",
+      "function": [
+        "Kết hợp lệnh quay về đầu với điểm kết thúc cụ thể.",
+        "Quy định một cấu trúc trình bày gồm phần đầu, phần giữa và điểm kết thúc sau khi quay lại.",
+        "Tránh phải ghi lại toàn bộ đoạn nhạc được trình bày lại."
+      ],
+      "structure": {
+        "D.C.": "Da Capo – quay về đầu bản nhạc.",
+        "al": "Đến hoặc cho đến.",
+        "Fine": "Điểm kết thúc."
+      },
+      "rules": [
+        "Trước tiên, người biểu diễn chơi bản nhạc đến vị trí có chỉ dẫn D.C. al Fine.",
+        "Sau đó quay về đầu bản nhạc.",
+        "Tiếp tục chơi từ đầu đến vị trí Fine.",
+        "Khi gặp Fine trong lượt trình bày sau khi quay về, dừng lại.",
+        "Không tiếp tục chơi các ô nhịp nằm sau Fine trong lượt trình bày kết thúc."
+      ],
+      "examples": [
+        "Bản nhạc có 12 ô nhịp, D.C. al Fine ở ô nhịp 12 và Fine ở ô nhịp 8. Trình tự là chơi 1 đến 12, quay về 1, chơi đến 8 rồi kết thúc.",
+        "Nếu Fine nằm ở ô nhịp 5, người biểu diễn dừng tại ô nhịp 5 sau khi quay về đầu."
+      ],
+      "application": [
+        "Đọc các bản nhạc có cấu trúc quay về đầu và kết thúc sớm.",
+        "Xác định thứ tự trình bày các ô nhịp.",
+        "Giải thích cách thực hiện một chỉ dẫn điều hướng hoàn chỉnh."
+      ],
+      "common_mistakes": [
+        "Dừng ngay tại D.C. thay vì quay về đầu.",
+        "Quay về đầu nhưng chơi đến hết bản nhạc thay vì dừng tại Fine.",
+        "Nhầm Fine với vị trí D.C. al Fine."
+      ],
+      "related_terms": [
+        "da_capo",
+        "fine",
+        "dal_segno"
+      ]
+    },
+    {
+      "id": "dal_segno_al_fine",
+      "name": "D.S. al Fine",
+      "aliases": [
+        "D.S. al Fine",
+        "dal segno al fine",
+        "quay về dấu segno và kết thúc tại fine"
+      ],
+      "definition": "D.S. al Fine là chỉ dẫn yêu cầu người biểu diễn quay về vị trí Segno, sau đó tiếp tục trình bày đến vị trí Fine và kết thúc tại đó.",
+      "function": [
+        "Quy định điểm quay lại và điểm kết thúc trong cùng một chỉ dẫn.",
+        "Giúp lặp lại một phần của bản nhạc bắt đầu từ Segno.",
+        "Tạo cấu trúc trình bày ngắn gọn mà không cần viết lại đoạn nhạc."
+      ],
+      "structure": {
+        "D.S.": "Dal Segno – quay về vị trí Segno.",
+        "al": "Đến hoặc cho đến.",
+        "Fine": "Điểm kết thúc."
+      },
+      "rules": [
+        "Người biểu diễn chơi đến vị trí có chỉ dẫn D.S. al Fine.",
+        "Quay về vị trí Segno.",
+        "Tiếp tục trình bày từ Segno đến Fine.",
+        "Dừng lại khi đến Fine trong lượt trình bày sau khi quay về.",
+        "Không quay về đầu bản nhạc nếu chỉ dẫn là D.S."
+      ],
+      "examples": [
+        "Segno ở ô nhịp 4, Fine ở ô nhịp 9 và D.S. al Fine ở ô nhịp 12. Trình tự là 1 đến 12, quay về 4, chơi 4 đến 9 rồi kết thúc.",
+        "Nếu Segno nằm ở đầu một phần nhạc, người biểu diễn bắt đầu lượt trình bày lại từ vị trí đó."
+      ],
+      "application": [
+        "Thực hiện chỉ dẫn quay lại một đoạn giữa bản nhạc.",
+        "Xác định vị trí kết thúc sau khi quay về Segno.",
+        "Phân biệt cấu trúc D.S. al Fine với D.C. al Fine."
+      ],
+      "common_mistakes": [
+        "Quay về đầu bản nhạc thay vì Segno.",
+        "Không dừng tại Fine.",
+        "Nhầm vị trí Segno với vị trí đặt chỉ dẫn D.S."
+      ],
+      "related_terms": [
+        "dal_segno",
+        "segno",
+        "fine",
+        "da_capo_al_fine"
+      ]
+    },
+    {
+      "id": "da_capo_al_coda",
+      "name": "D.C. al Coda",
+      "aliases": [
+        "D.C. al Coda",
+        "da capo al coda",
+        "quay về đầu rồi chuyển đến coda"
+      ],
+      "definition": "D.C. al Coda là chỉ dẫn yêu cầu người biểu diễn quay về đầu bản nhạc. Khi trình bày lại và gặp vị trí To Coda được chỉ định, người biểu diễn bỏ qua phần nhạc tiếp theo và chuyển đến đoạn được đánh dấu Coda.",
+      "function": [
+        "Kết hợp việc quay về đầu với việc chuyển đến đoạn kết.",
+        "Tổ chức cấu trúc bản nhạc có phần lặp và phần Coda riêng.",
+        "Giúp kết thúc tác phẩm theo một trình tự đã được quy định."
+      ],
+      "structure": {
+        "D.C.": "Quay về đầu bản nhạc.",
+        "al Coda": "Kết hợp với việc chuyển đến Coda.",
+        "To Coda": "Vị trí yêu cầu chuyển đến Coda.",
+        "Coda": "Đích đến của việc chuyển đoạn."
+      },
+      "rules": [
+        "Chơi bản nhạc đến vị trí có chỉ dẫn D.C. al Coda.",
+        "Quay về đầu bản nhạc.",
+        "Trong lượt trình bày sau khi quay về, chơi đến vị trí To Coda được chỉ định.",
+        "Tại To Coda, bỏ qua phần nhạc tiếp theo và chuyển đến vị trí Coda.",
+        "Tiếp tục trình bày đoạn Coda cho đến hết tác phẩm.",
+        "Không chuyển đến Coda ở lần trình bày đầu tiên nếu chỉ dẫn chưa yêu cầu."
+      ],
+      "examples": [
+        "Bản nhạc có 16 ô nhịp, To Coda ở ô nhịp 8, Coda ở ô nhịp 13 và D.C. al Coda ở ô nhịp 16. Trình tự là 1 đến 16, quay về 1, chơi 1 đến 8, chuyển đến 13 và chơi đến hết.",
+        "Coda có thể chứa một câu nhạc kết thúc khác với phần nhạc trước đó."
+      ],
+      "application": [
+        "Đọc tác phẩm có phần kết Coda.",
+        "Thực hiện đúng thứ tự quay về đầu và chuyển đoạn.",
+        "Phân tích cấu trúc lặp có phần kết riêng."
+      ],
+      "common_mistakes": [
+        "Chuyển đến Coda ngay ở lần trình bày đầu tiên.",
+        "Quay về Segno thay vì đầu bản nhạc.",
+        "Không chuyển đến Coda khi gặp To Coda ở lượt trình bày được chỉ định.",
+        "Nhầm D.C. al Coda với D.C. al Fine."
+      ],
+      "related_terms": [
+        "da_capo",
+        "to_coda",
+        "coda",
+        "fine"
+      ]
+    },
+    {
+      "id": "dal_segno_al_coda",
+      "name": "D.S. al Coda",
+      "aliases": [
+        "D.S. al Coda",
+        "dal segno al coda",
+        "quay về segno rồi chuyển đến coda"
+      ],
+      "definition": "D.S. al Coda là chỉ dẫn yêu cầu người biểu diễn quay về vị trí Segno. Sau khi quay lại, người biểu diễn tiếp tục trình bày đến vị trí To Coda, rồi chuyển đến đoạn được đánh dấu Coda.",
+      "function": [
+        "Kết hợp lệnh quay về Segno với lệnh chuyển đến Coda.",
+        "Quy định thứ tự trình bày các phần chính và phần kết của tác phẩm.",
+        "Giúp bản nhạc có cấu trúc lặp và kết thúc linh hoạt."
+      ],
+      "structure": {
+        "D.S.": "Quay về vị trí Segno.",
+        "al Coda": "Kết hợp với việc chuyển đến Coda.",
+        "To Coda": "Vị trí yêu cầu chuyển đến đoạn Coda.",
+        "Coda": "Đoạn kết được chuyển đến."
+      },
+      "rules": [
+        "Chơi bản nhạc đến vị trí có chỉ dẫn D.S. al Coda.",
+        "Quay về vị trí Segno.",
+        "Trong lượt trình bày sau khi quay về, tiếp tục đến vị trí To Coda.",
+        "Tại To Coda, bỏ qua phần tiếp theo và chuyển đến Coda.",
+        "Tiếp tục trình bày đoạn Coda cho đến khi kết thúc.",
+        "Không nhầm Segno với đầu bản nhạc."
+      ],
+      "examples": [
+        "Segno ở ô nhịp 3, To Coda ở ô nhịp 9, Coda ở ô nhịp 14 và D.S. al Coda ở ô nhịp 16. Trình tự là 1 đến 16, quay về 3, chơi 3 đến 9, chuyển đến 14 và chơi đến hết.",
+        "Nếu vị trí Segno nằm ở đầu một đoạn nhạc, toàn bộ lượt trình bày lại bắt đầu từ đoạn đó."
+      ],
+      "application": [
+        "Thực hiện bản nhạc có cấu trúc quay về Segno và kết thúc bằng Coda.",
+        "Xác định chính xác các điểm chuyển tiếp.",
+        "Phân tích thứ tự trình bày của bản nhạc."
+      ],
+      "common_mistakes": [
+        "Quay về đầu bản nhạc thay vì Segno.",
+        "Chuyển đến Coda trước khi gặp To Coda ở lượt trình bày được chỉ định.",
+        "Nhầm D.S. al Coda với D.C. al Coda.",
+        "Không tiếp tục chơi đoạn Coda sau khi chuyển đến."
+      ],
+      "related_terms": [
+        "dal_segno",
+        "segno",
+        "to_coda",
+        "coda"
+      ]
+    },
+    {
+      "id": "fermata",
+      "name": "Fermata – Dấu ngân tự do",
+      "aliases": [
+        "fermata",
+        "dấu ngân",
+        "dấu ngừng",
+        "pause sign",
+        "hold sign"
+      ],
+      "definition": "Fermata là ký hiệu có hình dạng giống một dấu chấm nằm dưới một cung cong. Ký hiệu được đặt phía trên hoặc phía dưới nốt nhạc hay dấu lặng để yêu cầu kéo dài âm thanh hoặc sự im lặng lâu hơn trường độ ghi trên bản nhạc. Thời gian kéo dài do người biểu diễn hoặc người chỉ huy quyết định theo phong cách và ngữ cảnh âm nhạc.",
+      "function": [
+        "Kéo dài nốt nhạc hoặc dấu lặng vượt quá trường độ thông thường.",
+        "Tạo điểm dừng hoặc điểm nhấn biểu cảm trong câu nhạc.",
+        "Tạo cảm giác kết thúc, chờ đợi hoặc chuyển tiếp giữa các phần.",
+        "Cho phép người biểu diễn linh hoạt về thời gian trong giới hạn phong cách tác phẩm."
+      ],
+      "structure": {
+        "appearance": "Một dấu chấm nằm dưới một cung cong.",
+        "placement": "Có thể đặt phía trên hoặc phía dưới nốt nhạc, hợp âm hoặc dấu lặng.",
+        "duration": "Không có giá trị thời gian cố định; độ ngân phụ thuộc vào ngữ cảnh, phong cách và chỉ dẫn biểu diễn."
+      },
+      "rules": [
+        "Khi gặp Fermata trên nốt nhạc, kéo dài âm thanh lâu hơn trường độ được ghi.",
+        "Khi Fermata đặt trên dấu lặng, kéo dài khoảng im lặng tương ứng.",
+        "Không có một tỷ lệ kéo dài cố định áp dụng cho mọi trường hợp.",
+        "Trong biểu diễn hòa tấu, thời gian giữ Fermata thường do người chỉ huy hoặc sự thống nhất của nhóm biểu diễn quyết định.",
+        "Sau Fermata, tiếp tục bản nhạc theo chỉ dẫn hoặc tín hiệu biểu diễn."
+      ],
+      "examples": [
+        "Một nốt trắng có Fermata được ngân lâu hơn hai phách thông thường.",
+        "Một dấu lặng có Fermata có thể tạo khoảng dừng biểu cảm trước khi bắt đầu phần nhạc tiếp theo.",
+        "Fermata đặt trên hợp âm cuối có thể tạo cảm giác kết thúc rõ ràng hơn."
+      ],
+      "application": [
+        "Biểu diễn các điểm ngân dài trong tác phẩm.",
+        "Tạo sắc thái biểu cảm và nhấn mạnh cấu trúc câu nhạc.",
+        "Phối hợp giữa các nhạc công trong biểu diễn hòa tấu."
+      ],
+      "common_mistakes": [
+        "Cho rằng Fermata có trường độ cố định.",
+        "Nhầm Fermata với dấu lặng.",
+        "Chỉ kéo dài nốt nhạc mà không nhận biết Fermata cũng có thể đặt trên dấu lặng.",
+        "Cho rằng Fermata luôn yêu cầu dừng hẳn tác phẩm."
+      ],
+      "related_terms": [
+        "truong_do_not_nhac",
+        "dau_lang",
+        "ky_thuat_bieu_dien",
+        "toc_do"
+      ]
+    },
+    {
+      "id": "cach_doc_ky_hieu_dieu_huong",
+      "name": "Cách đọc và kết hợp các ký hiệu điều hướng",
+      "aliases": [
+        "cách đọc dấu điều hướng",
+        "thứ tự trình bày bản nhạc",
+        "music navigation procedure",
+        "thực hiện dấu lặp và dấu quay lại"
+      ],
+      "definition": "Đọc ký hiệu điều hướng là quá trình xác định thứ tự thực tế mà người biểu diễn phải trình bày các ô nhịp và đoạn nhạc theo những chỉ dẫn được ghi trong bản nhạc. Khi có nhiều ký hiệu cùng xuất hiện, cần xác định điểm bắt đầu, điểm quay lại, điều kiện lặp, vị trí chuyển đoạn và điểm kết thúc để xây dựng đúng trình tự biểu diễn.",
+      "function": [
+        "Giúp xác định chính xác thứ tự trình bày các ô nhịp.",
+        "Tránh bỏ sót hoặc trình bày thừa các đoạn nhạc.",
+        "Hỗ trợ phân tích cấu trúc bản nhạc có nhiều lần lặp và chuyển đoạn.",
+        "Giúp người học hiểu mối quan hệ giữa các ký hiệu điều hướng."
+      ],
+      "structure": {
+        "step_1": "Quan sát toàn bộ bản nhạc để tìm dấu lặp, Segno, Coda, Fine và các chỉ dẫn D.C., D.S.",
+        "step_2": "Xác định các vị trí bắt đầu lặp và kết thúc lặp.",
+        "step_3": "Xác định các khung thay đổi nếu có.",
+        "step_4": "Xác định điểm quay lại khi gặp D.C. hoặc D.S.",
+        "step_5": "Kiểm tra điều kiện dừng tại Fine hoặc chuyển đến Coda.",
+        "step_6": "Ghi lại thứ tự các ô nhịp để kiểm tra toàn bộ trình tự."
+      },
+      "rules": [
+        "Đọc bản nhạc từ đầu và thực hiện các chỉ dẫn khi gặp chúng.",
+        "Dấu lặp có thể làm thay đổi thứ tự trình bày các ô nhịp.",
+        "Khung thay đổi quy định phần nhạc được chơi ở từng lần lặp.",
+        "D.C. yêu cầu quay về đầu bản nhạc, còn D.S. yêu cầu quay về Segno.",
+        "D.C. al Fine và D.S. al Fine yêu cầu kết thúc tại Fine sau khi quay lại.",
+        "D.C. al Coda và D.S. al Coda yêu cầu chuyển đến Coda khi gặp To Coda ở lượt trình bày phù hợp.",
+        "Coda là vị trí đoạn kết, còn To Coda là chỉ dẫn chuyển đến vị trí đó.",
+        "Fine là điểm kết thúc, không phải dấu lặp.",
+        "Fermata làm thay đổi thời gian biểu diễn của âm thanh hoặc khoảng lặng nhưng không tự nó quy định quay lại hay chuyển đến phần khác."
+      ],
+      "examples": [
+        "Ví dụ 1: Bản nhạc có dấu bắt đầu lặp ở ô nhịp 1 và dấu kết thúc lặp ở ô nhịp 4. Trình tự là 1-2-3-4, sau đó 1-2-3-4.",
+        "Ví dụ 2: Bản nhạc có khung 1 ở ô nhịp 5 và khung 2 ở ô nhịp 6. Trình tự là 1-2-3-4-5, sau đó 1-2-3-4-6.",
+        "Ví dụ 3: Segno ở ô nhịp 3, D.S. al Fine ở ô nhịp 12 và Fine ở ô nhịp 9. Trình tự là 1 đến 12, quay về 3, tiếp tục đến 9 rồi kết thúc.",
+        "Ví dụ 4: To Coda ở ô nhịp 8, Coda ở ô nhịp 13 và D.C. al Coda ở ô nhịp 16. Trình tự là 1 đến 16, quay về 1, chơi đến 8, chuyển đến 13 và tiếp tục đến hết."
+      ],
+      "application": [
+        "Đọc các bản nhạc có cấu trúc lặp phức tạp.",
+        "Giải thích thứ tự trình bày bản nhạc cho người học.",
+        "Phân tích cấu trúc hình thức của tác phẩm.",
+        "Xây dựng các bài tập nhận biết và thực hành ký hiệu điều hướng."
+      ],
+      "common_mistakes": [
+        "Chỉ đọc bản nhạc theo thứ tự các ô nhịp được in mà không thực hiện chỉ dẫn.",
+        "Nhầm D.C. với D.S.",
+        "Không phân biệt Coda với To Coda.",
+        "Chơi khung 1 và khung 2 liên tiếp trong cùng một lượt.",
+        "Dừng tại Fine ngay cả khi chưa thực hiện lượt quay lại được chỉ định.",
+        "Không xác định đúng thời điểm thực hiện lệnh chuyển đến Coda."
+      ],
+      "related_terms": [
+        "dau_lap_lai",
+        "khung_thay_doi",
+        "da_capo",
+        "dal_segno",
+        "segno",
+        "coda",
+        "to_coda",
+        "fine",
+        "fermata"
+      ]
+    }
+  ]
+}

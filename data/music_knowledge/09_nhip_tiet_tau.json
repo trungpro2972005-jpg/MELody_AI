@@ -1,0 +1,1495 @@
+
+{
+  "category_id": "nhip_tiet_tau",
+  "category_name": "Nhịp và tiết tấu",
+  "description": "Kiến thức cơ bản về nhịp, phách, tiết tấu, số chỉ nhịp, trường độ nốt nhạc, dấu lặng, dấu chấm dôi, dấu nối, cách phân chia phách, vạch nhịp và cách nhóm nốt nhạc.",
+  "version": "1.0",
+  "language": "vi",
+  "knowledge_units": [
+    {
+      "id": "nhip_va_tiet_tau_khai_niem",
+      "name": "Khái niệm nhịp và tiết tấu",
+      "aliases": [
+        "nhịp là gì",
+        "tiết tấu là gì",
+        "phách là gì",
+        "ô nhịp là gì",
+        "khái niệm nhịp",
+        "khái niệm tiết tấu",
+        "beat",
+        "rhythm",
+        "meter",
+        "measure"
+      ],
+      "definition": "Nhịp và tiết tấu là những yếu tố tổ chức thời gian trong âm nhạc. Nhịp là cách tổ chức các phách thành những nhóm có tính chu kỳ, giúp người nghe cảm nhận được sự vận động đều đặn của bản nhạc. Phách là đơn vị thời gian cơ bản dùng để đếm nhịp. Tiết tấu là cách sắp xếp các âm thanh và khoảng lặng có độ dài ngắn khác nhau theo thời gian. Ô nhịp là phần bản nhạc được giới hạn bởi hai vạch nhịp liên tiếp.",
+      "function": [
+        "Tạo sự ổn định và tổ chức cho dòng âm nhạc.",
+        "Giúp người biểu diễn xác định cách đếm và duy trì nhịp.",
+        "Giúp phân chia bản nhạc thành các ô nhịp.",
+        "Tạo sự đa dạng trong cách sắp xếp âm thanh và khoảng lặng.",
+        "Giúp người nghe cảm nhận sự vận động và điểm nhấn của âm nhạc."
+      ],
+      "structure": {
+        "nhip": {
+          "name": "Nhịp",
+          "definition": "Cách tổ chức các phách thành những nhóm có tính chu kỳ trong âm nhạc.",
+          "characteristics": [
+            "Có tính chu kỳ và được lặp lại trong quá trình âm nhạc vận động.",
+            "Các phách được tổ chức thành từng nhóm.",
+            "Mỗi loại nhịp có cách tổ chức phách mạnh và phách nhẹ riêng."
+          ]
+        },
+        "phach": {
+          "name": "Phách",
+          "definition": "Đơn vị thời gian cơ bản được dùng để đếm và cảm nhận nhịp.",
+          "characteristics": [
+            "Các phách thường được cảm nhận theo chu kỳ đều đặn.",
+            "Phách có thể mạnh hoặc nhẹ tùy vị trí trong ô nhịp.",
+            "Giá trị trường độ của phách phụ thuộc vào loại nhịp và cách tổ chức nhịp."
+          ]
+        },
+        "tiet_tau": {
+          "name": "Tiết tấu",
+          "definition": "Cách sắp xếp các âm thanh và khoảng lặng có trường độ khác nhau theo thời gian.",
+          "characteristics": [
+            "Được hình thành từ sự kết hợp giữa các nốt có trường độ khác nhau và dấu lặng.",
+            "Có thể gồm các nốt dài, nốt ngắn và những khoảng nghỉ.",
+            "Một bản nhạc có thể thay đổi tiết tấu nhưng vẫn giữ nguyên số chỉ nhịp."
+          ]
+        },
+        "o_nhip": {
+          "name": "Ô nhịp",
+          "definition": "Phần bản nhạc nằm giữa hai vạch nhịp liên tiếp.",
+          "characteristics": [
+            "Được phân chia bằng các vạch nhịp.",
+            "Có tổng trường độ theo quy định của số chỉ nhịp.",
+            "Có thể chứa nhiều nốt nhạc và dấu lặng khác nhau."
+          ]
+        }
+      },
+      "rules": [
+        "Nhịp, phách và tiết tấu là những khái niệm có liên quan nhưng không đồng nghĩa.",
+        "Nhịp tổ chức các phách thành những nhóm có tính chu kỳ.",
+        "Phách là đơn vị dùng để đếm và cảm nhận nhịp.",
+        "Tiết tấu thể hiện cách sắp xếp độ dài ngắn của âm thanh và khoảng lặng.",
+        "Ô nhịp thường được giới hạn bởi hai vạch nhịp liên tiếp.",
+        "Số chỉ nhịp quy định cách tổ chức phách và tổng trường độ trong mỗi ô nhịp.",
+        "Một bản nhạc có thể giữ nguyên số chỉ nhịp nhưng thay đổi tiết tấu giữa các ô nhịp.",
+        "Không phải mỗi nốt nhạc đều tương ứng với một phách."
+      ],
+      "examples": [
+        {
+          "question": "Nhịp trong âm nhạc là gì?",
+          "answer": "Nhịp là cách tổ chức các phách thành những nhóm có tính chu kỳ, giúp bản nhạc có sự vận động đều đặn và có trật tự."
+        },
+        {
+          "question": "Phách là gì?",
+          "answer": "Phách là đơn vị thời gian cơ bản được dùng để đếm và cảm nhận nhịp trong âm nhạc."
+        },
+        {
+          "question": "Tiết tấu là gì?",
+          "answer": "Tiết tấu là cách sắp xếp các âm thanh và khoảng lặng có độ dài ngắn khác nhau theo thời gian."
+        },
+        {
+          "question": "Nhịp và tiết tấu có giống nhau không?",
+          "answer": "Không. Nhịp tổ chức các phách thành từng nhóm có tính chu kỳ, còn tiết tấu là cách sắp xếp độ dài ngắn của âm thanh và khoảng lặng."
+        },
+        {
+          "question": "Nhịp và phách khác nhau như thế nào?",
+          "answer": "Nhịp là cách tổ chức các phách thành nhóm, còn phách là đơn vị cơ bản dùng để đếm trong mỗi nhóm đó."
+        },
+        {
+          "question": "Ô nhịp là gì?",
+          "answer": "Ô nhịp là phần bản nhạc nằm giữa hai vạch nhịp liên tiếp, có tổng trường độ theo quy định của số chỉ nhịp."
+        },
+        {
+          "question": "Một bản nhạc có thể có nhiều tiết tấu khác nhau không?",
+          "answer": "Có. Trong cùng một loại nhịp, bản nhạc có thể sử dụng nhiều cách sắp xếp nốt dài, nốt ngắn và dấu lặng khác nhau."
+        }
+      ],
+      "application": [
+        "Phân biệt nhịp, phách, tiết tấu và ô nhịp.",
+        "Làm cơ sở để học cách đọc số chỉ nhịp.",
+        "Hỗ trợ đếm phách khi hát hoặc chơi nhạc cụ.",
+        "Nhận biết cách tổ chức thời gian trong bản nhạc.",
+        "Làm nền tảng để đọc và thực hành các mẫu tiết tấu đơn giản."
+      ],
+      "common_mistakes": [
+        "Cho rằng nhịp, phách và tiết tấu là cùng một khái niệm.",
+        "Nhầm phách với một nốt nhạc cụ thể.",
+        "Cho rằng tiết tấu chỉ bao gồm nốt nhạc mà không có dấu lặng.",
+        "Cho rằng các ô nhịp trong cùng một bản nhạc luôn phải có tiết tấu giống nhau.",
+        "Nhầm vạch nhịp với phách.",
+        "Cho rằng mỗi nốt nhạc tương ứng với một phách."
+      ],
+      "related_terms": [
+        "so_chi_nhip",
+        "phach_manh_phach_nhe",
+        "cac_loai_nhip_co_ban",
+        "truong_do_not_nhac",
+        "truong_do_dau_lang"
+      ]
+    },
+    {
+      "id": "so_chi_nhip",
+      "name": "Số chỉ nhịp và cách đọc",
+      "aliases": [
+        "số chỉ nhịp",
+        "chỉ số nhịp",
+        "ký hiệu nhịp",
+        "nhịp 2/4",
+        "nhịp 3/4",
+        "nhịp 4/4",
+        "nhịp 6/8",
+        "time signature"
+      ],
+      "definition": "Số chỉ nhịp là ký hiệu gồm hai con số được viết theo chiều dọc ở đầu bản nhạc, sau khóa nhạc và hóa biểu. Số phía trên cho biết số đơn vị trường độ được quy định trong mỗi ô nhịp theo cách tổ chức của loại nhịp. Số phía dưới cho biết loại hình nốt được dùng làm đơn vị quy ước về trường độ. Trong nhịp đơn, số phía trên thường cũng chính là số phách chính trong mỗi ô nhịp.",
+      "function": [
+        "Cho biết cách tổ chức các phách trong mỗi ô nhịp.",
+        "Xác định tổng trường độ được quy định trong một ô nhịp.",
+        "Cho biết loại hình nốt được dùng làm đơn vị quy ước.",
+        "Giúp người biểu diễn xác định cách đếm và cảm nhận nhịp.",
+        "Là căn cứ để phân biệt các loại nhịp."
+      ],
+      "structure": {
+        "upper_number": {
+          "name": "Số phía trên",
+          "definition": "Cho biết số đơn vị trường độ được tính trong một ô nhịp. Với nhịp đơn, con số này thường là số phách chính.",
+          "examples": [
+            "Số 2: hai đơn vị nốt theo mẫu số phía dưới trong một ô nhịp.",
+            "Số 3: ba đơn vị nốt theo mẫu số phía dưới trong một ô nhịp.",
+            "Số 4: bốn đơn vị nốt theo mẫu số phía dưới trong một ô nhịp.",
+            "Số 6: sáu đơn vị nốt theo mẫu số phía dưới trong một ô nhịp."
+          ]
+        },
+        "lower_number": {
+          "name": "Số phía dưới",
+          "definition": "Cho biết loại hình nốt được dùng làm đơn vị quy ước khi tính trường độ.",
+          "mapping": [
+            {
+              "number": 1,
+              "note_value": "Nốt tròn",
+              "fraction_of_whole_note": "1"
+            },
+            {
+              "number": 2,
+              "note_value": "Nốt trắng",
+              "fraction_of_whole_note": "1/2"
+            },
+            {
+              "number": 4,
+              "note_value": "Nốt đen",
+              "fraction_of_whole_note": "1/4"
+            },
+            {
+              "number": 8,
+              "note_value": "Nốt móc đơn",
+              "fraction_of_whole_note": "1/8"
+            },
+            {
+              "number": 16,
+              "note_value": "Nốt móc kép",
+              "fraction_of_whole_note": "1/16"
+            }
+          ]
+        },
+        "common_time_signatures": [
+          {
+            "time_signature": "2/4",
+            "meaning": "Một ô nhịp có tổng trường độ bằng hai nốt đen, thường được tổ chức thành hai phách chính.",
+            "counting": "1 - 2"
+          },
+          {
+            "time_signature": "3/4",
+            "meaning": "Một ô nhịp có tổng trường độ bằng ba nốt đen, thường được tổ chức thành ba phách chính.",
+            "counting": "1 - 2 - 3"
+          },
+          {
+            "time_signature": "4/4",
+            "meaning": "Một ô nhịp có tổng trường độ bằng bốn nốt đen, thường được tổ chức thành bốn phách chính.",
+            "counting": "1 - 2 - 3 - 4"
+          },
+          {
+            "time_signature": "6/8",
+            "meaning": "Một ô nhịp có tổng trường độ bằng sáu nốt móc đơn. Thông thường, sáu đơn vị này được nhóm thành hai phách lớn, mỗi phách bằng một nốt đen chấm dôi.",
+            "counting": "1-2-3, 4-5-6"
+          }
+        ]
+      },
+      "rules": [
+        "Số chỉ nhịp thường được ghi ở đầu bản nhạc sau khóa nhạc và hóa biểu.",
+        "Số phía trên cho biết số đơn vị trường độ được tính trong một ô nhịp.",
+        "Số phía dưới cho biết loại hình nốt được dùng làm đơn vị quy ước.",
+        "Số 4 phía dưới tương ứng với nốt đen.",
+        "Số 8 phía dưới tương ứng với nốt móc đơn.",
+        "Số 2 phía dưới tương ứng với nốt trắng.",
+        "Trong nhịp đơn như 2/4, 3/4 và 4/4, số phía trên cho biết số phách chính và số phía dưới cho biết trường độ của mỗi phách.",
+        "Trong nhịp kép như 6/8, sáu đơn vị móc đơn thường được nhóm thành hai phách lớn, mỗi phách gồm ba móc đơn.",
+        "Tổng trường độ các nốt và dấu lặng trong một ô nhịp phải phù hợp với số chỉ nhịp.",
+        "Không được nhầm số chỉ nhịp với ký hiệu tốc độ BPM."
+      ],
+      "examples": [
+        {
+          "question": "Số chỉ nhịp là gì?",
+          "answer": "Số chỉ nhịp là ký hiệu gồm hai con số được viết chồng lên nhau ở đầu bản nhạc, cho biết cách tổ chức trường độ và phách trong mỗi ô nhịp."
+        },
+        {
+          "question": "Số phía trên của số chỉ nhịp có ý nghĩa gì?",
+          "answer": "Số phía trên cho biết số đơn vị trường độ được tính trong một ô nhịp. Với nhịp đơn, đó thường là số phách chính."
+        },
+        {
+          "question": "Số phía dưới của số chỉ nhịp có ý nghĩa gì?",
+          "answer": "Số phía dưới cho biết loại hình nốt được dùng làm đơn vị quy ước, chẳng hạn số 4 tương ứng với nốt đen và số 8 tương ứng với nốt móc đơn."
+        },
+        {
+          "question": "Nhịp 2/4 có ý nghĩa gì?",
+          "answer": "Nhịp 2/4 có tổng trường độ bằng hai nốt đen trong mỗi ô nhịp và thường được tổ chức thành hai phách chính."
+        },
+        {
+          "question": "Nhịp 3/4 có ý nghĩa gì?",
+          "answer": "Nhịp 3/4 có tổng trường độ bằng ba nốt đen trong mỗi ô nhịp và thường được tổ chức thành ba phách chính."
+        },
+        {
+          "question": "Nhịp 4/4 có ý nghĩa gì?",
+          "answer": "Nhịp 4/4 có tổng trường độ bằng bốn nốt đen trong mỗi ô nhịp và thường được tổ chức thành bốn phách chính."
+        },
+        {
+          "question": "Nhịp 6/8 có bao nhiêu nốt móc đơn trong một ô nhịp?",
+          "answer": "Nhịp 6/8 có sáu đơn vị nốt móc đơn trong một ô nhịp. Thông thường, chúng được nhóm thành hai phách lớn, mỗi phách gồm ba nốt móc đơn."
+        },
+        {
+          "question": "Số 4 ở dưới trong nhịp 3/4 biểu thị điều gì?",
+          "answer": "Số 4 biểu thị nốt đen là đơn vị quy ước về trường độ. Trong nhịp 3/4, mỗi ô nhịp có tổng trường độ bằng ba nốt đen."
+        },
+        {
+          "question": "Số 8 ở dưới trong nhịp 6/8 biểu thị điều gì?",
+          "answer": "Số 8 biểu thị nốt móc đơn là đơn vị quy ước về trường độ. Mỗi ô nhịp có tổng trường độ bằng sáu nốt móc đơn."
+        }
+      ],
+      "application": [
+        "Đọc và giải thích số chỉ nhịp trên bản nhạc.",
+        "Xác định tổng trường độ trong mỗi ô nhịp.",
+        "Nhận biết số phách chính trong các loại nhịp đơn.",
+        "Phân biệt nhịp 2/4, 3/4, 4/4 và 6/8.",
+        "Kiểm tra tổng trường độ các nốt và dấu lặng trong một ô nhịp."
+      ],
+      "common_mistakes": [
+        "Đọc số chỉ nhịp từ dưới lên trên.",
+        "Cho rằng số phía dưới luôn cho biết số phách trong ô nhịp.",
+        "Nhầm số 4 với nốt trắng thay vì nốt đen.",
+        "Nhầm số 8 với nốt đen thay vì nốt móc đơn.",
+        "Cho rằng nhịp 6/8 có sáu phách lớn giống nhịp 6/4.",
+        "Không phân biệt đơn vị trường độ với cách nhóm phách.",
+        "Nhầm số chỉ nhịp với số chỉ tốc độ BPM."
+      ],
+      "related_terms": [
+        "nhip_va_tiet_tau_khai_niem",
+        "phach_manh_phach_nhe",
+        "cac_loai_nhip_co_ban",
+        "truong_do_not_nhac"
+      ]
+    },
+    {
+      "id": "phach_manh_phach_nhe",
+      "name": "Phách mạnh và phách nhẹ",
+      "aliases": [
+        "phách mạnh",
+        "phách nhẹ",
+        "phách mạnh vừa",
+        "trọng âm trong nhịp",
+        "điểm nhấn của nhịp",
+        "strong beat",
+        "weak beat"
+      ],
+      "definition": "Phách mạnh và phách nhẹ là cách phân biệt mức độ nhấn của các phách trong một ô nhịp. Phách mạnh thường có cảm giác nổi bật hơn, đóng vai trò làm điểm tựa cho nhịp điệu. Phách nhẹ có mức độ nhấn yếu hơn, giúp tạo sự luân phiên và cân bằng giữa các phách. Một số loại nhịp còn có phách mạnh vừa hoặc phách nhấn phụ.",
+      "function": [
+        "Tạo điểm nhấn và sự phân biệt giữa các phách trong ô nhịp.",
+        "Giúp người biểu diễn cảm nhận rõ cấu trúc nhịp.",
+        "Hỗ trợ việc đếm nhịp và giữ nhịp khi trình diễn.",
+        "Tạo đặc điểm vận động riêng cho từng loại nhịp.",
+        "Giúp người nghe cảm nhận sự luân phiên giữa các điểm nhấn và các phách nhẹ."
+      ],
+      "structure": {
+        "strong_beat": {
+          "name": "Phách mạnh",
+          "definition": "Phách có mức độ nhấn nổi bật hơn những phách nhẹ trong cùng một nhóm nhịp.",
+          "characteristics": [
+            "Thường xuất hiện ở đầu ô nhịp.",
+            "Tạo cảm giác điểm tựa và định hướng cho nhóm phách.",
+            "Có thể được thể hiện bằng cách nhấn nhẹ trong quá trình trình diễn."
+          ]
+        },
+        "weak_beat": {
+          "name": "Phách nhẹ",
+          "definition": "Phách có mức độ nhấn yếu hơn phách mạnh trong cùng một nhóm nhịp.",
+          "characteristics": [
+            "Giúp tạo sự cân bằng với phách mạnh.",
+            "Thường nằm giữa hoặc sau các phách mạnh.",
+            "Không có nghĩa là âm thanh phải rất nhỏ hoặc không được phát ra."
+          ]
+        },
+        "accent_patterns": [
+          {
+            "time_signature": "2/4",
+            "pattern": [
+              "Mạnh",
+              "Nhẹ"
+            ],
+            "counting": "1 - 2"
+          },
+          {
+            "time_signature": "3/4",
+            "pattern": [
+              "Mạnh",
+              "Nhẹ",
+              "Nhẹ"
+            ],
+            "counting": "1 - 2 - 3"
+          },
+          {
+            "time_signature": "4/4",
+            "pattern": [
+              "Mạnh",
+              "Nhẹ",
+              "Mạnh vừa",
+              "Nhẹ"
+            ],
+            "counting": "1 - 2 - 3 - 4"
+          },
+          {
+            "time_signature": "6/8",
+            "pattern": [
+              "Mạnh",
+              "Nhẹ",
+              "Nhẹ",
+              "Mạnh vừa",
+              "Nhẹ",
+              "Nhẹ"
+            ],
+            "counting": "1 - 2 - 3 - 4 - 5 - 6"
+          }
+        ]
+      },
+      "rules": [
+        "Phách mạnh thường là phách đầu tiên của ô nhịp.",
+        "Trong nhịp 2/4, phách thứ nhất mạnh và phách thứ hai nhẹ.",
+        "Trong nhịp 3/4, phách thứ nhất mạnh, phách thứ hai và thứ ba nhẹ.",
+        "Trong nhịp 4/4, phách thứ nhất mạnh, phách thứ hai nhẹ, phách thứ ba thường được nhấn vừa và phách thứ tư nhẹ.",
+        "Trong nhịp 6/8 thông dụng, sáu đơn vị móc đơn thường được nhóm thành hai phách lớn, đầu mỗi nhóm có điểm nhấn.",
+        "Điểm nhấn ở đầu ô nhịp thường nổi bật hơn điểm nhấn phụ trong cùng ô nhịp.",
+        "Phách mạnh không đồng nghĩa với việc phải hát hoặc chơi thật to.",
+        "Mức độ nhấn có thể được thể hiện bằng cường độ hoặc cách tổ chức âm nhạc tùy phong cách.",
+        "Cách nhấn phách có thể thay đổi trong một số tác phẩm và phong cách âm nhạc."
+      ],
+      "examples": [
+        {
+          "question": "Phách mạnh là gì?",
+          "answer": "Phách mạnh là phách có mức độ nhấn nổi bật hơn các phách nhẹ trong cùng một ô nhịp."
+        },
+        {
+          "question": "Phách nhẹ là gì?",
+          "answer": "Phách nhẹ là phách có mức độ nhấn yếu hơn phách mạnh, góp phần tạo sự cân bằng trong nhóm nhịp."
+        },
+        {
+          "question": "Trong nhịp 2/4, phách nào mạnh?",
+          "answer": "Phách thứ nhất mạnh, phách thứ hai nhẹ."
+        },
+        {
+          "question": "Trong nhịp 3/4, phách nào mạnh?",
+          "answer": "Phách thứ nhất mạnh, phách thứ hai và thứ ba nhẹ."
+        },
+        {
+          "question": "Trong nhịp 4/4, phách nào mạnh?",
+          "answer": "Phách thứ nhất mạnh, phách thứ hai nhẹ, phách thứ ba thường được nhấn vừa và phách thứ tư nhẹ."
+        },
+        {
+          "question": "Trong nhịp 6/8, các điểm nhấn được tổ chức như thế nào?",
+          "answer": "Nhịp 6/8 thường được cảm nhận thành hai phách lớn, mỗi phách gồm ba nốt móc đơn. Đầu nhóm thứ nhất là điểm nhấn mạnh, đầu nhóm thứ hai là điểm nhấn phụ."
+        },
+        {
+          "question": "Phách mạnh có nghĩa là phải hát thật to không?",
+          "answer": "Không. Phách mạnh là điểm nhấn trong tổ chức nhịp, không nhất thiết phải hát hoặc chơi thật to."
+        },
+        {
+          "question": "Tại sao cần phân biệt phách mạnh và phách nhẹ?",
+          "answer": "Việc phân biệt phách mạnh và phách nhẹ giúp người học cảm nhận cấu trúc nhịp, đếm nhịp chính xác và trình diễn đúng điểm nhấn."
+        }
+      ],
+      "application": [
+        "Luyện đếm phách mạnh và phách nhẹ trong nhịp 2/4, 3/4 và 4/4.",
+        "Vỗ tay hoặc gõ nhịp để cảm nhận sự luân phiên giữa các phách.",
+        "Luyện giữ nhịp khi hát hoặc chơi nhạc cụ.",
+        "Nhận biết điểm nhấn trong một ô nhịp.",
+        "Phân biệt phách mạnh với ký hiệu cường độ."
+      ],
+      "common_mistakes": [
+        "Cho rằng phách mạnh là phách phải phát ra âm thanh thật lớn.",
+        "Cho rằng tất cả các phách trong một ô nhịp đều mạnh như nhau.",
+        "Nhầm phách mạnh với nốt nhạc có trường độ dài nhất.",
+        "Cho rằng phách thứ ba trong nhịp 4/4 hoàn toàn giống phách nhẹ thứ hai.",
+        "Nhầm cách nhóm phách trong nhịp 6/8 với nhịp 3/4.",
+        "Không chú ý đến phách đầu tiên khi bắt đầu đếm một ô nhịp."
+      ],
+      "related_terms": [
+        "nhip_va_tiet_tau_khai_niem",
+        "so_chi_nhip",
+        "cac_loai_nhip_co_ban"
+      ]
+    },
+    {
+      "id": "cac_loai_nhip_co_ban",
+      "name": "Các loại nhịp cơ bản và cách nhận biết",
+      "aliases": [
+        "các loại nhịp",
+        "nhịp đơn",
+        "nhịp kép",
+        "nhịp 2/4",
+        "nhịp 3/4",
+        "nhịp 4/4",
+        "nhịp 6/8",
+        "nhịp 9/8",
+        "nhịp 12/8",
+        "simple meter",
+        "compound meter"
+      ],
+      "definition": "Các loại nhịp cơ bản là những cách tổ chức phách thường gặp trong âm nhạc. Có thể phân biệt chúng dựa vào số chỉ nhịp, số phách chính và cách chia nhỏ phách. Nhịp đơn là loại nhịp mà mỗi phách chính thường chia thành hai phần bằng nhau. Nhịp kép là loại nhịp mà mỗi phách chính thường chia thành ba phần bằng nhau. Các ví dụ phổ biến gồm nhịp 2/4, 3/4, 4/4 và 6/8.",
+      "function": [
+        "Giúp xác định cấu trúc phách của bản nhạc.",
+        "Hỗ trợ người học nhận biết đặc điểm vận động của từng loại nhịp.",
+        "Giúp lựa chọn cách đếm và cách nhấn nhịp phù hợp.",
+        "Tạo cơ sở để phân biệt các bản nhạc có tổ chức nhịp khác nhau.",
+        "Hỗ trợ việc đọc, hát và trình diễn đúng cấu trúc nhịp."
+      ],
+      "structure": {
+        "simple_meter": {
+          "name": "Nhịp đơn",
+          "definition": "Nhịp đơn là loại nhịp mà mỗi phách chính có thể chia thành hai đơn vị nhỏ bằng nhau.",
+          "common_types": [
+            {
+              "time_signature": "2/4",
+              "main_beats": 2,
+              "beat_unit": "Nốt đen",
+              "beat_pattern": "Mạnh - Nhẹ",
+              "counting": "1 - 2",
+              "characteristics": "Có hai phách chính trong một ô nhịp, tạo cảm giác vận động theo nhóm hai."
+            },
+            {
+              "time_signature": "3/4",
+              "main_beats": 3,
+              "beat_unit": "Nốt đen",
+              "beat_pattern": "Mạnh - Nhẹ - Nhẹ",
+              "counting": "1 - 2 - 3",
+              "characteristics": "Có ba phách chính trong một ô nhịp, tạo cảm giác vận động theo nhóm ba."
+            },
+            {
+              "time_signature": "4/4",
+              "main_beats": 4,
+              "beat_unit": "Nốt đen",
+              "beat_pattern": "Mạnh - Nhẹ - Mạnh vừa - Nhẹ",
+              "counting": "1 - 2 - 3 - 4",
+              "characteristics": "Có bốn phách chính trong một ô nhịp, thường được cảm nhận theo nhóm bốn."
+            }
+          ]
+        },
+        "compound_meter": {
+          "name": "Nhịp kép",
+          "definition": "Nhịp kép là loại nhịp mà mỗi phách chính thường được chia thành ba đơn vị nhỏ bằng nhau.",
+          "common_types": [
+            {
+              "time_signature": "6/8",
+              "main_beats": 2,
+              "subdivision_units": 6,
+              "main_beat_unit": "Nốt đen chấm dôi",
+              "subdivision_unit": "Nốt móc đơn",
+              "beat_pattern": "Mạnh - Nhẹ - Nhẹ - Mạnh vừa - Nhẹ - Nhẹ",
+              "counting": "1-2-3, 4-5-6",
+              "characteristics": "Sáu nốt móc đơn thường được nhóm thành hai phách lớn."
+            },
+            {
+              "time_signature": "9/8",
+              "main_beats": 3,
+              "subdivision_units": 9,
+              "main_beat_unit": "Nốt đen chấm dôi",
+              "subdivision_unit": "Nốt móc đơn",
+              "beat_pattern": "Mạnh - Nhẹ - Nhẹ, Nhẹ - Nhẹ - Nhẹ, Nhẹ - Nhẹ - Nhẹ",
+              "counting": "1-2-3, 4-5-6, 7-8-9",
+              "characteristics": "Chín nốt móc đơn thường được nhóm thành ba phách lớn."
+            },
+            {
+              "time_signature": "12/8",
+              "main_beats": 4,
+              "subdivision_units": 12,
+              "main_beat_unit": "Nốt đen chấm dôi",
+              "subdivision_unit": "Nốt móc đơn",
+              "beat_pattern": "Bốn nhóm, mỗi nhóm gồm ba nốt móc đơn",
+              "counting": "1-2-3, 4-5-6, 7-8-9, 10-11-12",
+              "characteristics": "Mười hai nốt móc đơn thường được nhóm thành bốn phách lớn."
+            }
+          ]
+        },
+        "comparison": [
+          {
+            "time_signature": "2/4",
+            "main_beats": 2,
+            "beat_pattern": "Mạnh - Nhẹ",
+            "main_feeling": "Nhóm hai"
+          },
+          {
+            "time_signature": "3/4",
+            "main_beats": 3,
+            "beat_pattern": "Mạnh - Nhẹ - Nhẹ",
+            "main_feeling": "Nhóm ba"
+          },
+          {
+            "time_signature": "4/4",
+            "main_beats": 4,
+            "beat_pattern": "Mạnh - Nhẹ - Mạnh vừa - Nhẹ",
+            "main_feeling": "Nhóm bốn"
+          },
+          {
+            "time_signature": "6/8",
+            "main_beats": 2,
+            "beat_pattern": "Hai nhóm, mỗi nhóm ba móc đơn",
+            "main_feeling": "Hai phách lớn"
+          }
+        ]
+      },
+      "rules": [
+        "Có thể nhận biết loại nhịp thông qua số chỉ nhịp ở đầu bản nhạc.",
+        "Nhịp 2/4 có hai phách chính trong mỗi ô nhịp, mỗi phách bằng một nốt đen.",
+        "Nhịp 3/4 có ba phách chính trong mỗi ô nhịp, mỗi phách bằng một nốt đen.",
+        "Nhịp 4/4 có bốn phách chính trong mỗi ô nhịp, mỗi phách bằng một nốt đen.",
+        "Nhịp 6/8 có sáu đơn vị nốt móc đơn trong mỗi ô nhịp và thường được nhóm thành hai phách lớn.",
+        "Nhịp 9/8 thường được nhóm thành ba phách lớn, mỗi phách gồm ba nốt móc đơn.",
+        "Nhịp 12/8 thường được nhóm thành bốn phách lớn, mỗi phách gồm ba nốt móc đơn.",
+        "Nhịp đơn có phách chính thường chia thành hai phần bằng nhau.",
+        "Nhịp kép có phách chính thường chia thành ba phần bằng nhau.",
+        "Không được chỉ dựa vào số lượng nốt xuất hiện trong một ô nhịp để xác định số phách.",
+        "Một ô nhịp có thể chứa nhiều nốt hoặc dấu lặng, nhưng tổng trường độ phải phù hợp với số chỉ nhịp.",
+        "Nhịp 3/4 và 6/8 có cách tổ chức phách chính khác nhau dù đều có thể tạo cảm giác chia ba.",
+        "Loại nhịp không tự quyết định tốc độ nhanh hay chậm của bản nhạc."
+      ],
+      "examples": [
+        {
+          "question": "Nhịp 2/4 thuộc loại nhịp nào?",
+          "answer": "Nhịp 2/4 là nhịp đơn, có hai phách chính trong mỗi ô nhịp và mỗi phách có giá trị một nốt đen."
+        },
+        {
+          "question": "Nhịp 3/4 thuộc loại nhịp nào?",
+          "answer": "Nhịp 3/4 là nhịp đơn, có ba phách chính trong mỗi ô nhịp và mỗi phách có giá trị một nốt đen."
+        },
+        {
+          "question": "Nhịp 4/4 có bao nhiêu phách?",
+          "answer": "Nhịp 4/4 có bốn phách chính trong mỗi ô nhịp."
+        },
+        {
+          "question": "Nhịp 6/8 thuộc loại nhịp nào?",
+          "answer": "Nhịp 6/8 là nhịp kép. Sáu nốt móc đơn trong một ô nhịp thường được nhóm thành hai phách lớn, mỗi phách gồm ba nốt móc đơn."
+        },
+        {
+          "question": "Nhịp 9/8 thường có bao nhiêu phách lớn?",
+          "answer": "Nhịp 9/8 thường có ba phách lớn, mỗi phách gồm ba nốt móc đơn."
+        },
+        {
+          "question": "Nhịp 12/8 thường có bao nhiêu phách lớn?",
+          "answer": "Nhịp 12/8 thường có bốn phách lớn, mỗi phách gồm ba nốt móc đơn."
+        },
+        {
+          "question": "Nhịp 2/4 và 3/4 khác nhau như thế nào?",
+          "answer": "Nhịp 2/4 có hai phách chính trong mỗi ô nhịp, còn nhịp 3/4 có ba phách chính. Nhịp 2/4 thường có cách nhấn mạnh - nhẹ, còn nhịp 3/4 có cách nhấn mạnh - nhẹ - nhẹ."
+        },
+        {
+          "question": "Nhịp 3/4 và 6/8 có giống nhau không?",
+          "answer": "Không. Nhịp 3/4 thường có ba phách chính, mỗi phách bằng một nốt đen. Nhịp 6/8 thường có hai phách lớn, mỗi phách bằng một nốt đen chấm dôi và chia thành ba nốt móc đơn."
+        },
+        {
+          "question": "Nhịp có quyết định bản nhạc nhanh hay chậm không?",
+          "answer": "Không. Nhịp quy định cách tổ chức và nhóm phách, còn tốc độ cho biết mức độ nhanh hoặc chậm của sự vận động âm nhạc."
+        }
+      ],
+      "application": [
+        "Nhận biết nhịp 2/4, 3/4, 4/4 và 6/8 qua số chỉ nhịp.",
+        "Luyện đếm phách theo từng loại nhịp.",
+        "Thực hành vỗ tay theo điểm nhấn mạnh và nhẹ.",
+        "Phân biệt nhịp đơn và nhịp kép.",
+        "Luyện đọc các ô nhịp có sự kết hợp giữa nốt nhạc và dấu lặng.",
+        "Nhận biết sự khác nhau giữa nhịp 3/4 và nhịp 6/8."
+      ],
+      "common_mistakes": [
+        "Cho rằng nhịp 2/4 có bốn phách vì có số 4 ở dưới.",
+        "Cho rằng nhịp 3/4 có bốn phách vì số 4 biểu thị nốt đen.",
+        "Cho rằng nhịp 6/8 có sáu phách lớn.",
+        "Nhầm nhịp 3/4 với nhịp 6/8.",
+        "Dựa vào số lượng nốt thay vì số chỉ nhịp để xác định loại nhịp.",
+        "Nhầm loại nhịp với tốc độ của bản nhạc.",
+        "Cho rằng tất cả các loại nhịp đều có cách chia phách giống nhau."
+      ],
+      "related_terms": [
+        "nhip_va_tiet_tau_khai_niem",
+        "so_chi_nhip",
+        "phach_manh_phach_nhe",
+        "phan_chia_phach"
+      ]
+    },
+    {
+      "id": "truong_do_not_nhac",
+      "name": "Trường độ các nốt nhạc",
+      "aliases": [
+        "trường độ nốt nhạc",
+        "giá trị nốt nhạc",
+        "độ dài nốt nhạc",
+        "nốt tròn",
+        "nốt trắng",
+        "nốt đen",
+        "nốt móc đơn",
+        "nốt móc kép",
+        "note values",
+        "note duration"
+      ],
+      "definition": "Trường độ là độ dài thời gian ngân của một nốt nhạc. Trong ký âm thông dụng, trường độ được thể hiện thông qua hình dạng của đầu nốt, thân nốt và các dấu móc hoặc vạch nối. Các loại nốt cơ bản gồm nốt tròn, nốt trắng, nốt đen, nốt móc đơn và nốt móc kép. Giá trị tương đối giữa các nốt giúp người học xác định thời gian ngân của âm thanh và cách kết hợp chúng trong một ô nhịp.",
+      "function": [
+        "Biểu thị thời gian ngân dài hoặc ngắn của âm thanh.",
+        "Giúp người học đọc và thực hiện tiết tấu.",
+        "Là cơ sở để tính tổng trường độ trong một ô nhịp.",
+        "Giúp phân biệt các hình thái tiết tấu khác nhau.",
+        "Hỗ trợ việc kết hợp các nốt trong khi hát hoặc chơi nhạc cụ."
+      ],
+      "structure": {
+        "note_values": [
+          {
+            "name": "Nốt tròn",
+            "english": "Whole note",
+            "relative_value": "1",
+            "equivalent_quarter_notes": 4,
+            "description": "Có đầu nốt hình bầu dục rỗng, không có thân nốt."
+          },
+          {
+            "name": "Nốt trắng",
+            "english": "Half note",
+            "relative_value": "1/2",
+            "equivalent_quarter_notes": 2,
+            "description": "Có đầu nốt hình bầu dục rỗng và có thân nốt."
+          },
+          {
+            "name": "Nốt đen",
+            "english": "Quarter note",
+            "relative_value": "1/4",
+            "equivalent_quarter_notes": 1,
+            "description": "Có đầu nốt tô đen và có thân nốt."
+          },
+          {
+            "name": "Nốt móc đơn",
+            "english": "Eighth note",
+            "relative_value": "1/8",
+            "equivalent_quarter_notes": 1,
+            "description": "Có đầu nốt tô đen, thân nốt và một dấu móc."
+          },
+          {
+            "name": "Nốt móc kép",
+            "english": "Sixteenth note",
+            "relative_value": "1/16",
+            "equivalent_quarter_notes": 0.5,
+            "description": "Có đầu nốt tô đen, thân nốt và hai dấu móc."
+          }
+        ],
+        "relationship": [
+          "1 nốt tròn = 2 nốt trắng.",
+          "1 nốt tròn = 4 nốt đen.",
+          "1 nốt trắng = 2 nốt đen.",
+          "1 nốt đen = 2 nốt móc đơn.",
+          "1 nốt móc đơn = 2 nốt móc kép.",
+          "1 nốt trắng = 4 nốt móc đơn.",
+          "1 nốt đen = 4 nốt móc kép."
+        ]
+      },
+      "rules": [
+        "Trường độ của nốt nhạc được xác định bằng hình dạng ký hiệu nốt.",
+        "Nốt tròn có trường độ dài gấp đôi nốt trắng.",
+        "Nốt trắng có trường độ dài gấp đôi nốt đen.",
+        "Nốt đen có trường độ dài gấp đôi nốt móc đơn.",
+        "Nốt móc đơn có trường độ dài gấp đôi nốt móc kép.",
+        "Trong cách quy đổi thông dụng, nốt đen được lấy làm đơn vị so sánh.",
+        "Trường độ thực tế tính theo giây còn phụ thuộc vào tốc độ của bản nhạc.",
+        "Không thể xác định thời gian ngân chính xác bằng giây nếu chưa biết tốc độ và đơn vị phách.",
+        "Khi cộng trường độ các nốt trong một ô nhịp, cần quy đổi chúng về cùng một đơn vị."
+      ],
+      "examples": [
+        {
+          "question": "Trường độ nốt nhạc là gì?",
+          "answer": "Trường độ là độ dài thời gian ngân của một nốt nhạc, được biểu thị bằng hình dạng ký hiệu nốt."
+        },
+        {
+          "question": "Nốt tròn bằng bao nhiêu nốt đen?",
+          "answer": "Một nốt tròn có trường độ bằng bốn nốt đen."
+        },
+        {
+          "question": "Nốt trắng bằng bao nhiêu nốt đen?",
+          "answer": "Một nốt trắng có trường độ bằng hai nốt đen."
+        },
+        {
+          "question": "Nốt đen bằng bao nhiêu nốt móc đơn?",
+          "answer": "Một nốt đen có trường độ bằng hai nốt móc đơn."
+        },
+        {
+          "question": "Nốt móc đơn bằng bao nhiêu nốt móc kép?",
+          "answer": "Một nốt móc đơn có trường độ bằng hai nốt móc kép."
+        },
+        {
+          "question": "Một nốt trắng và hai nốt đen có trường độ như thế nào?",
+          "answer": "Một nốt trắng và hai nốt đen có tổng trường độ bằng nhau."
+        },
+        {
+          "question": "Trong nhịp 4/4, một nốt tròn có thể chiếm bao nhiêu ô nhịp?",
+          "answer": "Một nốt tròn có trường độ bằng bốn nốt đen, vì vậy có thể chiếm trọn một ô nhịp 4/4."
+        },
+        {
+          "question": "Trường độ nốt nhạc có quyết định cao độ không?",
+          "answer": "Không. Trường độ biểu thị độ dài thời gian của âm thanh, còn cao độ biểu thị âm thanh cao hay thấp."
+        }
+      ],
+      "application": [
+        "Nhận biết các loại nốt thông qua hình dạng ký hiệu.",
+        "Quy đổi trường độ giữa các loại nốt.",
+        "Tính tổng trường độ trong một ô nhịp.",
+        "Đọc và thực hành các mẫu tiết tấu cơ bản.",
+        "Phân biệt trường độ với cao độ và cường độ."
+      ],
+      "common_mistakes": [
+        "Nhầm nốt trắng với nốt đen.",
+        "Nhầm một dấu móc với hai dấu móc.",
+        "Cho rằng nốt có hình dạng lớn hơn thì luôn phát ra âm thanh to hơn.",
+        "Cho rằng nốt tròn luôn kéo dài bốn giây.",
+        "Nhầm trường độ với cao độ.",
+        "Không quy đổi các nốt về cùng đơn vị khi tính tổng trường độ."
+      ],
+      "related_terms": [
+        "nhip_va_tiet_tau_khai_niem",
+        "so_chi_nhip",
+        "truong_do_dau_lang",
+        "dau_cham_doi_va_dau_noi",
+        "cach_tao_va_doc_tiet_tau"
+      ]
+    },
+    {
+      "id": "truong_do_dau_lang",
+      "name": "Trường độ các dấu lặng",
+      "aliases": [
+        "dấu lặng",
+        "dấu nghỉ",
+        "dấu lặng tròn",
+        "dấu lặng trắng",
+        "dấu lặng đen",
+        "dấu lặng đơn",
+        "dấu lặng kép",
+        "rest symbols",
+        "rest values"
+      ],
+      "definition": "Dấu lặng là ký hiệu âm nhạc biểu thị khoảng thời gian không phát ra âm thanh theo trường độ nhất định. Mỗi dấu lặng có giá trị trường độ tương ứng với một loại nốt nhạc. Dấu lặng giúp tạo khoảng nghỉ trong giai điệu, tiết tấu và bản nhạc.",
+      "function": [
+        "Biểu thị khoảng thời gian im lặng trong âm nhạc.",
+        "Tạo sự ngắt nghỉ và phân chia các ý nhạc.",
+        "Giúp tiết tấu có sự đa dạng giữa âm thanh và khoảng lặng.",
+        "Hỗ trợ người biểu diễn xác định thời điểm cần nghỉ.",
+        "Giúp tổng trường độ trong ô nhịp được tổ chức chính xác."
+      ],
+      "structure": {
+        "rest_values": [
+          {
+            "name": "Dấu lặng tròn",
+            "english": "Whole rest",
+            "equivalent_quarter_notes": 4,
+            "description": "Có hình chữ nhật nhỏ treo dưới dòng kẻ thứ tư của khuông nhạc."
+          },
+          {
+            "name": "Dấu lặng trắng",
+            "english": "Half rest",
+            "equivalent_quarter_notes": 2,
+            "description": "Có hình chữ nhật nhỏ đặt trên dòng kẻ thứ ba của khuông nhạc."
+          },
+          {
+            "name": "Dấu lặng đen",
+            "english": "Quarter rest",
+            "equivalent_quarter_notes": 1,
+            "description": "Có hình dạng zích zắc đặc trưng, biểu thị khoảng nghỉ bằng một nốt đen."
+          },
+          {
+            "name": "Dấu lặng đơn",
+            "english": "Eighth rest",
+            "equivalent_quarter_notes": 0.5,
+            "description": "Có một móc nhỏ, biểu thị khoảng nghỉ bằng một nốt móc đơn."
+          },
+          {
+            "name": "Dấu lặng kép",
+            "english": "Sixteenth rest",
+            "equivalent_quarter_notes": 0.25,
+            "description": "Có hai móc nhỏ, biểu thị khoảng nghỉ bằng một nốt móc kép."
+          }
+        ],
+        "note_rest_relationship": [
+          "Dấu lặng tròn có trường độ bằng nốt tròn.",
+          "Dấu lặng trắng có trường độ bằng nốt trắng.",
+          "Dấu lặng đen có trường độ bằng nốt đen.",
+          "Dấu lặng đơn có trường độ bằng nốt móc đơn.",
+          "Dấu lặng kép có trường độ bằng nốt móc kép."
+        ]
+      },
+      "rules": [
+        "Dấu lặng biểu thị khoảng im lặng chứ không phải âm thanh được phát ra.",
+        "Mỗi dấu lặng có trường độ tương ứng với một loại nốt nhạc.",
+        "Dấu lặng tròn bằng bốn nốt đen về trường độ.",
+        "Dấu lặng trắng bằng hai nốt đen về trường độ.",
+        "Dấu lặng đen bằng một nốt đen về trường độ.",
+        "Dấu lặng đơn bằng một nốt móc đơn về trường độ.",
+        "Dấu lặng kép bằng một nốt móc kép về trường độ.",
+        "Dấu lặng vẫn được tính vào tổng trường độ của ô nhịp.",
+        "Khi gặp dấu lặng, người biểu diễn phải giữ đúng khoảng nghỉ theo giá trị của dấu.",
+        "Dấu lặng có thể xuất hiện ở bất kỳ vị trí thích hợp nào trong ô nhịp."
+      ],
+      "examples": [
+        {
+          "question": "Dấu lặng là gì?",
+          "answer": "Dấu lặng là ký hiệu biểu thị khoảng thời gian không phát ra âm thanh trong bản nhạc."
+        },
+        {
+          "question": "Dấu lặng đen có giá trị bao nhiêu?",
+          "answer": "Dấu lặng đen có trường độ bằng một nốt đen."
+        },
+        {
+          "question": "Dấu lặng trắng bằng bao nhiêu nốt đen?",
+          "answer": "Dấu lặng trắng có trường độ bằng hai nốt đen."
+        },
+        {
+          "question": "Dấu lặng đơn có giá trị như thế nào?",
+          "answer": "Dấu lặng đơn có trường độ bằng một nốt móc đơn, tức bằng một nửa nốt đen."
+        },
+        {
+          "question": "Dấu lặng kép có giá trị như thế nào?",
+          "answer": "Dấu lặng kép có trường độ bằng một nốt móc kép, tức bằng một phần tư nốt đen."
+        },
+        {
+          "question": "Dấu lặng có được tính vào tổng trường độ của ô nhịp không?",
+          "answer": "Có. Dấu lặng cũng chiếm một khoảng thời gian nhất định nên phải được tính vào tổng trường độ của ô nhịp."
+        },
+        {
+          "question": "Dấu lặng và nốt nhạc khác nhau như thế nào?",
+          "answer": "Nốt nhạc biểu thị âm thanh cần phát ra, còn dấu lặng biểu thị khoảng thời gian không phát ra âm thanh. Hai loại ký hiệu có trường độ tương ứng với nhau."
+        }
+      ],
+      "application": [
+        "Nhận biết các loại dấu lặng trên bản nhạc.",
+        "Xác định thời gian nghỉ của từng dấu lặng.",
+        "Tính tổng trường độ của nốt nhạc và dấu lặng trong một ô nhịp.",
+        "Luyện đọc tiết tấu có kết hợp âm thanh và khoảng nghỉ.",
+        "Thực hành giữ đúng thời gian nghỉ khi hát hoặc chơi nhạc cụ."
+      ],
+      "common_mistakes": [
+        "Nhầm dấu lặng trắng với dấu lặng tròn.",
+        "Cho rằng dấu lặng không cần tính vào trường độ của ô nhịp.",
+        "Không giữ đủ thời gian nghỉ theo giá trị dấu lặng.",
+        "Cho rằng dấu lặng có nghĩa là bỏ qua phách.",
+        "Nhầm dấu lặng đơn với dấu lặng kép.",
+        "Cho rằng dấu lặng chỉ xuất hiện ở cuối câu nhạc."
+      ],
+      "related_terms": [
+        "truong_do_not_nhac",
+        "nhip_va_tiet_tau_khai_niem",
+        "so_chi_nhip",
+        "cach_tao_va_doc_tiet_tau"
+      ]
+    },
+    {
+      "id": "dau_cham_doi_va_dau_noi",
+      "name": "Dấu chấm dôi và dấu nối",
+      "aliases": [
+        "dấu chấm dôi",
+        "dấu chấm tăng trường độ",
+        "dấu nối",
+        "dấu nối trường độ",
+        "dotted note",
+        "tie",
+        "dotted rhythm"
+      ],
+      "definition": "Dấu chấm dôi và dấu nối là hai ký hiệu có tác dụng làm thay đổi thời gian ngân của nốt nhạc. Dấu chấm dôi được đặt bên phải đầu nốt và làm tăng trường độ của nốt thêm một nửa giá trị ban đầu. Dấu nối là đường cong nối hai nốt cùng cao độ, cho phép cộng trường độ của chúng để tạo thành một âm thanh ngân liên tục.",
+      "function": [
+        "Giúp tạo ra các trường độ dài hơn hoặc phức tạp hơn các giá trị nốt cơ bản.",
+        "Tạo sự đa dạng cho tiết tấu.",
+        "Cho phép kéo dài âm thanh qua ranh giới phách hoặc ô nhịp.",
+        "Giúp thể hiện chính xác thời gian ngân của nốt nhạc."
+      ],
+      "structure": {
+        "dau_cham_doi": {
+          "name": "Dấu chấm dôi",
+          "definition": "Dấu chấm nhỏ đặt ngay bên phải đầu nốt nhạc hoặc dấu lặng, làm tăng trường độ của ký hiệu đó thêm một nửa giá trị ban đầu.",
+          "calculation": "Trường độ mới = trường độ ban đầu + một nửa trường độ ban đầu.",
+          "examples": [
+            {
+              "original": "Nốt trắng",
+              "added_value": "Nửa nốt trắng, tương đương một nốt đen",
+              "result": "Ba nốt đen"
+            },
+            {
+              "original": "Nốt đen",
+              "added_value": "Một nốt móc đơn",
+              "result": "Một nốt đen cộng một nốt móc đơn"
+            },
+            {
+              "original": "Nốt móc đơn",
+              "added_value": "Một nốt móc kép",
+              "result": "Một nốt móc đơn cộng một nốt móc kép"
+            }
+          ]
+        },
+        "dau_noi": {
+          "name": "Dấu nối",
+          "definition": "Dấu nối là đường cong nối hai nốt cùng cao độ, làm cho trường độ của chúng được cộng lại và âm thanh được ngân liên tục.",
+          "characteristics": [
+            "Nối hai nốt có cùng tên nốt và cùng cao độ thực tế.",
+            "Không phát lại âm thanh ở nốt thứ hai khi thực hiện đúng dấu nối.",
+            "Có thể nối các nốt nằm trong cùng một ô nhịp hoặc qua nhiều ô nhịp.",
+            "Giúp thể hiện trường độ không thuận tiện ghi bằng một hình nốt đơn lẻ."
+          ]
+        },
+        "tie_and_slur": {
+          "name": "Phân biệt dấu nối và dấu luyến",
+          "tie": "Dấu nối trường độ nối hai nốt cùng cao độ để cộng thời gian ngân.",
+          "slur": "Dấu luyến thường nối các nốt khác cao độ, chỉ dẫn cách thể hiện các nốt liền mạch trong một nhóm.",
+          "difference": "Dấu nối làm thay đổi tổng trường độ được ngân của âm thanh; dấu luyến chủ yếu chỉ dẫn cách trình diễn liền mạch, không cộng trường độ của các nốt."
+        }
+      },
+      "rules": [
+        "Dấu chấm dôi được đặt bên phải đầu nốt hoặc dấu lặng.",
+        "Dấu chấm dôi làm tăng trường độ thêm một nửa giá trị ban đầu.",
+        "Nốt trắng chấm dôi có trường độ bằng ba nốt đen.",
+        "Nốt đen chấm dôi có trường độ bằng một nốt đen cộng một nốt móc đơn.",
+        "Nốt móc đơn chấm dôi có trường độ bằng một nốt móc đơn cộng một nốt móc kép.",
+        "Dấu chấm dôi cũng có thể được sử dụng với dấu lặng.",
+        "Dấu nối trường độ nối hai nốt cùng cao độ.",
+        "Khi gặp dấu nối, trường độ của các nốt được nối phải được cộng lại.",
+        "Nốt thứ hai trong dấu nối không được phát lại như một âm thanh mới.",
+        "Không được nhầm dấu nối trường độ với dấu luyến."
+      ],
+      "examples": [
+        {
+          "question": "Dấu chấm dôi có tác dụng gì?",
+          "answer": "Dấu chấm dôi làm tăng trường độ của nốt nhạc hoặc dấu lặng thêm một nửa giá trị ban đầu."
+        },
+        {
+          "question": "Nốt trắng chấm dôi bằng bao nhiêu nốt đen?",
+          "answer": "Nốt trắng bằng hai nốt đen. Dấu chấm dôi làm tăng thêm một nốt đen, vì vậy nốt trắng chấm dôi bằng ba nốt đen."
+        },
+        {
+          "question": "Nốt đen chấm dôi có giá trị như thế nào?",
+          "answer": "Nốt đen chấm dôi bằng một nốt đen cộng một nốt móc đơn."
+        },
+        {
+          "question": "Dấu chấm dôi có thể đặt sau dấu lặng không?",
+          "answer": "Có. Dấu chấm dôi cũng có thể đặt sau dấu lặng để làm tăng trường độ của khoảng nghỉ thêm một nửa giá trị ban đầu."
+        },
+        {
+          "question": "Dấu nối là gì?",
+          "answer": "Dấu nối là đường cong nối hai nốt cùng cao độ, cho phép cộng trường độ của chúng để tạo thành một âm thanh ngân liên tục."
+        },
+        {
+          "question": "Dấu nối có nối được hai nốt khác cao độ không?",
+          "answer": "Không. Dấu nối trường độ dùng để nối các nốt cùng cao độ. Đường cong nối các nốt khác cao độ thường là dấu luyến."
+        },
+        {
+          "question": "Dấu nối và dấu luyến khác nhau như thế nào?",
+          "answer": "Dấu nối nối hai nốt cùng cao độ để cộng trường độ và ngân liên tục. Dấu luyến nối các nốt trong một nhóm để chỉ dẫn cách thể hiện liền mạch."
+        }
+      ],
+      "application": [
+        "Tính trường độ của nốt có dấu chấm dôi.",
+        "Đọc các mẫu tiết tấu có sử dụng nốt chấm dôi.",
+        "Nhận biết và thực hiện dấu nối trường độ.",
+        "Phân biệt dấu nối với dấu luyến trên bản nhạc.",
+        "Tính tổng trường độ của các nốt được nối."
+      ],
+      "common_mistakes": [
+        "Cho rằng dấu chấm dôi làm tăng trường độ gấp đôi.",
+        "Quên chỉ cộng thêm một nửa giá trị ban đầu.",
+        "Nhầm dấu nối với dấu luyến.",
+        "Dùng dấu nối để nối hai nốt khác cao độ.",
+        "Phát lại âm thanh ở nốt thứ hai trong dấu nối.",
+        "Không tính trường độ của dấu chấm dôi khi kiểm tra ô nhịp."
+      ],
+      "related_terms": [
+        "truong_do_not_nhac",
+        "truong_do_dau_lang",
+        "phan_chia_phach",
+        "cach_tao_va_doc_tiet_tau"
+      ]
+    },
+    {
+      "id": "phan_chia_phach",
+      "name": "Cách phân chia phách",
+      "aliases": [
+        "chia phách",
+        "phân chia phách",
+        "chia nhỏ phách",
+        "phách chính",
+        "phần chia phách",
+        "subdivision of beats"
+      ],
+      "definition": "Phân chia phách là cách chia một phách chính thành những đơn vị thời gian nhỏ hơn có độ dài bằng nhau. Trong nhịp đơn, một phách chính thường có thể chia thành hai phần bằng nhau hoặc tiếp tục chia nhỏ hơn. Trong nhịp kép, một phách chính thường được chia thành ba phần bằng nhau. Việc phân chia phách giúp người học đọc và thực hiện những tiết tấu có nốt ngắn hơn đơn vị phách.",
+      "function": [
+        "Giúp hiểu mối quan hệ giữa phách chính và các đơn vị nhỏ hơn.",
+        "Hỗ trợ đọc các nốt móc đơn và móc kép.",
+        "Giúp thực hiện tiết tấu chính xác và đều đặn.",
+        "Giúp phân biệt cách chia phách trong nhịp đơn và nhịp kép.",
+        "Làm cơ sở để luyện tập các mẫu tiết tấu."
+      ],
+      "structure": {
+        "simple_meter_division": {
+          "name": "Chia phách trong nhịp đơn",
+          "definition": "Một phách chính thường được chia thành hai phần bằng nhau.",
+          "examples": [
+            {
+              "main_beat": "Một nốt đen",
+              "division": "Hai nốt móc đơn",
+              "counting": "1 và"
+            },
+            {
+              "main_beat": "Một nốt đen",
+              "division": "Bốn nốt móc kép",
+              "counting": "1 - e - và - a (cách đếm minh họa)"
+            }
+          ]
+        },
+        "compound_meter_division": {
+          "name": "Chia phách trong nhịp kép",
+          "definition": "Một phách chính thường được chia thành ba phần bằng nhau.",
+          "examples": [
+            {
+              "main_beat": "Một nốt đen chấm dôi",
+              "division": "Ba nốt móc đơn",
+              "counting": "1 - 2 - 3"
+            }
+          ]
+        },
+        "relationship": [
+          "Một nốt đen có thể chia thành hai nốt móc đơn.",
+          "Một nốt đen có thể chia thành bốn nốt móc kép.",
+          "Một nốt đen chấm dôi có thể chia thành ba nốt móc đơn.",
+          "Các phần chia nhỏ phải có độ dài bằng nhau nếu được chia đều."
+        ]
+      },
+      "rules": [
+        "Trong nhịp đơn, phách chính thường được chia thành hai phần bằng nhau.",
+        "Trong nhịp kép, phách chính thường được chia thành ba phần bằng nhau.",
+        "Hai nốt móc đơn có tổng trường độ bằng một nốt đen.",
+        "Bốn nốt móc kép có tổng trường độ bằng một nốt đen.",
+        "Ba nốt móc đơn có tổng trường độ bằng một nốt đen chấm dôi.",
+        "Khi chia nhỏ phách, cần giữ các phần có thời gian bằng nhau nếu đó là cách chia đều.",
+        "Các đơn vị chia nhỏ không nhất thiết đều là những phách chính độc lập.",
+        "Cần phân biệt cách chia phách với cách đếm các phách chính của ô nhịp."
+      ],
+      "examples": [
+        {
+          "question": "Phân chia phách là gì?",
+          "answer": "Phân chia phách là cách chia một phách chính thành những đơn vị thời gian nhỏ hơn có độ dài bằng nhau."
+        },
+        {
+          "question": "Một nốt đen có thể chia thành bao nhiêu nốt móc đơn?",
+          "answer": "Một nốt đen có thể chia thành hai nốt móc đơn có trường độ bằng nhau."
+        },
+        {
+          "question": "Một nốt đen có thể chia thành bao nhiêu nốt móc kép?",
+          "answer": "Một nốt đen có thể chia thành bốn nốt móc kép có trường độ bằng nhau."
+        },
+        {
+          "question": "Một nốt đen chấm dôi có thể chia thành bao nhiêu nốt móc đơn?",
+          "answer": "Một nốt đen chấm dôi có trường độ bằng ba nốt móc đơn."
+        },
+        {
+          "question": "Phách trong nhịp đơn thường được chia như thế nào?",
+          "answer": "Trong nhịp đơn, một phách chính thường được chia thành hai phần bằng nhau."
+        },
+        {
+          "question": "Phách trong nhịp kép thường được chia như thế nào?",
+          "answer": "Trong nhịp kép, một phách chính thường được chia thành ba phần bằng nhau."
+        },
+        {
+          "question": "Hai nốt móc đơn có bằng một nốt đen không?",
+          "answer": "Có. Hai nốt móc đơn có tổng trường độ bằng một nốt đen."
+        }
+      ],
+      "application": [
+        "Luyện chia một phách thành hai hoặc bốn phần bằng nhau.",
+        "Thực hành đếm các nốt móc đơn và móc kép.",
+        "Phân biệt cách chia phách trong nhịp đơn và nhịp kép.",
+        "Luyện giữ nhịp khi thực hiện tiết tấu có nhiều nốt ngắn.",
+        "Hỗ trợ đọc các mẫu tiết tấu cơ bản."
+      ],
+      "common_mistakes": [
+        "Nhầm các phần chia nhỏ của phách với các phách chính.",
+        "Chia các phần của một phách không đều nhau.",
+        "Cho rằng nhịp đơn và nhịp kép có cách chia phách giống nhau.",
+        "Nhầm ba nốt móc đơn với hai nốt móc đơn trong một phách.",
+        "Không giữ được phách chính khi thực hiện các nốt ngắn."
+      ],
+      "related_terms": [
+        "cac_loai_nhip_co_ban",
+        "truong_do_not_nhac",
+        "dau_cham_doi_va_dau_noi",
+        "cach_tao_va_doc_tiet_tau"
+      ]
+    },
+    {
+      "id": "cach_tao_va_doc_tiet_tau",
+      "name": "Cách tạo và đọc tiết tấu",
+      "aliases": [
+        "đọc tiết tấu",
+        "tạo tiết tấu",
+        "mẫu tiết tấu",
+        "đọc hình tiết tấu",
+        "thực hành tiết tấu",
+        "rhythm pattern",
+        "rhythm reading"
+      ],
+      "definition": "Đọc tiết tấu là quá trình xác định và thực hiện chính xác trường độ của các nốt nhạc và dấu lặng theo thứ tự xuất hiện trên bản nhạc. Tạo tiết tấu là việc kết hợp các nốt có trường độ khác nhau và các khoảng lặng để hình thành một mẫu tiết tấu. Khi đọc tiết tấu, người học cần dựa vào số chỉ nhịp, giá trị trường độ, dấu chấm dôi, dấu nối và cách nhóm nốt.",
+      "function": [
+        "Giúp người học đọc được các mẫu tiết tấu trên bản nhạc.",
+        "Rèn luyện khả năng giữ nhịp và thực hiện đúng trường độ.",
+        "Giúp kết hợp các nốt nhạc và dấu lặng thành một hình thái tiết tấu.",
+        "Hỗ trợ việc vỗ tay, gõ nhịp, hát hoặc chơi nhạc cụ.",
+        "Giúp phát hiện và sửa lỗi khi thực hiện tiết tấu."
+      ],
+      "structure": {
+        "reading_steps": [
+          "Bước 1: Quan sát số chỉ nhịp để xác định cấu trúc ô nhịp.",
+          "Bước 2: Nhận biết hình dạng các nốt nhạc và dấu lặng.",
+          "Bước 3: Xác định trường độ của từng nốt và dấu lặng.",
+          "Bước 4: Chú ý các dấu chấm dôi và dấu nối nếu xuất hiện.",
+          "Bước 5: Xác định cách nhóm nốt và vị trí các phách.",
+          "Bước 6: Đếm nhịp đều đặn và thực hiện đúng thời gian ngân hoặc nghỉ.",
+          "Bước 7: Kiểm tra tổng trường độ trong từng ô nhịp."
+        ],
+        "simple_patterns": [
+          {
+            "time_signature": "2/4",
+            "pattern_description": "Hai nốt đen trong một ô nhịp.",
+            "duration": "1 nốt đen + 1 nốt đen",
+            "counting": "1 - 2"
+          },
+          {
+            "time_signature": "2/4",
+            "pattern_description": "Một nốt trắng trong một ô nhịp.",
+            "duration": "1 nốt trắng = 2 nốt đen",
+            "counting": "1 - 2"
+          },
+          {
+            "time_signature": "3/4",
+            "pattern_description": "Một nốt trắng và một nốt đen.",
+            "duration": "2 nốt đen + 1 nốt đen",
+            "counting": "1 - 2 - 3"
+          },
+          {
+            "time_signature": "4/4",
+            "pattern_description": "Bốn nốt đen trong một ô nhịp.",
+            "duration": "4 nốt đen",
+            "counting": "1 - 2 - 3 - 4"
+          },
+          {
+            "time_signature": "2/4",
+            "pattern_description": "Một nốt đen và hai nốt móc đơn.",
+            "duration": "1 nốt đen + 2 nốt móc đơn",
+            "counting": "1 - 2 và"
+          },
+          {
+            "time_signature": "4/4",
+            "pattern_description": "Một nốt đen, một dấu lặng đen và một nốt trắng.",
+            "duration": "1 nốt đen + 1 dấu lặng đen + 1 nốt trắng",
+            "counting": "1 - 2 - 3 - 4"
+          }
+        ]
+      },
+      "rules": [
+        "Cần xác định số chỉ nhịp trước khi đọc tiết tấu.",
+        "Mỗi nốt nhạc phải được thực hiện đúng trường độ.",
+        "Dấu lặng phải được giữ đủ thời gian nghỉ theo giá trị của nó.",
+        "Dấu chấm dôi làm tăng trường độ thêm một nửa giá trị ban đầu.",
+        "Các nốt được nối bằng dấu nối phải được ngân liên tục theo tổng trường độ.",
+        "Cần giữ nhịp đều đặn trong suốt quá trình đọc.",
+        "Tổng trường độ các nốt và dấu lặng trong một ô nhịp phải phù hợp với số chỉ nhịp.",
+        "Có thể sử dụng cách đếm số hoặc vỗ tay để hỗ trợ đọc tiết tấu.",
+        "Không được đọc các nốt ngắn nhanh hơn hoặc chậm hơn tỷ lệ trường độ của chúng."
+      ],
+      "examples": [
+        {
+          "question": "Làm thế nào để đọc một mẫu tiết tấu?",
+          "answer": "Trước hết cần xác định số chỉ nhịp, sau đó nhận biết từng nốt và dấu lặng, tính trường độ, xác định cách nhóm phách rồi đếm đều và thực hiện đúng thời gian."
+        },
+        {
+          "question": "Một ô nhịp 2/4 có hai nốt đen được đọc như thế nào?",
+          "answer": "Đếm phách thứ nhất cho nốt đen đầu tiên và phách thứ hai cho nốt đen thứ hai."
+        },
+        {
+          "question": "Trong nhịp 4/4, bốn nốt đen có tổng trường độ bằng bao nhiêu?",
+          "answer": "Bốn nốt đen có tổng trường độ bằng bốn phách đen, vừa đủ một ô nhịp 4/4."
+        },
+        {
+          "question": "Một ô nhịp 2/4 gồm một nốt đen và hai nốt móc đơn có đủ trường độ không?",
+          "answer": "Có. Một nốt đen bằng hai nốt móc đơn, vì vậy tổng trường độ của mẫu này bằng hai nốt đen, vừa đủ một ô nhịp 2/4."
+        },
+        {
+          "question": "Khi đọc tiết tấu gặp dấu lặng thì phải làm gì?",
+          "answer": "Người đọc cần giữ im lặng trong đúng khoảng thời gian tương ứng với trường độ của dấu lặng, đồng thời vẫn duy trì nhịp đếm."
+        },
+        {
+          "question": "Làm thế nào để kiểm tra một ô nhịp có đủ trường độ?",
+          "answer": "Quy đổi trường độ tất cả các nốt và dấu lặng trong ô nhịp về cùng một đơn vị, cộng lại rồi so sánh với tổng trường độ mà số chỉ nhịp quy định."
+        },
+        {
+          "question": "Có thể vỗ tay để luyện đọc tiết tấu không?",
+          "answer": "Có. Vỗ tay theo trường độ các nốt và giữ im lặng ở những vị trí có dấu lặng là cách luyện tập cơ bản giúp cảm nhận tiết tấu."
+        }
+      ],
+      "application": [
+        "Đọc các mẫu tiết tấu đơn giản trong nhịp 2/4, 3/4 và 4/4.",
+        "Luyện vỗ tay theo các nốt và dấu lặng.",
+        "Thực hành đọc tiết tấu có nốt móc đơn và móc kép.",
+        "Tự tạo các mẫu tiết tấu ngắn phù hợp với số chỉ nhịp.",
+        "Kiểm tra tổng trường độ của các ô nhịp.",
+        "Luyện giữ nhịp khi hát hoặc chơi nhạc cụ."
+      ],
+      "common_mistakes": [
+        "Không xác định số chỉ nhịp trước khi đọc.",
+        "Đọc sai trường độ của nốt nhạc.",
+        "Bỏ qua hoặc không giữ đủ thời gian của dấu lặng.",
+        "Không cộng thêm trường độ của dấu chấm dôi.",
+        "Phát lại âm thanh ở nốt thứ hai trong dấu nối.",
+        "Đếm không đều giữa các phách.",
+        "Không kiểm tra tổng trường độ của ô nhịp.",
+        "Nhầm tiết tấu với tốc độ của bản nhạc."
+      ],
+      "related_terms": [
+        "nhip_va_tiet_tau_khai_niem",
+        "so_chi_nhip",
+        "truong_do_not_nhac",
+        "truong_do_dau_lang",
+        "dau_cham_doi_va_dau_noi",
+        "phan_chia_phach",
+        "cach_nhom_not_theo_nhip"
+      ]
+    },
+    {
+      "id": "vach_nhip",
+      "name": "Vạch nhịp và cách chia ô nhịp",
+      "aliases": [
+        "vạch nhịp",
+        "vạch ô nhịp",
+        "vạch nhịp đơn",
+        "vạch nhịp kép",
+        "vạch kết thúc",
+        "barline",
+        "double barline",
+        "final barline"
+      ],
+      "definition": "Vạch nhịp là đường thẳng đứng được kẻ qua khuông nhạc để phân chia bản nhạc thành các ô nhịp. Các vạch nhịp giúp người đọc xác định điểm bắt đầu và kết thúc của từng nhóm phách. Trong ký âm thông dụng có vạch nhịp đơn, vạch nhịp kép và vạch kết thúc bản nhạc.",
+      "function": [
+        "Phân chia bản nhạc thành các ô nhịp.",
+        "Giúp xác định ranh giới giữa các nhóm phách.",
+        "Hỗ trợ việc đọc và đếm nhịp.",
+        "Giúp người biểu diễn theo dõi cấu trúc bản nhạc.",
+        "Đánh dấu điểm kết thúc của bản nhạc hoặc một phần nhạc."
+      ],
+      "structure": {
+        "single_barline": {
+          "name": "Vạch nhịp đơn",
+          "description": "Một đường thẳng đứng kẻ qua khuông nhạc, dùng để phân chia các ô nhịp thông thường."
+        },
+        "double_barline": {
+          "name": "Vạch nhịp kép",
+          "description": "Hai đường thẳng đứng song song, thường được dùng để đánh dấu sự phân chia giữa các phần hoặc một điểm chuyển đổi quan trọng trong bản nhạc."
+        },
+        "final_barline": {
+          "name": "Vạch kết thúc",
+          "description": "Thường gồm một vạch mảnh và một vạch đậm ở cuối bản nhạc, biểu thị điểm kết thúc tác phẩm hoặc đoạn nhạc."
+        },
+        "measure": {
+          "name": "Ô nhịp",
+          "description": "Phần khuông nhạc nằm giữa hai vạch nhịp liên tiếp.",
+          "characteristics": [
+            "Có tổng trường độ theo số chỉ nhịp.",
+            "Có thể chứa nhiều loại nốt và dấu lặng.",
+            "Được đọc theo thứ tự từ trái sang phải."
+          ]
+        }
+      },
+      "rules": [
+        "Vạch nhịp đơn dùng để phân chia các ô nhịp thông thường.",
+        "Vạch nhịp được kẻ qua các dòng và khe của khuông nhạc.",
+        "Mỗi ô nhịp thông thường phải có tổng trường độ phù hợp với số chỉ nhịp.",
+        "Vạch nhịp kép có thể đánh dấu điểm phân chia giữa các phần nhạc hoặc một thay đổi quan trọng.",
+        "Vạch kết thúc thường được đặt ở cuối bản nhạc.",
+        "Vạch nhịp không phải là ký hiệu tạo ra âm thanh hoặc khoảng nghỉ.",
+        "Một số bản nhạc có thể bắt đầu bằng ô nhịp lấy đà nên ô nhịp đầu tiên không nhất thiết đủ trường độ như các ô nhịp thông thường."
+      ],
+      "examples": [
+        {
+          "question": "Vạch nhịp là gì?",
+          "answer": "Vạch nhịp là đường thẳng đứng dùng để phân chia bản nhạc thành các ô nhịp."
+        },
+        {
+          "question": "Vạch nhịp đơn có tác dụng gì?",
+          "answer": "Vạch nhịp đơn phân chia các ô nhịp thông thường, giúp người đọc xác định ranh giới giữa các nhóm phách."
+        },
+        {
+          "question": "Vạch nhịp kép có tác dụng gì?",
+          "answer": "Vạch nhịp kép thường đánh dấu điểm phân chia giữa các phần hoặc một thay đổi quan trọng trong bản nhạc."
+        },
+        {
+          "question": "Vạch kết thúc bản nhạc có đặc điểm gì?",
+          "answer": "Vạch kết thúc thường gồm một vạch mảnh và một vạch đậm ở cuối khuông nhạc, biểu thị điểm kết thúc tác phẩm hoặc đoạn nhạc."
+        },
+        {
+          "question": "Ô nhịp được giới hạn bởi những gì?",
+          "answer": "Ô nhịp thông thường được giới hạn bởi hai vạch nhịp liên tiếp."
+        },
+        {
+          "question": "Mỗi ô nhịp có phải luôn chứa cùng số lượng nốt không?",
+          "answer": "Không. Các ô nhịp có thể chứa số lượng nốt khác nhau. Điều quan trọng là tổng trường độ của các nốt và dấu lặng phải phù hợp với số chỉ nhịp."
+        },
+        {
+          "question": "Ô nhịp lấy đà là gì?",
+          "answer": "Ô nhịp lấy đà là ô nhịp mở đầu bản nhạc có tổng trường độ ngắn hơn một ô nhịp đầy đủ, thường được bù lại bằng cách tổ chức trường độ ở phần kết thúc."
+        }
+      ],
+      "application": [
+        "Xác định ranh giới các ô nhịp trên bản nhạc.",
+        "Phân biệt vạch nhịp đơn, vạch nhịp kép và vạch kết thúc.",
+        "Kiểm tra trường độ trong từng ô nhịp.",
+        "Theo dõi sự phân chia các phần trong bản nhạc.",
+        "Nhận biết ô nhịp lấy đà ở đầu tác phẩm."
+      ],
+      "common_mistakes": [
+        "Nhầm vạch nhịp với dòng kẻ của khuông nhạc.",
+        "Cho rằng vạch nhịp là một nốt nhạc.",
+        "Cho rằng vạch nhịp kép luôn có nghĩa là kết thúc bản nhạc.",
+        "Không phân biệt vạch kết thúc với vạch nhịp đơn.",
+        "Cho rằng mọi ô nhịp trong bản nhạc đều phải có số nốt giống nhau.",
+        "Không chú ý trường hợp ô nhịp lấy đà."
+      ],
+      "related_terms": [
+        "nhip_va_tiet_tau_khai_niem",
+        "so_chi_nhip",
+        "cac_loai_nhip_co_ban",
+        "cach_tao_va_doc_tiet_tau"
+      ]
+    },
+    {
+      "id": "cach_nhom_not_theo_nhip",
+      "name": "Cách nhóm nốt nhạc theo nhịp",
+      "aliases": [
+        "nhóm nốt nhạc",
+        "cách nối nhóm nốt",
+        "nhóm nốt móc đơn",
+        "nhóm nốt móc kép",
+        "cách nhóm tiết tấu",
+        "beaming",
+        "note grouping"
+      ],
+      "definition": "Nhóm nốt theo nhịp là cách nối các nốt có móc bằng một hoặc nhiều vạch ngang để thể hiện mối quan hệ về trường độ và vị trí của chúng trong phách hoặc nhóm phách. Việc nhóm nốt giúp bản nhạc dễ đọc hơn và làm rõ cách tổ chức tiết tấu theo số chỉ nhịp. Các nốt thường được nhóm phù hợp với cấu trúc phách, thay vì nối tùy ý.",
+      "function": [
+        "Giúp người đọc nhận biết các nốt thuộc cùng một phách hoặc nhóm phách.",
+        "Làm rõ cấu trúc tiết tấu trong từng ô nhịp.",
+        "Giúp bản nhạc dễ quan sát và dễ đọc hơn.",
+        "Hỗ trợ người biểu diễn xác định điểm bắt đầu và kết thúc của các nhóm tiết tấu.",
+        "Giúp phân biệt cách nhóm nốt trong nhịp đơn và nhịp kép."
+      ],
+      "structure": {
+        "beam_symbols": {
+          "name": "Vạch nối nhóm",
+          "description": "Các nốt móc đơn hoặc móc kép có thể được nối bằng một hoặc nhiều vạch ngang thay cho các dấu móc riêng lẻ.",
+          "characteristics": [
+            "Một vạch ngang thường nối các nốt móc đơn.",
+            "Hai vạch ngang thường nối các nốt móc kép.",
+            "Có thể kết hợp nốt móc đơn và nốt móc kép trong cùng một nhóm."
+          ]
+        },
+        "grouping_examples": [
+          {
+            "time_signature": "2/4",
+            "description": "Hai nốt móc đơn trong một phách có thể được nối nhóm với nhau.",
+            "purpose": "Giúp nhận biết hai nốt thuộc cùng một phách."
+          },
+          {
+            "time_signature": "4/4",
+            "description": "Các nốt móc đơn thường được nhóm theo từng phách hoặc nhóm phách phù hợp.",
+            "purpose": "Giúp người đọc nhận biết cấu trúc bốn phách."
+          },
+          {
+            "time_signature": "6/8",
+            "description": "Sáu nốt móc đơn thường được nhóm thành hai nhóm, mỗi nhóm gồm ba nốt.",
+            "purpose": "Giúp thể hiện rõ cấu trúc hai phách lớn của nhịp 6/8."
+          }
+        ]
+      },
+      "rules": [
+        "Các nốt có móc có thể được nối bằng vạch ngang để tạo thành nhóm.",
+        "Cách nhóm nốt cần phù hợp với cấu trúc phách và nhóm phách của loại nhịp.",
+        "Trong nhịp đơn, các nốt thường được nhóm sao cho dễ nhận biết từng phách chính.",
+        "Trong nhịp kép 6/8, sáu nốt móc đơn thường được nhóm thành hai nhóm ba.",
+        "Không nên nhóm nốt tùy tiện làm người đọc khó xác định ranh giới phách.",
+        "Nốt móc đơn thường dùng một vạch nối nhóm.",
+        "Nốt móc kép thường dùng hai vạch nối nhóm.",
+        "Việc nhóm nốt không làm thay đổi tổng trường độ của các nốt.",
+        "Cách nhóm nốt có thể thay đổi tùy cấu trúc tiết tấu và quy tắc ký âm của tác phẩm."
+      ],
+      "examples": [
+        {
+          "question": "Nhóm nốt nhạc là gì?",
+          "answer": "Nhóm nốt nhạc là cách nối các nốt có móc bằng những vạch ngang để thể hiện mối quan hệ giữa chúng trong phách hoặc nhóm phách."
+        },
+        {
+          "question": "Vì sao cần nhóm các nốt móc đơn?",
+          "answer": "Việc nhóm các nốt móc đơn giúp người đọc nhận biết chúng thuộc cùng một phách hoặc nhóm phách, từ đó đọc tiết tấu dễ dàng hơn."
+        },
+        {
+          "question": "Nốt móc đơn thường được nối bằng bao nhiêu vạch?",
+          "answer": "Các nốt móc đơn thường được nối bằng một vạch ngang."
+        },
+        {
+          "question": "Nốt móc kép thường được nối bằng bao nhiêu vạch?",
+          "answer": "Các nốt móc kép thường được nối bằng hai vạch ngang."
+        },
+        {
+          "question": "Trong nhịp 6/8, sáu nốt móc đơn thường được nhóm như thế nào?",
+          "answer": "Sáu nốt móc đơn thường được nhóm thành hai nhóm, mỗi nhóm gồm ba nốt, thể hiện hai phách lớn của nhịp 6/8."
+        },
+        {
+          "question": "Nhóm nốt có làm thay đổi trường độ của nốt không?",
+          "answer": "Không. Nhóm nốt chỉ thay đổi cách thể hiện ký hiệu để người đọc dễ nhận biết cấu trúc tiết tấu, không làm thay đổi trường độ của các nốt."
+        },
+        {
+          "question": "Có thể nối các nốt tùy ý không?",
+          "answer": "Không nên. Cách nhóm nốt cần phù hợp với cấu trúc phách và nhóm phách để người đọc nhận biết tiết tấu chính xác."
+        }
+      ],
+      "application": [
+        "Nhận biết các nhóm nốt móc đơn và móc kép.",
+        "Xác định các nốt thuộc cùng một phách.",
+        "Đọc tiết tấu trong nhịp 2/4, 3/4, 4/4 và 6/8.",
+        "Phân biệt cách nhóm nốt trong nhịp đơn và nhịp kép.",
+        "Hỗ trợ đọc bản nhạc có nhiều nốt ngắn."
+      ],
+      "common_mistakes": [
+        "Cho rằng vạch nối nhóm làm thay đổi trường độ của nốt.",
+        "Nhầm vạch nối nhóm với dấu nối trường độ.",
+        "Nhóm nốt không theo cấu trúc phách.",
+        "Nhầm một vạch nối nhóm với hai vạch nối nhóm.",
+        "Không nhận ra hai nhóm ba nốt móc đơn trong nhịp 6/8.",
+        "Cho rằng tất cả các nốt móc trong một ô nhịp đều phải nối thành một nhóm."
+      ],
+      "related_terms": [
+        "truong_do_not_nhac",
+        "so_chi_nhip",
+        "cac_loai_nhip_co_ban",
+        "phan_chia_phach",
+        "cach_tao_va_doc_tiet_tau",
+        "dau_cham_doi_va_dau_noi"
+      ]
+    }
+  ]
+}

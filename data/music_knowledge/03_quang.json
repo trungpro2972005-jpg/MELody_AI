@@ -1,0 +1,1392 @@
+
+{
+  "category_id": "quang",
+  "category_name": "Quãng",
+  "description": "Kiến thức về quãng trong âm nhạc, bao gồm khái niệm, cách xác định tên quãng, chất lượng quãng, quãng trưởng, thứ, đúng, tăng, giảm, quãng đơn, quãng kép, quãng thuận, quãng nghịch, quãng giai điệu, quãng hòa thanh, đảo quãng và phương pháp xác định hoặc xây dựng quãng.",
+  "version": "1.0",
+  "language": "vi",
+  "knowledge_units": [
+    {
+      "id": "quang_khai_niem",
+      "name": "Khái niệm quãng",
+      "aliases": [
+        "quãng nhạc",
+        "quãng trong âm nhạc",
+        "khoảng cách giữa hai nốt",
+        "interval",
+        "musical interval"
+      ],
+      "definition": "Quãng là khoảng cách về cao độ giữa hai âm thanh. Trong âm nhạc, quãng được xác định dựa trên hai yếu tố: số bậc của hai nốt nhạc và số cung, nửa cung thực tế giữa chúng. Mỗi quãng được biểu diễn bằng hai nốt nhạc, trong đó một nốt có thể được xem là âm gốc và nốt còn lại là âm đích.",
+      "function": [
+        "Xác định khoảng cách cao độ giữa hai nốt nhạc.",
+        "Là cơ sở để xây dựng gam, hợp âm và các cấu trúc giai điệu.",
+        "Giúp phân tích mối quan hệ giữa các âm trong một bản nhạc.",
+        "Hỗ trợ nhận biết đặc điểm hòa âm và tính chất của giai điệu."
+      ],
+      "structure": {
+        "components": [
+          {
+            "name": "Âm gốc",
+            "description": "Nốt nhạc được chọn làm điểm bắt đầu để xác định quãng."
+          },
+          {
+            "name": "Âm đích",
+            "description": "Nốt nhạc còn lại, tạo nên khoảng cách cao độ với âm gốc."
+          },
+          {
+            "name": "Số quãng",
+            "description": "Cho biết hai nốt cách nhau bao nhiêu bậc tên nốt, tính cả hai nốt đầu và cuối."
+          },
+          {
+            "name": "Chất lượng quãng",
+            "description": "Cho biết khoảng cách cụ thể giữa hai nốt theo số cung và nửa cung, chẳng hạn trưởng, thứ, đúng, tăng hoặc giảm."
+          }
+        ]
+      },
+      "rules": [
+        "Quãng được tính từ nốt đầu đến nốt cuối, bao gồm cả hai nốt.",
+        "Khi xác định số quãng, phải dựa vào tên nốt và số bậc, không chỉ dựa vào số bán cung.",
+        "Sau khi xác định số quãng, cần tính khoảng cách cao độ để xác định chất lượng quãng.",
+        "Hai quãng có cùng số bán cung nhưng cách viết tên nốt khác nhau có thể mang tên quãng khác nhau."
+      ],
+      "examples": [
+        {
+          "example": "Đô - Rê",
+          "explanation": "Hai tên nốt Đô và Rê tạo thành quãng 2. Khoảng cách giữa chúng là một cung, vì vậy đây là quãng 2 trưởng."
+        },
+        {
+          "example": "Đô - Mi",
+          "explanation": "Đô, Rê, Mi gồm ba bậc tính cả hai đầu, tạo thành quãng 3. Khoảng cách là hai cung nên đây là quãng 3 trưởng."
+        },
+        {
+          "example": "Đô - Sol",
+          "explanation": "Đô, Rê, Mi, Fa, Sol gồm năm bậc, tạo thành quãng 5. Khoảng cách là ba cung rưỡi nên đây là quãng 5 đúng."
+        }
+      ],
+      "application": [
+        "Phân tích khoảng cách giữa các nốt trong giai điệu.",
+        "Xác định thành phần cấu tạo của hợp âm.",
+        "Xây dựng các bài tập đọc và nghe quãng.",
+        "Phân tích chuyển động giai điệu và quan hệ hòa âm."
+      ],
+      "common_mistakes": [
+        "Chỉ đếm số cung mà không đếm tên nốt để xác định số quãng.",
+        "Nhầm số quãng với chất lượng quãng.",
+        "Cho rằng hai quãng có cùng số bán cung luôn có cùng tên gọi."
+      ],
+      "related_terms": [
+        "ten_quang",
+        "chat_luong_quang",
+        "quang_don_va_quang_kep",
+        "quang_giai_dieu_va_quang_hoa_thanh"
+      ]
+    },
+    {
+      "id": "ten_quang",
+      "name": "Tên quãng và cách xác định số quãng",
+      "aliases": [
+        "quãng 1",
+        "quãng 2",
+        "quãng 3",
+        "quãng 4",
+        "quãng 5",
+        "quãng 6",
+        "quãng 7",
+        "quãng 8",
+        "cách gọi tên quãng",
+        "interval number"
+      ],
+      "definition": "Tên quãng được xác định bằng cách đếm số bậc tên nốt từ nốt đầu đến nốt cuối, tính cả hai nốt. Các tên quãng cơ bản gồm quãng 1, quãng 2, quãng 3, quãng 4, quãng 5, quãng 6, quãng 7 và quãng 8.",
+      "function": [
+        "Xác định độ rộng của quãng theo số bậc tên nốt.",
+        "Làm cơ sở để xác định chất lượng quãng.",
+        "Giúp gọi tên chính xác khoảng cách giữa hai nốt."
+      ],
+      "structure": [
+        {
+          "interval": "Quãng 1",
+          "name": "Unison",
+          "description": "Hai nốt có cùng tên và cùng vị trí cao độ cơ bản."
+        },
+        {
+          "interval": "Quãng 2",
+          "name": "Second",
+          "description": "Hai nốt cách nhau hai bậc tên nốt."
+        },
+        {
+          "interval": "Quãng 3",
+          "name": "Third",
+          "description": "Hai nốt cách nhau ba bậc tên nốt."
+        },
+        {
+          "interval": "Quãng 4",
+          "name": "Fourth",
+          "description": "Hai nốt cách nhau bốn bậc tên nốt."
+        },
+        {
+          "interval": "Quãng 5",
+          "name": "Fifth",
+          "description": "Hai nốt cách nhau năm bậc tên nốt."
+        },
+        {
+          "interval": "Quãng 6",
+          "name": "Sixth",
+          "description": "Hai nốt cách nhau sáu bậc tên nốt."
+        },
+        {
+          "interval": "Quãng 7",
+          "name": "Seventh",
+          "description": "Hai nốt cách nhau bảy bậc tên nốt."
+        },
+        {
+          "interval": "Quãng 8",
+          "name": "Octave",
+          "description": "Hai nốt có cùng tên nhưng cách nhau một quãng tám."
+        }
+      ],
+      "rules": [
+        "Đếm nốt đầu tiên là 1, sau đó đếm lần lượt đến nốt cuối.",
+        "Các nốt được đếm theo thứ tự tên nốt Đô, Rê, Mi, Fa, Sol, La, Si rồi tiếp tục lặp lại.",
+        "Không đếm số phím đàn hoặc số bán cung để xác định số quãng.",
+        "Khi hai nốt có tên khác nhau, số quãng được xác định theo thứ tự tên nốt, kể cả khi một trong hai nốt có dấu hóa."
+      ],
+      "examples": [
+        {
+          "example": "Đô - Rê",
+          "calculation": "Đô (1), Rê (2)",
+          "result": "Quãng 2."
+        },
+        {
+          "example": "Đô - Fa",
+          "calculation": "Đô (1), Rê (2), Mi (3), Fa (4)",
+          "result": "Quãng 4."
+        },
+        {
+          "example": "Mi - Đô ở quãng tám tiếp theo",
+          "calculation": "Mi (1), Fa (2), Sol (3), La (4), Si (5), Đô (6)",
+          "result": "Quãng 6."
+        },
+        {
+          "example": "Đô - Đô ở quãng tám tiếp theo",
+          "calculation": "Đô (1), Rê (2), Mi (3), Fa (4), Sol (5), La (6), Si (7), Đô (8)",
+          "result": "Quãng 8."
+        }
+      ],
+      "application": [
+        "Xác định số quãng trước khi xác định trưởng, thứ, đúng, tăng hoặc giảm.",
+        "Đọc và phân tích các quãng xuất hiện trong bản nhạc.",
+        "Giải bài tập xác định quãng giữa hai nốt."
+      ],
+      "common_mistakes": [
+        "Bắt đầu đếm từ 0 thay vì 1.",
+        "Không tính nốt đầu tiên hoặc nốt cuối cùng.",
+        "Nhầm quãng 8 với khoảng cách gồm tám cung.",
+        "Nhầm số bậc tên nốt với số bán cung."
+      ],
+      "related_terms": [
+        "quang_khai_niem",
+        "chat_luong_quang",
+        "xac_dinh_quang"
+      ]
+    },
+    {
+      "id": "chat_luong_quang",
+      "name": "Chất lượng quãng",
+      "aliases": [
+        "tính chất quãng",
+        "loại quãng",
+        "quãng trưởng thứ đúng tăng giảm",
+        "interval quality"
+      ],
+      "definition": "Chất lượng quãng là đặc điểm xác định độ rộng chính xác của một quãng, dựa trên số cung và nửa cung giữa hai nốt. Các chất lượng quãng cơ bản gồm đúng, trưởng, thứ, tăng và giảm. Không phải số quãng nào cũng có đầy đủ tất cả các chất lượng thông dụng.",
+      "function": [
+        "Phân biệt các quãng có cùng số bậc tên nốt nhưng khoảng cách cao độ khác nhau.",
+        "Giúp xác định chính xác tên đầy đủ của quãng.",
+        "Làm cơ sở để phân tích hòa âm và xây dựng hợp âm."
+      ],
+      "structure": {
+        "interval_families": [
+          {
+            "family": "Nhóm quãng đúng",
+            "interval_numbers": [
+              1,
+              4,
+              5,
+              8
+            ],
+            "qualities": [
+              "Đúng",
+              "Tăng",
+              "Giảm"
+            ]
+          },
+          {
+            "family": "Nhóm quãng trưởng - thứ",
+            "interval_numbers": [
+              2,
+              3,
+              6,
+              7
+            ],
+            "qualities": [
+              "Trưởng",
+              "Thứ",
+              "Tăng",
+              "Giảm"
+            ]
+          }
+        ],
+        "explanation": "Quãng 1, 4, 5 và 8 thuộc nhóm quãng đúng. Quãng 2, 3, 6 và 7 thuộc nhóm quãng trưởng - thứ. Quãng tăng và quãng giảm có thể xuất hiện ở cả hai nhóm."
+      },
+      "rules": [
+        "Trước tiên xác định số quãng, sau đó mới xác định chất lượng.",
+        "Quãng trưởng hẹp hơn một nửa cung sẽ trở thành quãng thứ.",
+        "Quãng thứ hẹp hơn một nửa cung sẽ trở thành quãng giảm.",
+        "Quãng đúng hẹp hơn một nửa cung sẽ trở thành quãng giảm.",
+        "Quãng trưởng hoặc quãng đúng rộng hơn một nửa cung sẽ trở thành quãng tăng.",
+        "Không được dùng tên quãng trưởng hoặc quãng thứ cho quãng 1, 4, 5 và 8 trong cách phân loại cơ bản."
+      ],
+      "examples": [
+        {
+          "example": "Đô - Mi",
+          "result": "Quãng 3 trưởng.",
+          "explanation": "Đây là quãng 3 có khoảng cách hai cung."
+        },
+        {
+          "example": "Đô - Mi giáng",
+          "result": "Quãng 3 thứ.",
+          "explanation": "Khoảng cách giảm từ hai cung xuống một cung rưỡi."
+        },
+        {
+          "example": "Đô - Sol",
+          "result": "Quãng 5 đúng.",
+          "explanation": "Khoảng cách ba cung rưỡi."
+        },
+        {
+          "example": "Đô - Sol thăng",
+          "result": "Quãng 5 tăng.",
+          "explanation": "Rộng hơn quãng 5 đúng một nửa cung."
+        }
+      ],
+      "application": [
+        "Gọi tên đầy đủ các quãng.",
+        "Phân tích hợp âm và các thành phần cấu tạo.",
+        "So sánh các khoảng cách cao độ trong bản nhạc."
+      ],
+      "common_mistakes": [
+        "Cho rằng tất cả quãng đều có thể gọi là trưởng hoặc thứ.",
+        "Nhầm quãng tăng với quãng trưởng.",
+        "Chỉ nhìn dấu hóa mà không tính khoảng cách cao độ thực tế.",
+        "Không phân biệt nhóm quãng đúng và nhóm quãng trưởng - thứ."
+      ],
+      "related_terms": [
+        "quang_truong",
+        "quang_thu",
+        "quang_dung",
+        "quang_tang",
+        "quang_giam"
+      ]
+    },
+    {
+      "id": "quang_truong",
+      "name": "Quãng trưởng",
+      "aliases": [
+        "major interval",
+        "quãng 2 trưởng",
+        "quãng 3 trưởng",
+        "quãng 6 trưởng",
+        "quãng 7 trưởng"
+      ],
+      "definition": "Quãng trưởng là một loại quãng thuộc nhóm quãng trưởng - thứ, có khoảng cách rộng hơn quãng thứ cùng số bậc một nửa cung. Các quãng trưởng cơ bản gồm quãng 2 trưởng, quãng 3 trưởng, quãng 6 trưởng và quãng 7 trưởng.",
+      "function": [
+        "Xác định khoảng cách cao độ trong giai điệu và hòa âm.",
+        "Là thành phần quan trọng trong cấu tạo gam trưởng và các hợp âm trưởng.",
+        "Hỗ trợ nhận diện đặc điểm âm thanh của các quãng."
+      ],
+      "structure": {
+        "intervals": [
+          {
+            "name": "Quãng 2 trưởng",
+            "semitones": 2,
+            "tones": 1
+          },
+          {
+            "name": "Quãng 3 trưởng",
+            "semitones": 4,
+            "tones": 2
+          },
+          {
+            "name": "Quãng 6 trưởng",
+            "semitones": 9,
+            "tones": 4.5
+          },
+          {
+            "name": "Quãng 7 trưởng",
+            "semitones": 11,
+            "tones": 5.5
+          }
+        ],
+        "note": "Số bán cung là khoảng cách cao độ trong hệ thống chia quãng tám thành 12 bán cung bằng nhau."
+      },
+      "rules": [
+        "Quãng trưởng chỉ áp dụng cho các quãng 2, 3, 6 và 7 trong phân loại cơ bản.",
+        "Hạ âm trên của một quãng trưởng xuống một nửa cung sẽ tạo thành quãng thứ cùng số bậc.",
+        "Nâng âm dưới của một quãng trưởng lên một nửa cung cũng làm khoảng cách trở thành quãng thứ nếu cách viết tên nốt được giữ nguyên.",
+        "Chất lượng quãng phụ thuộc cả cách viết tên nốt và khoảng cách cao độ."
+      ],
+      "examples": [
+        {
+          "example": "Đô - Rê",
+          "result": "Quãng 2 trưởng.",
+          "explanation": "Khoảng cách một cung, tương đương hai bán cung."
+        },
+        {
+          "example": "Đô - Mi",
+          "result": "Quãng 3 trưởng.",
+          "explanation": "Khoảng cách hai cung, tương đương bốn bán cung."
+        },
+        {
+          "example": "Đô - La",
+          "result": "Quãng 6 trưởng.",
+          "explanation": "Khoảng cách bốn cung rưỡi, tương đương chín bán cung."
+        },
+        {
+          "example": "Đô - Si",
+          "result": "Quãng 7 trưởng.",
+          "explanation": "Khoảng cách năm cung rưỡi, tương đương mười một bán cung."
+        }
+      ],
+      "application": [
+        "Nhận biết các quãng trong gam trưởng.",
+        "Phân tích hợp âm trưởng và các cấu trúc hòa âm.",
+        "Luyện tập nghe và hát các quãng trưởng."
+      ],
+      "common_mistakes": [
+        "Nhầm quãng 3 trưởng với quãng 3 thứ.",
+        "Cho rằng quãng trưởng luôn có tính chất vui tươi trong mọi ngữ cảnh âm nhạc.",
+        "Không phân biệt quãng trưởng với quãng đúng."
+      ],
+      "related_terms": [
+        "chat_luong_quang",
+        "quang_thu",
+        "quang_dung",
+        "quang_truong_va_quang_thu"
+      ]
+    },
+    {
+      "id": "quang_thu",
+      "name": "Quãng thứ",
+      "aliases": [
+        "minor interval",
+        "quãng 2 thứ",
+        "quãng 3 thứ",
+        "quãng 6 thứ",
+        "quãng 7 thứ"
+      ],
+      "definition": "Quãng thứ là một loại quãng thuộc nhóm quãng trưởng - thứ, có khoảng cách hẹp hơn quãng trưởng cùng số bậc một nửa cung. Các quãng thứ cơ bản gồm quãng 2 thứ, quãng 3 thứ, quãng 6 thứ và quãng 7 thứ.",
+      "function": [
+        "Xác định khoảng cách cao độ giữa các nốt.",
+        "Là thành phần quan trọng trong gam thứ và hợp âm thứ.",
+        "Giúp phân tích cấu trúc giai điệu và hòa âm."
+      ],
+      "structure": {
+        "intervals": [
+          {
+            "name": "Quãng 2 thứ",
+            "semitones": 1,
+            "tones": 0.5
+          },
+          {
+            "name": "Quãng 3 thứ",
+            "semitones": 3,
+            "tones": 1.5
+          },
+          {
+            "name": "Quãng 6 thứ",
+            "semitones": 8,
+            "tones": 4
+          },
+          {
+            "name": "Quãng 7 thứ",
+            "semitones": 10,
+            "tones": 5
+          }
+        ]
+      },
+      "rules": [
+        "Quãng thứ chỉ áp dụng cho các quãng 2, 3, 6 và 7 trong phân loại cơ bản.",
+        "Quãng thứ hẹp hơn quãng trưởng cùng số bậc một nửa cung.",
+        "Nâng âm trên của quãng thứ lên một nửa cung sẽ tạo thành quãng trưởng cùng số bậc nếu cách viết tên nốt được giữ nguyên.",
+        "Không thể xác định quãng thứ chỉ bằng cảm giác âm thanh; cần kiểm tra tên nốt và số bán cung."
+      ],
+      "examples": [
+        {
+          "example": "Mi - Fa",
+          "result": "Quãng 2 thứ.",
+          "explanation": "Hai nốt liền tên nhau, cách nhau một nửa cung."
+        },
+        {
+          "example": "Đô - Mi giáng",
+          "result": "Quãng 3 thứ.",
+          "explanation": "Khoảng cách một cung rưỡi, tương đương ba bán cung."
+        },
+        {
+          "example": "Đô - La giáng",
+          "result": "Quãng 6 thứ.",
+          "explanation": "Khoảng cách bốn cung, tương đương tám bán cung."
+        },
+        {
+          "example": "Đô - Si giáng",
+          "result": "Quãng 7 thứ.",
+          "explanation": "Khoảng cách năm cung, tương đương mười bán cung."
+        }
+      ],
+      "application": [
+        "Phân tích gam thứ và hợp âm thứ.",
+        "Nhận biết khoảng cách giữa các bậc trong âm nhạc.",
+        "Luyện tập đọc, hát và nghe quãng."
+      ],
+      "common_mistakes": [
+        "Nhầm quãng 3 thứ với quãng 3 trưởng.",
+        "Cho rằng mọi quãng có ba bán cung đều là quãng 3 thứ mà không xét cách viết tên nốt.",
+        "Nhầm quãng thứ với gam thứ."
+      ],
+      "related_terms": [
+        "chat_luong_quang",
+        "quang_truong",
+        "quang_giam",
+        "quang_truong_va_quang_thu"
+      ]
+    },
+    {
+      "id": "quang_dung",
+      "name": "Quãng đúng",
+      "aliases": [
+        "perfect interval",
+        "quãng 1 đúng",
+        "quãng 4 đúng",
+        "quãng 5 đúng",
+        "quãng 8 đúng"
+      ],
+      "definition": "Quãng đúng là chất lượng quãng thuộc nhóm quãng 1, quãng 4, quãng 5 và quãng 8. Các quãng này có những khoảng cách bán cung tiêu chuẩn và được sử dụng phổ biến trong cấu trúc gam, hợp âm và hòa âm.",
+      "function": [
+        "Xác định những khoảng cách cơ bản trong hệ thống âm nhạc.",
+        "Làm nền tảng cho việc xây dựng hợp âm và các quan hệ hòa âm.",
+        "Giúp phân biệt quãng đúng với quãng tăng và quãng giảm."
+      ],
+      "structure": [
+        {
+          "name": "Quãng 1 đúng",
+          "semitones": 0,
+          "example": "Đô - Đô cùng cao độ."
+        },
+        {
+          "name": "Quãng 4 đúng",
+          "semitones": 5,
+          "example": "Đô - Fa."
+        },
+        {
+          "name": "Quãng 5 đúng",
+          "semitones": 7,
+          "example": "Đô - Sol."
+        },
+        {
+          "name": "Quãng 8 đúng",
+          "semitones": 12,
+          "example": "Đô - Đô ở quãng tám tiếp theo."
+        }
+      ],
+      "rules": [
+        "Quãng 1, 4, 5 và 8 thuộc nhóm có chất lượng đúng.",
+        "Quãng đúng rộng hơn một nửa cung trở thành quãng tăng.",
+        "Quãng đúng hẹp hơn một nửa cung trở thành quãng giảm.",
+        "Quãng 4 đúng có năm bán cung và quãng 5 đúng có bảy bán cung trong hệ thống chia đều quãng tám."
+      ],
+      "examples": [
+        {
+          "example": "Đô - Fa",
+          "result": "Quãng 4 đúng.",
+          "explanation": "Khoảng cách năm bán cung."
+        },
+        {
+          "example": "Đô - Sol",
+          "result": "Quãng 5 đúng.",
+          "explanation": "Khoảng cách bảy bán cung."
+        },
+        {
+          "example": "Đô - Đô ở quãng tám tiếp theo",
+          "result": "Quãng 8 đúng.",
+          "explanation": "Khoảng cách mười hai bán cung."
+        }
+      ],
+      "application": [
+        "Xây dựng các quãng cơ bản trong gam.",
+        "Phân tích hợp âm và cấu trúc hòa âm.",
+        "Nhận biết các quan hệ âm thanh ổn định trong âm nhạc."
+      ],
+      "common_mistakes": [
+        "Nhầm quãng 4 đúng với quãng 4 tăng.",
+        "Nhầm quãng 5 đúng với quãng 5 giảm.",
+        "Cho rằng quãng đúng có nghĩa là quãng luôn thuận trong mọi trường hợp."
+      ],
+      "related_terms": [
+        "chat_luong_quang",
+        "quang_tang",
+        "quang_giam",
+        "quang_thuan_va_quang_nghich"
+      ]
+    },
+    {
+      "id": "quang_tang",
+      "name": "Quãng tăng",
+      "aliases": [
+        "augmented interval",
+        "quãng tăng",
+        "quãng 4 tăng",
+        "quãng 5 tăng",
+        "augmented fourth",
+        "augmented fifth"
+      ],
+      "definition": "Quãng tăng là quãng có khoảng cách rộng hơn quãng trưởng hoặc quãng đúng cùng số bậc một nửa cung. Quãng tăng có thể xuất hiện ở nhiều số quãng khác nhau, chẳng hạn quãng 2 tăng, quãng 4 tăng và quãng 5 tăng.",
+      "function": [
+        "Mô tả những khoảng cách rộng hơn cấu trúc trưởng hoặc đúng cơ bản.",
+        "Giúp phân tích các biến hóa cao độ và cấu trúc hòa âm.",
+        "Là cơ sở để nhận biết các quãng có cách viết đặc biệt."
+      ],
+      "structure": {
+        "formation": "Quãng tăng được hình thành bằng cách mở rộng quãng trưởng hoặc quãng đúng cùng số bậc thêm một nửa cung.",
+        "examples": [
+          {
+            "name": "Quãng 2 tăng",
+            "example": "Đô - Rê thăng",
+            "semitones": 3,
+            "explanation": "Ba bán cung nhưng tên nốt cách nhau hai bậc."
+          },
+          {
+            "name": "Quãng 4 tăng",
+            "example": "Đô - Fa thăng",
+            "semitones": 6,
+            "explanation": "Sáu bán cung."
+          },
+          {
+            "name": "Quãng 5 tăng",
+            "example": "Đô - Sol thăng",
+            "semitones": 8,
+            "explanation": "Tám bán cung."
+          }
+        ]
+      },
+      "rules": [
+        "Quãng tăng rộng hơn quãng trưởng hoặc quãng đúng cùng số bậc một nửa cung.",
+        "Phải xét cách viết tên nốt để xác định đây là quãng tăng.",
+        "Không được kết luận một quãng là quãng tăng chỉ dựa vào số bán cung.",
+        "Quãng 4 tăng có sáu bán cung và có cùng cao độ thực tế trong hệ thống 12 bán cung với quãng 5 giảm."
+      ],
+      "examples": [
+        {
+          "example": "Đô - Fa thăng",
+          "result": "Quãng 4 tăng.",
+          "explanation": "Đô đến Fa là quãng 4 đúng, nâng Fa lên Fa thăng làm quãng rộng thêm một nửa cung."
+        },
+        {
+          "example": "Đô - Sol thăng",
+          "result": "Quãng 5 tăng.",
+          "explanation": "Đô đến Sol là quãng 5 đúng, nâng Sol lên Sol thăng làm quãng rộng thêm một nửa cung."
+        }
+      ],
+      "application": [
+        "Phân tích các quãng có dấu hóa bất thường.",
+        "Nhận biết quãng 4 tăng trong hòa âm và giai điệu.",
+        "Phân tích các cấu trúc hợp âm có âm được nâng cao độ."
+      ],
+      "common_mistakes": [
+        "Nhầm quãng 4 tăng với quãng 5 giảm.",
+        "Nhầm quãng tăng với quãng trưởng.",
+        "Không xét tên nốt khi so sánh hai quãng có cùng cao độ thực tế."
+      ],
+      "related_terms": [
+        "quang_dung",
+        "quang_giam",
+        "quang_dong_am_khac_ten",
+        "xac_dinh_quang"
+      ]
+    },
+    {
+      "id": "quang_giam",
+      "name": "Quãng giảm",
+      "aliases": [
+        "diminished interval",
+        "quãng giảm",
+        "quãng 5 giảm",
+        "quãng 7 giảm",
+        "diminished fifth",
+        "diminished seventh"
+      ],
+      "definition": "Quãng giảm là quãng có khoảng cách hẹp hơn quãng thứ hoặc quãng đúng cùng số bậc một nửa cung. Quãng giảm có thể xuất hiện ở nhiều số quãng, chẳng hạn quãng 2 giảm, quãng 5 giảm và quãng 7 giảm.",
+      "function": [
+        "Mô tả những khoảng cách hẹp hơn cấu trúc thứ hoặc đúng cơ bản.",
+        "Giúp phân tích các cấu trúc hòa âm có âm bị hạ thấp.",
+        "Hỗ trợ nhận biết các quãng có dấu hóa đặc biệt."
+      ],
+      "structure": {
+        "formation": "Quãng giảm được tạo ra bằng cách thu hẹp quãng thứ hoặc quãng đúng cùng số bậc thêm một nửa cung.",
+        "examples": [
+          {
+            "name": "Quãng 2 giảm",
+            "example": "Rê thăng - Fa giáng",
+            "semitones": 0,
+            "explanation": "Hai tên nốt khác nhau nhưng có cùng cao độ thực tế trong hệ thống 12 bán cung."
+          },
+          {
+            "name": "Quãng 5 giảm",
+            "example": "Đô - Sol giáng",
+            "semitones": 6,
+            "explanation": "Sáu bán cung."
+          },
+          {
+            "name": "Quãng 7 giảm",
+            "example": "Đô - Si giáng giáng",
+            "semitones": 9,
+            "explanation": "Khoảng cách chín bán cung."
+          }
+        ]
+      },
+      "rules": [
+        "Quãng giảm hẹp hơn quãng thứ hoặc quãng đúng cùng số bậc một nửa cung.",
+        "Phải xác định số quãng trước khi xét dấu hóa và số bán cung.",
+        "Một quãng giảm có thể có cùng cao độ thực tế với một quãng khác tên nhưng không cùng cách viết.",
+        "Không nhầm quãng giảm với quãng thứ: hai chất lượng này thuộc những vị trí khác nhau trong hệ thống phân loại."
+      ],
+      "examples": [
+        {
+          "example": "Đô - Sol giáng",
+          "result": "Quãng 5 giảm.",
+          "explanation": "Đô đến Sol là quãng 5 đúng, hạ Sol xuống Sol giáng làm quãng hẹp đi một nửa cung."
+        },
+        {
+          "example": "Đô - Si giáng giáng",
+          "result": "Quãng 7 giảm.",
+          "explanation": "Đây là cách viết lý thuyết của một quãng 7 giảm có khoảng cách chín bán cung."
+        }
+      ],
+      "application": [
+        "Phân tích hợp âm giảm và hợp âm bảy giảm.",
+        "Nhận biết những quãng có dấu giáng kép hoặc các biến hóa cao độ.",
+        "Phân tích quan hệ giữa các quãng tăng và giảm."
+      ],
+      "common_mistakes": [
+        "Nhầm quãng 5 giảm với quãng 4 tăng.",
+        "Cho rằng quãng giảm luôn có ít bán cung hơn mọi quãng thứ.",
+        "Không phân biệt tên quãng theo cách viết với cao độ thực tế."
+      ],
+      "related_terms": [
+        "quang_thu",
+        "quang_dung",
+        "quang_tang",
+        "quang_dong_am_khac_ten"
+      ]
+    },
+    {
+      "id": "quang_truong_va_quang_thu",
+      "name": "So sánh quãng trưởng và quãng thứ",
+      "aliases": [
+        "phân biệt quãng trưởng quãng thứ",
+        "khác nhau giữa quãng trưởng và quãng thứ",
+        "major minor interval comparison"
+      ],
+      "definition": "Quãng trưởng và quãng thứ là hai chất lượng quãng thuộc cùng một nhóm, áp dụng cho quãng 2, 3, 6 và 7. Với cùng số bậc, quãng trưởng rộng hơn quãng thứ một nửa cung.",
+      "function": [
+        "Giúp phân biệt hai quãng có cùng số bậc nhưng khác khoảng cách cao độ.",
+        "Hỗ trợ xác định chính xác chất lượng quãng khi đọc bản nhạc.",
+        "Làm cơ sở phân tích gam trưởng, gam thứ và hợp âm."
+      ],
+      "structure": [
+        {
+          "interval_number": "Quãng 2",
+          "minor_semitones": 1,
+          "major_semitones": 2,
+          "minor_example": "Đô - Rê giáng",
+          "major_example": "Đô - Rê"
+        },
+        {
+          "interval_number": "Quãng 3",
+          "minor_semitones": 3,
+          "major_semitones": 4,
+          "minor_example": "Đô - Mi giáng",
+          "major_example": "Đô - Mi"
+        },
+        {
+          "interval_number": "Quãng 6",
+          "minor_semitones": 8,
+          "major_semitones": 9,
+          "minor_example": "Đô - La giáng",
+          "major_example": "Đô - La"
+        },
+        {
+          "interval_number": "Quãng 7",
+          "minor_semitones": 10,
+          "major_semitones": 11,
+          "minor_example": "Đô - Si giáng",
+          "major_example": "Đô - Si"
+        }
+      ],
+      "rules": [
+        "Với cùng số quãng, quãng trưởng luôn rộng hơn quãng thứ một nửa cung.",
+        "Có thể chuyển quãng trưởng thành quãng thứ bằng cách hạ âm trên một nửa cung.",
+        "Có thể chuyển quãng thứ thành quãng trưởng bằng cách nâng âm trên một nửa cung.",
+        "Các quy tắc trên giả định giữ nguyên tên nốt và chỉ thay đổi cao độ bằng dấu hóa."
+      ],
+      "examples": [
+        {
+          "example": "Đô - Mi và Đô - Mi giáng",
+          "result": "Đô - Mi là quãng 3 trưởng; Đô - Mi giáng là quãng 3 thứ.",
+          "explanation": "Hai quãng cùng số bậc nhưng chênh nhau một nửa cung."
+        },
+        {
+          "example": "Đô - Si và Đô - Si giáng",
+          "result": "Đô - Si là quãng 7 trưởng; Đô - Si giáng là quãng 7 thứ.",
+          "explanation": "Quãng 7 trưởng có mười một bán cung, còn quãng 7 thứ có mười bán cung."
+        }
+      ],
+      "application": [
+        "So sánh các quãng có cùng số bậc.",
+        "Phân tích gam trưởng và gam thứ.",
+        "Luyện tập xác định quãng bằng cách thay đổi dấu hóa."
+      ],
+      "common_mistakes": [
+        "Cho rằng quãng trưởng có số bậc lớn hơn quãng thứ.",
+        "Nhầm quãng 3 trưởng với quãng 5 đúng.",
+        "Không nhớ rằng trưởng và thứ chỉ áp dụng cho một số loại quãng nhất định."
+      ],
+      "related_terms": [
+        "quang_truong",
+        "quang_thu",
+        "chat_luong_quang",
+        "quang_don_va_quang_kep"
+      ]
+    },
+    {
+      "id": "quang_don_va_quang_kep",
+      "name": "Quãng đơn và quãng kép",
+      "aliases": [
+        "simple interval",
+        "compound interval",
+        "quãng đơn",
+        "quãng kép",
+        "quãng lớn hơn quãng tám"
+      ],
+      "definition": "Quãng đơn là quãng có độ rộng không vượt quá một quãng tám. Quãng kép là quãng có độ rộng lớn hơn một quãng tám. Quãng kép có thể được xem như quãng đơn cộng thêm một hoặc nhiều quãng tám.",
+      "function": [
+        "Phân loại quãng theo độ rộng.",
+        "Giúp phân tích các giai điệu có khoảng cách lớn giữa hai nốt.",
+        "Hỗ trợ chuyển đổi giữa quãng đơn và quãng kép."
+      ],
+      "structure": {
+        "simple_intervals": [
+          "Quãng 1",
+          "Quãng 2",
+          "Quãng 3",
+          "Quãng 4",
+          "Quãng 5",
+          "Quãng 6",
+          "Quãng 7",
+          "Quãng 8"
+        ],
+        "compound_intervals": [
+          {
+            "name": "Quãng 9",
+            "equivalent": "Quãng 2 cộng một quãng 8."
+          },
+          {
+            "name": "Quãng 10",
+            "equivalent": "Quãng 3 cộng một quãng 8."
+          },
+          {
+            "name": "Quãng 11",
+            "equivalent": "Quãng 4 cộng một quãng 8."
+          },
+          {
+            "name": "Quãng 12",
+            "equivalent": "Quãng 5 cộng một quãng 8."
+          },
+          {
+            "name": "Quãng 13",
+            "equivalent": "Quãng 6 cộng một quãng 8."
+          },
+          {
+            "name": "Quãng 14",
+            "equivalent": "Quãng 7 cộng một quãng 8."
+          },
+          {
+            "name": "Quãng 15",
+            "equivalent": "Hai quãng 8."
+          }
+        ]
+      },
+      "rules": [
+        "Quãng đơn có số thứ tự từ 1 đến 8.",
+        "Quãng kép có số thứ tự lớn hơn 8.",
+        "Quãng kép có thể được rút gọn về quãng đơn bằng cách trừ đi 7 ở số thứ tự quãng.",
+        "Khi rút gọn quãng kép về quãng đơn, chất lượng quãng được giữ nguyên trong cách phân loại thông thường.",
+        "Quãng 9 là quãng 2 kép, quãng 10 là quãng 3 kép và quãng 11 là quãng 4 kép."
+      ],
+      "examples": [
+        {
+          "example": "Đô - Rê ở quãng tám tiếp theo",
+          "result": "Quãng 9 trưởng.",
+          "explanation": "Đây là quãng 2 trưởng cộng thêm một quãng 8."
+        },
+        {
+          "example": "Đô - Mi ở quãng tám tiếp theo",
+          "result": "Quãng 10 trưởng.",
+          "explanation": "Đây là quãng 3 trưởng cộng thêm một quãng 8."
+        },
+        {
+          "example": "Đô - Sol ở quãng tám tiếp theo",
+          "result": "Quãng 12 đúng.",
+          "explanation": "Đây là quãng 5 đúng cộng thêm một quãng 8."
+        }
+      ],
+      "application": [
+        "Phân tích các giai điệu có khoảng cách cao độ rộng.",
+        "Đọc và phân tích các hợp âm có nốt mở rộng.",
+        "Xác định quan hệ giữa quãng kép và quãng đơn."
+      ],
+      "common_mistakes": [
+        "Nhầm quãng 9 với quãng 2 đơn.",
+        "Cho rằng quãng kép là một loại chất lượng quãng.",
+        "Quên giữ nguyên chất lượng khi rút gọn quãng."
+      ],
+      "related_terms": [
+        "quang_khai_niem",
+        "ten_quang",
+        "chat_luong_quang",
+        "quang_mo_rong_trong_hop_am"
+      ]
+    },
+    {
+      "id": "quang_thuan_va_quang_nghich",
+      "name": "Quãng thuận và quãng nghịch",
+      "aliases": [
+        "consonant interval",
+        "dissonant interval",
+        "quãng hòa hợp",
+        "quãng bất hòa",
+        "consonance",
+        "dissonance"
+      ],
+      "definition": "Quãng thuận là quãng thường tạo cảm giác ổn định, hòa hợp khi các âm vang lên đồng thời. Quãng nghịch là quãng tạo cảm giác căng thẳng hoặc cần được giải quyết trong nhiều ngữ cảnh hòa âm. Sự phân loại này liên quan đến đặc điểm âm học, phong cách âm nhạc và quy tắc hòa âm của từng thời kỳ.",
+      "function": [
+        "Phân tích mức độ ổn định và căng thẳng trong hòa âm.",
+        "Giải thích cách xây dựng và giải quyết các quan hệ hòa âm.",
+        "Hỗ trợ phân tích chức năng của quãng trong hợp âm và giai điệu."
+      ],
+      "structure": {
+        "consonant_intervals": {
+          "perfect_consonances": [
+            "Quãng 1 đúng",
+            "Quãng 5 đúng",
+            "Quãng 8 đúng"
+          ],
+          "imperfect_consonances": [
+            "Quãng 3 trưởng",
+            "Quãng 3 thứ",
+            "Quãng 6 trưởng",
+            "Quãng 6 thứ"
+          ]
+        },
+        "dissonant_intervals": [
+          "Quãng 2 trưởng",
+          "Quãng 2 thứ",
+          "Quãng 7 trưởng",
+          "Quãng 7 thứ",
+          "Quãng 4 tăng",
+          "Quãng 5 giảm"
+        ],
+        "note": "Trong hòa âm cổ điển, quãng 4 đúng thường được xem là nghịch khi xuất hiện giữa bè trầm và một bè khác trong một số cấu trúc hòa âm, mặc dù nó có thể được xem là thuận trong những ngữ cảnh khác."
+      },
+      "rules": [
+        "Quãng thuận hoàn toàn gồm quãng 1 đúng, quãng 5 đúng và quãng 8 đúng.",
+        "Quãng 3 trưởng, quãng 3 thứ, quãng 6 trưởng và quãng 6 thứ thường được xếp vào nhóm quãng thuận không hoàn toàn.",
+        "Quãng 2, quãng 7, quãng 4 tăng và quãng 5 giảm thường được xem là quãng nghịch trong hệ thống hòa âm cổ điển.",
+        "Quãng thuận và quãng nghịch không đồng nghĩa với âm thanh hay hoặc dở.",
+        "Trong âm nhạc hiện đại, cách sử dụng quãng nghịch có thể linh hoạt và không nhất thiết phải giải quyết theo quy tắc cổ điển."
+      ],
+      "examples": [
+        {
+          "example": "Đô - Sol",
+          "result": "Quãng 5 đúng, thuộc nhóm quãng thuận hoàn toàn.",
+          "explanation": "Quãng này thường tạo cảm giác ổn định trong hòa âm."
+        },
+        {
+          "example": "Đô - Mi",
+          "result": "Quãng 3 trưởng, thuộc nhóm quãng thuận không hoàn toàn.",
+          "explanation": "Quãng này thường xuất hiện trong hợp âm trưởng."
+        },
+        {
+          "example": "Đô - Rê",
+          "result": "Quãng 2 trưởng, thuộc nhóm quãng nghịch.",
+          "explanation": "Khi vang lên đồng thời, hai âm thường tạo cảm giác căng thẳng."
+        },
+        {
+          "example": "Fa - Si",
+          "result": "Quãng 4 tăng, thuộc nhóm quãng nghịch.",
+          "explanation": "Đây là một ví dụ điển hình của quãng ba cung."
+        }
+      ],
+      "application": [
+        "Phân tích sự ổn định và căng thẳng trong hòa âm.",
+        "Tìm hiểu cách giải quyết các quãng nghịch trong hòa âm cổ điển.",
+        "Nhận biết màu sắc hòa âm của các hợp âm."
+      ],
+      "common_mistakes": [
+        "Cho rằng quãng nghịch là quãng sai hoặc không được phép sử dụng.",
+        "Cho rằng mọi quãng 4 đúng đều luôn thuận trong mọi vị trí hòa âm.",
+        "Đồng nhất khái niệm thuận nghịch với cảm xúc vui buồn."
+      ],
+      "related_terms": [
+        "quang_dung",
+        "quang_tang",
+        "quang_giam",
+        "quang_giai_dieu_va_quang_hoa_thanh",
+        "chuc_nang_hoa_am"
+      ]
+    },
+    {
+      "id": "quang_giai_dieu_va_quang_hoa_thanh",
+      "name": "Quãng giai điệu và quãng hòa thanh",
+      "aliases": [
+        "melodic interval",
+        "harmonic interval",
+        "quãng đi lên",
+        "quãng đi xuống",
+        "quãng vang đồng thời"
+      ],
+      "definition": "Quãng giai điệu là khoảng cách giữa hai âm thanh được vang lên lần lượt, âm trước rồi đến âm sau. Quãng hòa thanh là khoảng cách giữa hai âm thanh được vang lên đồng thời. Hai loại quãng có thể có cùng tên và chất lượng nhưng cách thể hiện âm thanh khác nhau.",
+      "function": [
+        "Phân biệt chuyển động giai điệu với sự kết hợp đồng thời của các âm.",
+        "Phân tích hướng chuyển động của giai điệu.",
+        "Hỗ trợ phân tích hòa âm và cách các bè kết hợp với nhau."
+      ],
+      "structure": {
+        "melodic_interval": {
+          "description": "Hai nốt được trình bày nối tiếp nhau.",
+          "types": [
+            "Quãng đi lên: âm sau cao hơn âm trước.",
+            "Quãng đi xuống: âm sau thấp hơn âm trước."
+          ]
+        },
+        "harmonic_interval": {
+          "description": "Hai nốt được trình bày đồng thời.",
+          "types": [
+            "Hai âm vang lên cùng lúc.",
+            "Có thể được phân tích theo vị trí âm thấp và âm cao."
+          ]
+        }
+      },
+      "rules": [
+        "Quãng giai điệu được xác định theo thứ tự âm trước và âm sau.",
+        "Quãng hòa thanh được xác định giữa hai âm vang lên đồng thời.",
+        "Cùng một cặp nốt có thể tạo thành quãng giai điệu hoặc quãng hòa thanh tùy cách trình bày.",
+        "Khi phân tích quãng giai điệu, cần chú ý hướng đi lên hoặc đi xuống.",
+        "Khi phân tích quãng hòa thanh, cần chú ý sự kết hợp đồng thời giữa các âm."
+      ],
+      "examples": [
+        {
+          "example": "Đô vang lên trước, sau đó đến Mi",
+          "result": "Quãng 3 trưởng giai điệu đi lên.",
+          "explanation": "Hai âm được nghe lần lượt và âm sau cao hơn âm trước."
+        },
+        {
+          "example": "Mi vang lên trước, sau đó đến Đô thấp hơn",
+          "result": "Quãng 3 trưởng giai điệu đi xuống.",
+          "explanation": "Hai âm được nghe lần lượt và âm sau thấp hơn âm trước."
+        },
+        {
+          "example": "Đô và Mi vang lên cùng lúc",
+          "result": "Quãng 3 trưởng hòa thanh.",
+          "explanation": "Hai âm xuất hiện đồng thời."
+        }
+      ],
+      "application": [
+        "Phân tích giai điệu trong các bài hát.",
+        "Phân tích các bè trong bản nhạc nhiều bè.",
+        "Luyện tập nghe quãng giai điệu và quãng hòa thanh."
+      ],
+      "common_mistakes": [
+        "Nhầm quãng giai điệu với quãng hòa thanh.",
+        "Không xác định hướng đi lên hoặc đi xuống của quãng giai điệu.",
+        "Cho rằng quãng hòa thanh và quãng giai điệu có tên gọi hoàn toàn khác nhau."
+      ],
+      "related_terms": [
+        "quang_khai_niem",
+        "quang_thuan_va_quang_nghich",
+        "ten_quang",
+        "xac_dinh_quang"
+      ]
+    },
+    {
+      "id": "dao_quang",
+      "name": "Đảo quãng",
+      "aliases": [
+        "interval inversion",
+        "đảo của quãng",
+        "đảo quãng nhạc",
+        "quãng đảo"
+      ],
+      "definition": "Đảo quãng là thao tác chuyển một trong hai âm của quãng sang vị trí ở quãng tám đối diện để tạo thành một quãng mới. Trong cách học cơ bản, thường chuyển âm thấp lên một quãng tám hoặc chuyển âm cao xuống một quãng tám.",
+      "function": [
+        "Xác định mối quan hệ giữa các quãng.",
+        "Hỗ trợ phân tích cấu trúc quãng và hợp âm.",
+        "Giúp nhận biết sự tương ứng giữa các quãng có tổng số bậc bằng 9."
+      ],
+      "structure": {
+        "number_relationship": "Số thứ tự của một quãng và quãng đảo tương ứng có tổng bằng 9.",
+        "quality_relationships": [
+          {
+            "original": "Quãng đúng",
+            "inversion": "Quãng đúng"
+          },
+          {
+            "original": "Quãng trưởng",
+            "inversion": "Quãng thứ"
+          },
+          {
+            "original": "Quãng thứ",
+            "inversion": "Quãng trưởng"
+          },
+          {
+            "original": "Quãng tăng",
+            "inversion": "Quãng giảm"
+          },
+          {
+            "original": "Quãng giảm",
+            "inversion": "Quãng tăng"
+          }
+        ]
+      },
+      "rules": [
+        "Quãng 1 đảo thành quãng 8 và ngược lại.",
+        "Quãng 2 đảo thành quãng 7 và ngược lại.",
+        "Quãng 3 đảo thành quãng 6 và ngược lại.",
+        "Quãng 4 đảo thành quãng 5 và ngược lại.",
+        "Quãng trưởng đảo thành quãng thứ.",
+        "Quãng thứ đảo thành quãng trưởng.",
+        "Quãng đúng đảo thành quãng đúng.",
+        "Quãng tăng đảo thành quãng giảm và quãng giảm đảo thành quãng tăng."
+      ],
+      "examples": [
+        {
+          "example": "Đô - Mi là quãng 3 trưởng",
+          "operation": "Chuyển Đô lên một quãng tám thành Đô cao.",
+          "result": "Mi - Đô cao là quãng 6 thứ."
+        },
+        {
+          "example": "Đô - Fa là quãng 4 đúng",
+          "operation": "Chuyển Đô lên một quãng tám thành Đô cao.",
+          "result": "Fa - Đô cao là quãng 5 đúng."
+        },
+        {
+          "example": "Đô - Si giáng là quãng 7 thứ",
+          "operation": "Chuyển Đô lên một quãng tám thành Đô cao.",
+          "result": "Si giáng - Đô cao là quãng 2 trưởng."
+        },
+        {
+          "example": "Đô - Fa thăng là quãng 4 tăng",
+          "operation": "Chuyển Đô lên một quãng tám thành Đô cao.",
+          "result": "Fa thăng - Đô cao là quãng 5 giảm."
+        }
+      ],
+      "application": [
+        "Tìm nhanh quãng tương ứng khi đã biết một quãng.",
+        "Phân tích các quãng trong cấu trúc hợp âm.",
+        "Kiểm tra kết quả xác định quãng."
+      ],
+      "common_mistakes": [
+        "Cho rằng đảo quãng chỉ đơn giản là đổi thứ tự tên hai nốt.",
+        "Không thay đổi vị trí cao độ của một trong hai âm.",
+        "Nhầm quãng trưởng đảo thành quãng trưởng thay vì quãng thứ.",
+        "Quên quy tắc tổng số bậc của hai quãng bằng 9."
+      ],
+      "related_terms": [
+        "ten_quang",
+        "chat_luong_quang",
+        "quang_don_va_quang_kep",
+        "xac_dinh_quang"
+      ]
+    },
+    {
+      "id": "quang_dong_am_khac_ten",
+      "name": "Quãng đồng âm khác tên",
+      "aliases": [
+        "enharmonic intervals",
+        "quãng đồng âm",
+        "quãng có cùng cao độ khác cách viết",
+        "enharmonic equivalence"
+      ],
+      "definition": "Quãng đồng âm khác tên là trường hợp hai quãng có cùng khoảng cách cao độ thực tế trong hệ thống chia quãng tám thành 12 bán cung bằng nhau nhưng được viết bằng tên nốt khác nhau, do đó có thể mang tên quãng và chất lượng khác nhau.",
+      "function": [
+        "Giải thích sự khác biệt giữa cách viết nốt và cao độ thực tế.",
+        "Giúp phân biệt quãng 4 tăng và quãng 5 giảm.",
+        "Hỗ trợ đọc và phân tích bản nhạc có nhiều dấu hóa."
+      ],
+      "structure": {
+        "concepts": [
+          {
+            "term": "Đồng âm khác tên",
+            "description": "Hai cách viết khác nhau nhưng có cùng cao độ thực tế trong hệ thống chia đều 12 bán cung."
+          },
+          {
+            "term": "Tên quãng",
+            "description": "Được xác định theo tên nốt và số bậc."
+          },
+          {
+            "term": "Cao độ thực tế",
+            "description": "Được xác định theo vị trí âm thanh thực tế."
+          }
+        ]
+      },
+      "rules": [
+        "Hai quãng có cùng số bán cung chưa chắc có cùng tên gọi.",
+        "Quãng 4 tăng và quãng 5 giảm đều có sáu bán cung trong hệ thống 12 bán cung bằng nhau.",
+        "Tên quãng phải được xác định dựa vào tên nốt trước khi tính khoảng cách bán cung.",
+        "Cách viết quãng trong bản nhạc có ý nghĩa lý thuyết và không nên tùy tiện thay bằng cách viết đồng âm khác tên."
+      ],
+      "examples": [
+        {
+          "example": "Đô - Fa thăng",
+          "result": "Quãng 4 tăng.",
+          "semitones": 6
+        },
+        {
+          "example": "Đô - Sol giáng",
+          "result": "Quãng 5 giảm.",
+          "semitones": 6
+        },
+        {
+          "example": "Đô thăng - Rê",
+          "result": "Quãng 2 giảm.",
+          "semitones": 0,
+          "explanation": "Hai nốt có thể trùng cao độ thực tế trong hệ thống 12 bán cung bằng nhau, dù tên nốt tạo thành quãng 2."
+        }
+      ],
+      "application": [
+        "Phân tích các bản nhạc có nhiều dấu thăng và dấu giáng.",
+        "Phân biệt quãng tăng và quãng giảm.",
+        "Hiểu mối quan hệ giữa cách viết nốt và cao độ thực tế."
+      ],
+      "common_mistakes": [
+        "Cho rằng hai quãng có cùng số bán cung phải có cùng tên gọi.",
+        "Đồng nhất tên quãng với cao độ thực tế.",
+        "Tự ý đổi cách viết nốt mà không xét đến chức năng hòa âm."
+      ],
+      "related_terms": [
+        "quang_tang",
+        "quang_giam",
+        "chat_luong_quang",
+        "hoa_bieu_va_dau_hoa"
+      ]
+    },
+    {
+      "id": "xac_dinh_quang",
+      "name": "Phương pháp xác định quãng giữa hai nốt",
+      "aliases": [
+        "cách xác định quãng",
+        "cách tính quãng",
+        "xác định quãng nhạc",
+        "tính số cung quãng",
+        "interval identification"
+      ],
+      "definition": "Xác định quãng giữa hai nốt là quá trình tìm tên và chất lượng quãng dựa trên tên nốt, dấu hóa và khoảng cách cao độ thực tế. Phương pháp cơ bản gồm hai bước chính: xác định số quãng và xác định chất lượng quãng.",
+      "function": [
+        "Giải bài tập xác định tên quãng.",
+        "Kiểm tra quan hệ cao độ giữa hai nốt.",
+        "Phân tích gam, hợp âm và giai điệu."
+      ],
+      "structure": [
+        {
+          "step": 1,
+          "name": "Xác định số quãng",
+          "description": "Đếm số bậc tên nốt từ nốt đầu đến nốt cuối, tính cả hai nốt."
+        },
+        {
+          "step": 2,
+          "name": "Tính khoảng cách cao độ",
+          "description": "Xác định số cung hoặc số bán cung giữa hai nốt, có xét đến dấu hóa."
+        },
+        {
+          "step": 3,
+          "name": "Xác định chất lượng quãng",
+          "description": "Đối chiếu số bán cung với bảng quãng chuẩn tương ứng để kết luận trưởng, thứ, đúng, tăng hoặc giảm."
+        },
+        {
+          "step": 4,
+          "name": "Gọi tên quãng",
+          "description": "Kết hợp số quãng và chất lượng quãng để đưa ra tên đầy đủ."
+        }
+      ],
+      "rules": [
+        "Bước đầu tiên luôn là xác định số quãng theo tên nốt.",
+        "Sau đó mới tính khoảng cách cao độ có xét dấu thăng, giáng, bình và dấu hóa kép.",
+        "Không được xác định chất lượng quãng khi chưa biết số quãng.",
+        "Nếu hai nốt nằm ở hai quãng tám khác nhau, phải xét đúng thứ tự cao độ của chúng.",
+        "Khi xác định quãng đi xuống, có thể đổi về cách xét từ âm thấp lên âm cao để xác định độ rộng, đồng thời ghi nhận hướng chuyển động nếu là quãng giai điệu."
+      ],
+      "examples": [
+        {
+          "question": "Xác định quãng giữa Đô và Mi giáng.",
+          "step_by_step": [
+            "Đếm tên nốt: Đô (1), Rê (2), Mi (3), vậy đây là quãng 3.",
+            "Đô đến Mi là hai cung.",
+            "Mi giáng thấp hơn Mi một nửa cung, nên khoảng cách còn một cung rưỡi.",
+            "Quãng 3 có ba bán cung là quãng 3 thứ."
+          ],
+          "result": "Quãng 3 thứ."
+        },
+        {
+          "question": "Xác định quãng giữa Đô và Fa thăng.",
+          "step_by_step": [
+            "Đếm tên nốt: Đô (1), Rê (2), Mi (3), Fa (4), vậy đây là quãng 4.",
+            "Đô đến Fa là năm bán cung.",
+            "Fa thăng cao hơn Fa một bán cung, nên khoảng cách là sáu bán cung.",
+            "Quãng 4 có sáu bán cung là quãng 4 tăng."
+          ],
+          "result": "Quãng 4 tăng."
+        },
+        {
+          "question": "Xác định quãng giữa Mi và Đô ở quãng tám tiếp theo.",
+          "step_by_step": [
+            "Đếm tên nốt: Mi (1), Fa (2), Sol (3), La (4), Si (5), Đô (6).",
+            "Đây là quãng 6.",
+            "Từ Mi đến Đô có tám bán cung.",
+            "Quãng 6 có tám bán cung là quãng 6 thứ."
+          ],
+          "result": "Quãng 6 thứ."
+        }
+      ],
+      "application": [
+        "Giải các bài tập nhạc lý về xác định quãng.",
+        "Phân tích khoảng cách giữa các nốt trong bản nhạc.",
+        "Xác định các quãng cấu thành hợp âm."
+      ],
+      "common_mistakes": [
+        "Tính số bán cung trước rồi suy ra số quãng mà không xét tên nốt.",
+        "Quên tính dấu hóa của nốt.",
+        "Đếm thiếu một bậc tên nốt.",
+        "Nhầm số bán cung với số cung.",
+        "Không phân biệt quãng 4 tăng và quãng 5 giảm."
+      ],
+      "related_terms": [
+        "ten_quang",
+        "chat_luong_quang",
+        "quang_truong",
+        "quang_thu",
+        "quang_dung",
+        "quang_tang",
+        "quang_giam"
+      ]
+    },
+    {
+      "id": "xay_dung_quang",
+      "name": "Phương pháp xây dựng quãng từ một nốt cho trước",
+      "aliases": [
+        "cách tạo quãng",
+        "cách viết quãng",
+        "xây dựng quãng nhạc",
+        "tìm nốt tạo thành quãng",
+        "interval construction"
+      ],
+      "definition": "Xây dựng quãng là quá trình tìm một nốt thứ hai để tạo thành quãng có số bậc và chất lượng xác định với một nốt cho trước. Việc xây dựng quãng cần xác định đúng tên nốt trước, sau đó điều chỉnh cao độ bằng dấu hóa nếu cần.",
+      "function": [
+        "Giải bài tập tìm nốt tạo thành một quãng.",
+        "Luyện tập hiểu cấu trúc cao độ của các quãng.",
+        "Hỗ trợ xây dựng hợp âm và gam."
+      ],
+      "structure": [
+        {
+          "step": 1,
+          "name": "Xác định tên nốt đích",
+          "description": "Dựa vào số quãng để đếm tên nốt bắt đầu từ nốt đã cho."
+        },
+        {
+          "step": 2,
+          "name": "Xác định khoảng cách chuẩn",
+          "description": "Tra cứu số bán cung tương ứng với chất lượng quãng cần xây dựng."
+        },
+        {
+          "step": 3,
+          "name": "Điều chỉnh dấu hóa",
+          "description": "Thay đổi cao độ nốt đích bằng dấu thăng, giáng hoặc bình để đạt khoảng cách yêu cầu."
+        },
+        {
+          "step": 4,
+          "name": "Kiểm tra kết quả",
+          "description": "Đếm lại tên nốt và tính số bán cung để bảo đảm đúng cả số quãng lẫn chất lượng."
+        }
+      ],
+      "rules": [
+        "Phải xác định đúng tên nốt đích trước khi thêm dấu hóa.",
+        "Không được chọn một nốt đồng âm khác tên chỉ vì nó có cùng cao độ thực tế.",
+        "Chất lượng quãng quyết định số bán cung cần đạt.",
+        "Khi xây dựng quãng đi lên, nốt đích phải cao hơn nốt gốc theo yêu cầu; khi xây dựng quãng đi xuống, nốt đích phải thấp hơn."
+      ],
+      "examples": [
+        {
+          "question": "Tìm nốt tạo thành quãng 3 trưởng đi lên từ Đô.",
+          "step_by_step": [
+            "Đếm ba bậc từ Đô: Đô - Rê - Mi.",
+            "Nốt đích phải là Mi.",
+            "Đô đến Mi có bốn bán cung, đúng bằng quãng 3 trưởng."
+          ],
+          "result": "Mi."
+        },
+        {
+          "question": "Tìm nốt tạo thành quãng 3 thứ đi lên từ Đô.",
+          "step_by_step": [
+            "Đếm ba bậc từ Đô: Đô - Rê - Mi.",
+            "Nốt đích phải là Mi.",
+            "Quãng 3 thứ cần ba bán cung, trong khi Đô đến Mi tự nhiên có bốn bán cung.",
+            "Hạ Mi xuống một nửa cung thành Mi giáng."
+          ],
+          "result": "Mi giáng."
+        },
+        {
+          "question": "Tìm nốt tạo thành quãng 5 đúng đi lên từ Đô.",
+          "step_by_step": [
+            "Đếm năm bậc: Đô - Rê - Mi - Fa - Sol.",
+            "Nốt đích phải là Sol.",
+            "Đô đến Sol có bảy bán cung, đúng bằng quãng 5 đúng."
+          ],
+          "result": "Sol."
+        },
+        {
+          "question": "Tìm nốt tạo thành quãng 4 tăng đi lên từ Đô.",
+          "step_by_step": [
+            "Đếm bốn bậc: Đô - Rê - Mi - Fa.",
+            "Nốt đích phải là Fa.",
+            "Đô đến Fa có năm bán cung.",
+            "Quãng 4 tăng cần sáu bán cung nên nâng Fa thành Fa thăng."
+          ],
+          "result": "Fa thăng."
+        }
+      ],
+      "application": [
+        "Làm bài tập xây dựng quãng từ nốt cho trước.",
+        "Luyện viết các quãng trên khuông nhạc.",
+        "Xây dựng hợp âm bằng cách kết hợp các quãng."
+      ],
+      "common_mistakes": [
+        "Chọn sai tên nốt đích.",
+        "Chỉ xét cao độ mà không xét số bậc tên nốt.",
+        "Thêm dấu hóa sai chiều.",
+        "Không kiểm tra lại số bán cung sau khi xây dựng quãng."
+      ],
+      "related_terms": [
+        "xac_dinh_quang",
+        "ten_quang",
+        "chat_luong_quang",
+        "dao_quang"
+      ]
+    }
+  ]
+}

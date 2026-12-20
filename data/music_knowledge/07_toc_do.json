@@ -1,0 +1,477 @@
+
+{
+  "category_id": "toc_do",
+  "category_name": "Tốc độ",
+  "description": "Kiến thức nhạc lý cơ bản về tốc độ trong âm nhạc, các mức độ nhanh chậm, hệ thống ký hiệu tốc độ và cách đọc, thể hiện ký hiệu tốc độ trong bản nhạc.",
+  "version": "1.0",
+  "language": "vi",
+  "knowledge_units": [
+    {
+      "id": "toc_do_khai_niem",
+      "name": "Khái niệm tốc độ trong âm nhạc",
+      "aliases": [
+        "tốc độ âm nhạc",
+        "tốc độ bản nhạc",
+        "tempo",
+        "nhịp độ",
+        "tốc độ trình diễn"
+      ],
+      "definition": "Tốc độ trong âm nhạc (Tempo) là mức độ nhanh hoặc chậm của sự chuyển động âm nhạc khi một tác phẩm được trình diễn. Tốc độ thường được xác định thông qua số phách được thực hiện trong một phút hoặc bằng các thuật ngữ âm nhạc có nguồn gốc từ tiếng Ý. Tốc độ ảnh hưởng đến tính chất, sắc thái và cảm xúc của tác phẩm.",
+      "function": [
+        "Xác định mức độ nhanh hoặc chậm khi trình diễn tác phẩm.",
+        "Giúp người biểu diễn nắm được ý đồ về tốc độ của người sáng tác.",
+        "Góp phần thể hiện tính chất và cảm xúc của bản nhạc.",
+        "Giúp thống nhất tốc độ biểu diễn giữa các nhạc công khi chơi cùng nhau.",
+        "Tạo nên sự khác biệt về tính chất giữa các tác phẩm âm nhạc."
+      ],
+      "structure": {
+        "main_characteristic": "Tốc độ biểu thị mức độ nhanh hoặc chậm của sự chuyển động âm nhạc.",
+        "measurement": {
+          "name": "Beats Per Minute",
+          "abbreviation": "BPM",
+          "meaning": "Số phách được thực hiện trong một phút.",
+          "explanation": "BPM là đơn vị thường dùng để biểu thị tốc độ. Số BPM càng lớn thì phách được thực hiện càng nhanh; số BPM càng nhỏ thì phách được thực hiện càng chậm.",
+          "examples": [
+            {
+              "notation": "60 BPM",
+              "meaning": "Có 60 phách trong một phút, tương ứng trung bình một phách mỗi giây."
+            },
+            {
+              "notation": "120 BPM",
+              "meaning": "Có 120 phách trong một phút, tương ứng trung bình hai phách mỗi giây."
+            }
+          ]
+        },
+        "notation": [
+          "Tốc độ có thể được ghi bằng thuật ngữ âm nhạc như Largo, Andante, Moderato hoặc Allegro.",
+          "Tốc độ cũng có thể được ghi bằng ký hiệu nốt nhạc kèm số BPM, chẳng hạn nốt đen = 80.",
+          "Ký hiệu tốc độ thường xuất hiện ở đầu bản nhạc hoặc tại vị trí cần thay đổi tốc độ."
+        ]
+      },
+      "rules": [
+        "Tốc độ cho biết sự chuyển động nhanh hay chậm của âm nhạc, không trực tiếp cho biết âm thanh mạnh hay nhẹ.",
+        "Tốc độ khác với cường độ: tốc độ biểu thị nhanh chậm, còn cường độ biểu thị mạnh nhẹ.",
+        "BPM là số phách trong một phút; cần chú ý loại nốt được quy định là một phách khi đọc ký hiệu tốc độ.",
+        "Cùng một số BPM nhưng cảm giác tốc độ có thể khác nhau tùy loại nhịp, cách chia phách và cách trình diễn.",
+        "Người biểu diễn cần duy trì tốc độ tương đối ổn định theo yêu cầu của bản nhạc, trừ khi có chỉ dẫn thay đổi."
+      ],
+      "examples": [
+        {
+          "question": "Tốc độ trong âm nhạc là gì?",
+          "answer": "Tốc độ là mức độ nhanh hoặc chậm của sự chuyển động âm nhạc khi tác phẩm được trình diễn."
+        },
+        {
+          "question": "Tempo có nghĩa là gì?",
+          "answer": "Tempo là thuật ngữ chỉ tốc độ trình diễn của một tác phẩm âm nhạc."
+        },
+        {
+          "question": "BPM là viết tắt của từ gì?",
+          "answer": "BPM là viết tắt của Beats Per Minute, nghĩa là số phách được thực hiện trong một phút."
+        },
+        {
+          "question": "120 BPM có nghĩa là gì?",
+          "answer": "Có 120 phách được thực hiện trong một phút."
+        },
+        {
+          "question": "Tốc độ và cường độ có giống nhau không?",
+          "answer": "Không. Tốc độ cho biết âm nhạc nhanh hay chậm, còn cường độ cho biết âm thanh mạnh hay nhẹ."
+        }
+      ],
+      "application": [
+        "Đọc ký hiệu tốc độ ở đầu bản nhạc để xác định cách trình diễn.",
+        "Sử dụng máy đếm nhịp (Metronome) để luyện tập giữ tốc độ ổn định.",
+        "Nghe và so sánh các bản nhạc có tốc độ khác nhau.",
+        "Thực hành vỗ tay hoặc gõ nhịp theo một số BPM cho trước."
+      ],
+      "common_mistakes": [
+        "Nhầm lẫn tốc độ với cường độ âm thanh.",
+        "Cho rằng BPM là số nốt nhạc được chơi trong một phút mà không quan tâm đơn vị nốt được quy định.",
+        "Không chú ý đến ký hiệu tốc độ ở đầu bản nhạc.",
+        "Không giữ được tốc độ ổn định khi hát hoặc chơi nhạc cụ."
+      ],
+      "related_terms": [
+        "cac_muc_do_toc_do",
+        "he_thong_ky_hieu_toc_do",
+        "doc_va_the_hien_toc_do"
+      ]
+    },
+    {
+      "id": "cac_muc_do_toc_do",
+      "name": "Các mức độ nhanh và chậm",
+      "aliases": [
+        "mức độ tốc độ",
+        "nhanh và chậm trong âm nhạc",
+        "các mức tempo",
+        "slow tempo",
+        "fast tempo"
+      ],
+      "definition": "Trong âm nhạc, tốc độ có nhiều mức độ khác nhau, từ rất chậm đến rất nhanh. Mỗi mức tốc độ tạo nên một tính chất và cảm giác riêng cho tác phẩm. Việc lựa chọn tốc độ phù hợp giúp thể hiện đúng tinh thần và nội dung âm nhạc.",
+      "function": [
+        "Phân biệt tính chất nhanh hoặc chậm giữa các tác phẩm.",
+        "Giúp người biểu diễn lựa chọn tốc độ phù hợp.",
+        "Góp phần thể hiện cảm xúc như nhẹ nhàng, khoan thai, vui tươi hoặc sôi nổi.",
+        "Giúp người học nhận biết và so sánh tốc độ khi nghe nhạc."
+      ],
+      "structure": {
+        "slow": {
+          "definition": "Tốc độ chậm, các phách được thực hiện với khoảng cách thời gian tương đối dài.",
+          "characteristics": [
+            "Âm nhạc có sự chuyển động chậm rãi.",
+            "Thường tạo cảm giác khoan thai, sâu lắng hoặc trang nghiêm.",
+            "Người biểu diễn cần kiểm soát thời gian giữa các phách."
+          ],
+          "examples": [
+            {
+              "term": "Largo",
+              "meaning": "Rất chậm, rộng rãi."
+            },
+            {
+              "term": "Adagio",
+              "meaning": "Chậm, thong thả."
+            }
+          ]
+        },
+        "moderate": {
+          "definition": "Tốc độ vừa phải, không quá nhanh cũng không quá chậm.",
+          "characteristics": [
+            "Sự chuyển động âm nhạc tương đối cân bằng.",
+            "Thường tạo cảm giác tự nhiên, vừa phải.",
+            "Phù hợp với nhiều loại giai điệu và tác phẩm."
+          ],
+          "examples": [
+            {
+              "term": "Andante",
+              "meaning": "Khoan thai, như bước đi."
+            },
+            {
+              "term": "Moderato",
+              "meaning": "Vừa phải."
+            }
+          ]
+        },
+        "fast": {
+          "definition": "Tốc độ nhanh, các phách được thực hiện với khoảng cách thời gian ngắn hơn.",
+          "characteristics": [
+            "Âm nhạc có sự chuyển động nhanh và sôi nổi hơn.",
+            "Thường tạo cảm giác vui tươi, linh hoạt hoặc mạnh mẽ.",
+            "Đòi hỏi người biểu diễn có khả năng giữ nhịp và phối hợp tốt."
+          ],
+          "examples": [
+            {
+              "term": "Allegro",
+              "meaning": "Nhanh, vui tươi."
+            },
+            {
+              "term": "Presto",
+              "meaning": "Rất nhanh."
+            }
+          ]
+        },
+        "comparison": [
+          {
+            "criterion": "Tốc độ",
+            "slow": "Chậm",
+            "moderate": "Vừa phải",
+            "fast": "Nhanh"
+          },
+          {
+            "criterion": "Cảm giác thường gặp",
+            "slow": "Khoan thai, sâu lắng",
+            "moderate": "Tự nhiên, cân bằng",
+            "fast": "Sôi nổi, linh hoạt"
+          },
+          {
+            "criterion": "Ví dụ thuật ngữ",
+            "slow": "Largo, Adagio",
+            "moderate": "Andante, Moderato",
+            "fast": "Allegro, Presto"
+          }
+        ]
+      },
+      "rules": [
+        "Các thuật ngữ tốc độ mô tả mức độ nhanh chậm tương đối của tác phẩm.",
+        "Largo và Adagio thường được sử dụng để chỉ tốc độ chậm.",
+        "Andante và Moderato thường được sử dụng để chỉ tốc độ vừa phải.",
+        "Allegro và Presto thường được sử dụng để chỉ tốc độ nhanh.",
+        "Không nên coi các thuật ngữ tốc độ là những giá trị BPM cố định tuyệt đối vì cách diễn giải có thể thay đổi tùy thời kỳ, phong cách và tác phẩm.",
+        "Cảm giác nhanh chậm của bản nhạc còn phụ thuộc vào cách chia phách, tiết tấu và cách trình diễn."
+      ],
+      "examples": [
+        {
+          "question": "Largo có nghĩa là gì?",
+          "answer": "Largo là thuật ngữ chỉ tốc độ rất chậm và rộng rãi."
+        },
+        {
+          "question": "Andante có nghĩa là gì?",
+          "answer": "Andante chỉ tốc độ khoan thai, tương tự bước đi tự nhiên."
+        },
+        {
+          "question": "Moderato có nghĩa là gì?",
+          "answer": "Moderato có nghĩa là tốc độ vừa phải."
+        },
+        {
+          "question": "Allegro có nghĩa là gì?",
+          "answer": "Allegro chỉ tốc độ nhanh, thường mang tính chất vui tươi."
+        },
+        {
+          "question": "Presto có nghĩa là gì?",
+          "answer": "Presto chỉ tốc độ rất nhanh."
+        },
+        {
+          "question": "Những thuật ngữ nào thường biểu thị tốc độ chậm?",
+          "answer": "Largo và Adagio là hai thuật ngữ thường dùng để biểu thị tốc độ chậm."
+        },
+        {
+          "question": "Những thuật ngữ nào thường biểu thị tốc độ nhanh?",
+          "answer": "Allegro và Presto là hai thuật ngữ thường dùng để biểu thị tốc độ nhanh."
+        }
+      ],
+      "application": [
+        "Nghe các đoạn nhạc và xác định đoạn nào có tốc độ chậm, vừa phải hoặc nhanh.",
+        "Thực hành vỗ tay theo các tốc độ khác nhau.",
+        "So sánh cách thể hiện cùng một giai điệu ở tốc độ chậm và nhanh.",
+        "Ghi nhớ một số thuật ngữ tốc độ thông dụng để đọc bản nhạc."
+      ],
+      "common_mistakes": [
+        "Nhầm lẫn Andante với Allegro.",
+        "Cho rằng mọi bản nhạc nhanh đều vui tươi và mọi bản nhạc chậm đều buồn.",
+        "Coi mỗi thuật ngữ tốc độ tương ứng với một số BPM cố định.",
+        "Chỉ dựa vào cảm xúc để xác định tốc độ mà không chú ý đến sự chuyển động của phách."
+      ],
+      "related_terms": [
+        "toc_do_khai_niem",
+        "he_thong_ky_hieu_toc_do",
+        "doc_va_the_hien_toc_do"
+      ]
+    },
+    {
+      "id": "he_thong_ky_hieu_toc_do",
+      "name": "Hệ thống ký hiệu tốc độ cơ bản",
+      "aliases": [
+        "ký hiệu tốc độ",
+        "ký hiệu tempo",
+        "thuật ngữ tốc độ",
+        "các ký hiệu nhanh chậm",
+        "tempo markings"
+      ],
+      "definition": "Ký hiệu tốc độ là những thuật ngữ hoặc ký hiệu được ghi trên bản nhạc nhằm hướng dẫn người biểu diễn về tốc độ cần thực hiện. Các ký hiệu thường gặp gồm những thuật ngữ tiếng Ý như Largo, Adagio, Andante, Moderato, Allegro, Presto và ký hiệu tốc độ bằng số BPM.",
+      "function": [
+        "Cho biết tốc độ dự kiến của tác phẩm.",
+        "Giúp người biểu diễn hiểu yêu cầu về nhanh chậm.",
+        "Tạo sự thống nhất về tốc độ giữa những người cùng biểu diễn.",
+        "Hỗ trợ người học đọc và thực hành bản nhạc."
+      ],
+      "structure": {
+        "italian_terms": [
+          {
+            "symbol": "Largo",
+            "vietnamese_meaning": "Rất chậm, rộng rãi",
+            "group": "Chậm"
+          },
+          {
+            "symbol": "Adagio",
+            "vietnamese_meaning": "Chậm, thong thả",
+            "group": "Chậm"
+          },
+          {
+            "symbol": "Andante",
+            "vietnamese_meaning": "Khoan thai, như bước đi",
+            "group": "Vừa phải"
+          },
+          {
+            "symbol": "Moderato",
+            "vietnamese_meaning": "Vừa phải",
+            "group": "Vừa phải"
+          },
+          {
+            "symbol": "Allegro",
+            "vietnamese_meaning": "Nhanh, vui tươi",
+            "group": "Nhanh"
+          },
+          {
+            "symbol": "Presto",
+            "vietnamese_meaning": "Rất nhanh",
+            "group": "Nhanh"
+          }
+        ],
+        "bpm_notation": {
+          "definition": "Ký hiệu tốc độ bằng số BPM thường kết hợp hình nốt nhạc với một con số để xác định số lần nốt đó được thực hiện trong một phút.",
+          "examples": [
+            {
+              "notation": "Nốt đen = 60",
+              "meaning": "Một nốt đen tương ứng với một phách được thực hiện 60 lần trong một phút."
+            },
+            {
+              "notation": "Nốt đen = 100",
+              "meaning": "Một nốt đen tương ứng với một phách được thực hiện 100 lần trong một phút."
+            },
+            {
+              "notation": "Nốt trắng = 60",
+              "meaning": "Một nốt trắng được thực hiện 60 lần trong một phút; nếu nốt trắng là đơn vị phách thì tốc độ là 60 phách mỗi phút."
+            }
+          ]
+        }
+      },
+      "rules": [
+        "Largo và Adagio thường chỉ tốc độ chậm.",
+        "Andante và Moderato thường chỉ tốc độ vừa phải.",
+        "Allegro và Presto thường chỉ tốc độ nhanh.",
+        "Ký hiệu BPM cần được đọc cùng hình nốt nhạc đi kèm để xác định đơn vị thời gian được tính.",
+        "Không được tự ý xem một số BPM là số phách mỗi phút nếu ký hiệu thực tế quy định một giá trị nốt khác làm đơn vị.",
+        "Các thuật ngữ tiếng Ý mang tính định hướng về tốc độ và sắc thái, không phải lúc nào cũng tương ứng với một khoảng BPM thống nhất."
+      ],
+      "examples": [
+        {
+          "question": "Largo thuộc nhóm tốc độ nào?",
+          "answer": "Largo thuộc nhóm tốc độ chậm."
+        },
+        {
+          "question": "Andante thuộc nhóm tốc độ nào?",
+          "answer": "Andante thuộc nhóm tốc độ vừa phải."
+        },
+        {
+          "question": "Allegro thuộc nhóm tốc độ nào?",
+          "answer": "Allegro thuộc nhóm tốc độ nhanh."
+        },
+        {
+          "question": "Ký hiệu nốt đen = 80 có nghĩa là gì?",
+          "answer": "Nốt đen được thực hiện 80 lần trong một phút."
+        },
+        {
+          "question": "Sự khác nhau giữa ký hiệu Largo và ký hiệu BPM là gì?",
+          "answer": "Largo là thuật ngữ mô tả tốc độ chậm, còn BPM biểu thị tốc độ bằng số lần một giá trị nốt được thực hiện trong một phút."
+        }
+      ],
+      "application": [
+        "Nhận biết các thuật ngữ tốc độ tiếng Ý trên bản nhạc.",
+        "Đọc ký hiệu BPM để xác định tốc độ cụ thể.",
+        "Sử dụng máy đếm nhịp để kiểm tra tốc độ theo BPM.",
+        "Phân loại các thuật ngữ tốc độ thành nhóm chậm, vừa phải và nhanh."
+      ],
+      "common_mistakes": [
+        "Không nhớ ý nghĩa của các thuật ngữ tốc độ tiếng Ý.",
+        "Nhầm lẫn Largo với Allegro.",
+        "Đọc số BPM mà không chú ý hình nốt nhạc đi kèm.",
+        "Cho rằng thuật ngữ tiếng Ý và BPM luôn có thể thay thế cho nhau hoàn toàn."
+      ],
+      "related_terms": [
+        "toc_do_khai_niem",
+        "cac_muc_do_toc_do",
+        "doc_va_the_hien_toc_do"
+      ]
+    },
+    {
+      "id": "doc_va_the_hien_toc_do",
+      "name": "Cách đọc và thể hiện ký hiệu tốc độ trong bản nhạc",
+      "aliases": [
+        "cách đọc ký hiệu tempo",
+        "cách xác định tốc độ bản nhạc",
+        "cách giữ tốc độ khi biểu diễn",
+        "đọc tempo",
+        "thực hành tốc độ âm nhạc"
+      ],
+      "definition": "Đọc và thể hiện ký hiệu tốc độ là quá trình nhận biết chỉ dẫn tốc độ trên bản nhạc, hiểu ý nghĩa của chỉ dẫn và thực hiện tác phẩm ở mức nhanh hoặc chậm tương ứng. Người biểu diễn cần xác định ký hiệu tốc độ, duy trì sự ổn định của phách và phối hợp nhịp nhàng khi hát hoặc chơi nhạc cụ.",
+      "function": [
+        "Giúp người học chuyển ký hiệu tốc độ thành cách trình diễn cụ thể.",
+        "Đảm bảo tác phẩm được biểu diễn gần với tốc độ mà người sáng tác yêu cầu.",
+        "Rèn luyện khả năng giữ nhịp và kiểm soát tốc độ.",
+        "Giúp những người biểu diễn cùng nhau duy trì sự thống nhất."
+      ],
+      "structure": {
+        "reading_steps": [
+          {
+            "step": 1,
+            "name": "Tìm ký hiệu tốc độ",
+            "description": "Quan sát phần đầu bản nhạc hoặc vị trí có chỉ dẫn tốc độ."
+          },
+          {
+            "step": 2,
+            "name": "Đọc và hiểu ký hiệu",
+            "description": "Xác định thuật ngữ như Andante, Moderato, Allegro hoặc số BPM."
+          },
+          {
+            "step": 3,
+            "name": "Xác định mức nhanh chậm",
+            "description": "Dựa vào ý nghĩa của thuật ngữ hoặc số BPM để xác định tốc độ cần thực hiện."
+          },
+          {
+            "step": 4,
+            "name": "Chuẩn bị trước khi biểu diễn",
+            "description": "Có thể sử dụng máy đếm nhịp hoặc vỗ tay theo phách để cảm nhận tốc độ."
+          },
+          {
+            "step": 5,
+            "name": "Thực hiện và duy trì tốc độ",
+            "description": "Hát hoặc chơi nhạc cụ theo tốc độ đã xác định, chú ý giữ phách đều và ổn định."
+          }
+        ],
+        "notation_position": "Ký hiệu tốc độ thường được ghi ở phía trên khuông nhạc, gần đầu bản nhạc. Nếu tác phẩm có chỉ dẫn tốc độ mới, ký hiệu đó có thể xuất hiện tại vị trí cần thay đổi.",
+        "performance_methods": {
+          "singing": [
+            "Với tốc độ chậm, cần ngân và chuyển giữa các câu nhạc theo đúng thời gian.",
+            "Với tốc độ vừa phải, cần giữ sự tự nhiên và ổn định của phách.",
+            "Với tốc độ nhanh, cần phát âm rõ ràng và phối hợp lời ca với giai điệu.",
+            "Không nên tự ý hát nhanh hoặc chậm hơn đáng kể so với chỉ dẫn."
+          ],
+          "instrument": [
+            "Có thể sử dụng máy đếm nhịp để xác định tốc độ trước khi chơi.",
+            "Luyện tập từng đoạn ngắn để làm quen với tốc độ.",
+            "Khi chơi nhanh, cần đảm bảo các nốt được thể hiện rõ ràng và chính xác.",
+            "Khi chơi chậm, cần giữ phách ổn định, tránh kéo dài các phách không có chỉ dẫn."
+          ]
+        }
+      },
+      "rules": [
+        "Cần quan sát ký hiệu tốc độ trước khi bắt đầu trình diễn.",
+        "Nếu bản nhạc ghi BPM, cần đọc đúng hình nốt được gắn với con số.",
+        "Nếu bản nhạc ghi thuật ngữ tiếng Ý, cần hiểu ý nghĩa về tốc độ của thuật ngữ đó.",
+        "Tốc độ cần được duy trì tương đối ổn định trong phạm vi chỉ dẫn.",
+        "Khi xuất hiện chỉ dẫn tốc độ mới, cần điều chỉnh cách trình diễn theo yêu cầu.",
+        "Cần phân biệt tốc độ với cường độ và tiết tấu.",
+        "Máy đếm nhịp là công cụ hỗ trợ luyện tập, không thay thế hoàn toàn khả năng cảm nhận âm nhạc."
+      ],
+      "examples": [
+        {
+          "question": "Nếu đầu bản nhạc ghi Allegro thì cần trình diễn như thế nào?",
+          "answer": "Cần trình diễn ở tốc độ nhanh, với sự chuyển động linh hoạt và giữ nhịp ổn định."
+        },
+        {
+          "question": "Nếu bản nhạc ghi Andante thì cần trình diễn như thế nào?",
+          "answer": "Cần trình diễn với tốc độ khoan thai, tự nhiên, tương tự bước đi."
+        },
+        {
+          "question": "Nếu bản nhạc ghi nốt đen = 60 thì cần thực hiện như thế nào?",
+          "answer": "Nốt đen được thực hiện 60 lần trong một phút."
+        },
+        {
+          "question": "Làm thế nào để giữ tốc độ ổn định khi luyện tập?",
+          "answer": "Có thể sử dụng máy đếm nhịp, vỗ tay theo phách và luyện tập từng đoạn ngắn."
+        },
+        {
+          "question": "Vì sao cần đọc ký hiệu tốc độ trước khi biểu diễn?",
+          "answer": "Để người biểu diễn xác định mức nhanh chậm phù hợp và thể hiện tác phẩm đúng với yêu cầu của bản nhạc."
+        }
+      ],
+      "application": [
+        "Đọc ký hiệu tốc độ trên một bản nhạc đơn giản.",
+        "Thực hành vỗ tay theo tốc độ 60 BPM và 100 BPM.",
+        "Sử dụng máy đếm nhịp để luyện hát hoặc chơi nhạc cụ.",
+        "Nghe một đoạn nhạc và thử xác định tính chất chậm, vừa phải hoặc nhanh.",
+        "Thực hành cùng một giai điệu ở hai tốc độ khác nhau để nhận biết sự thay đổi."
+      ],
+      "common_mistakes": [
+        "Bỏ qua ký hiệu tốc độ ở đầu bản nhạc.",
+        "Không duy trì được tốc độ ổn định trong quá trình biểu diễn.",
+        "Nhầm lẫn ký hiệu tốc độ với ký hiệu cường độ.",
+        "Khi chơi nhanh thường làm sai hoặc bỏ nốt.",
+        "Khi chơi chậm thường kéo dài phách không đúng yêu cầu.",
+        "Không xác định đúng hình nốt được dùng làm đơn vị trong ký hiệu BPM."
+      ],
+      "related_terms": [
+        "toc_do_khai_niem",
+        "cac_muc_do_toc_do",
+        "he_thong_ky_hieu_toc_do"
+      ]
+    }
+  ]
+}
